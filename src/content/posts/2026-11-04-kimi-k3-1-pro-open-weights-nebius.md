@@ -20,12 +20,12 @@ image:
   height: 720
 correction: ""
 sources:
-  - title: "Post releasing the Kimi K3.1 Pro weights"
-    url: https://x.com/Kimi_Moonshot/status/2118010528123773297
-    publisher: Kimi.ai (Moonshot AI) on X, 4 Nov 2026
   - title: "Kimi K3.1 Pro model card"
     url: https://huggingface.co/moonshotai/Kimi-K3.1-Pro
     publisher: Moonshot AI on Hugging Face
+  - title: "Post releasing the Kimi K3.1 Pro weights"
+    url: https://x.com/Kimi_Moonshot/status/2118010528123773297
+    publisher: Kimi.ai (Moonshot AI) on X, 4 Nov 2026
   - title: "Kimi K3.1 Pro lands on Nebius Token Factory from day 0"
     url: https://x.com/nebiustf/status/2118023422248669547
     publisher: Nebius Token Factory on X, 4 Nov 2026

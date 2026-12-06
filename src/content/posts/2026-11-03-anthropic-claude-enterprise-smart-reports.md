@@ -3,6 +3,7 @@ title: "Anthropic Adds Smart Reports to Claude Enterprise"
 description: "New enterprise reports aim to help administrators assess AI use, cost and efficiency."
 date: 2026-11-03T13:00:00.000Z
 updated: "2026-11-03T13:00:00.000Z"
+sourceCheck: 2026-12-06
 category: tools-products
 tags:
   - anthropic

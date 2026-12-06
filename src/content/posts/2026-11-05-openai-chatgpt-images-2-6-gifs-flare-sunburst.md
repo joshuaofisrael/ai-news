@@ -20,15 +20,15 @@ image:
   height: 720
 correction: ""
 sources:
-  - title: "Images, upgraded—introducing ChatGPT Images 2.6"
-    url: https://x.com/OpenAI/status/2118124944928432327
-    publisher: OpenAI on X, 4 Nov 2026
   - title: "Introducing Images 2.6"
     url: https://openai.com/index/introducing-images-2-6/
     publisher: OpenAI
   - title: "ChatGPT will now make you animated GIFs"
     url: https://www.theverge.com/ai-artificial-intelligence/1026474/openai-chatgpt-animated-gifs-images-2-6
     publisher: The Verge
+  - title: "Images, upgraded—introducing ChatGPT Images 2.6"
+    url: https://x.com/OpenAI/status/2118124944928432327
+    publisher: OpenAI on X, 4 Nov 2026
 ---
 
 OpenAI has rolled out ChatGPT Images 2.6, adding native GIF creation and saved reference images in ChatGPT, and saying two new API image models generate pictures about 50% faster. The company [announced the upgrade on X on 4 November](https://x.com/OpenAI/status/2118124944928432327): "Images, upgraded—introducing ChatGPT Images 2.6. Now with GIFs and reference images. Plus, two new models are coming to the API with 50% faster image generation."

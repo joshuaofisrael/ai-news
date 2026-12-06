@@ -25,6 +25,14 @@ layout: layouts/base.njk
       <p><strong>Correction.</strong> {{ correction }}</p>
     </aside>
   {% endif %}
+  {% if category == "tools-products" or category == "models-research" %}
+    {% set doc = sources | leadDocument %}
+    {% if doc %}
+      <p class="document-note">Primary document: <a href="{{ doc.url }}">{{ doc.title }}</a>{% if doc.publisher %}, from {{ doc.publisher }}{% endif %}.</p>
+    {% elif sourceCheck %}
+      <p class="document-note">Source check on {{ sourceCheck | calendarDate }}. No company product page, repository, paper, or company document is in this list. The posts and reports below are what this story uses.</p>
+    {% endif %}
+  {% endif %}
   {% set parts = content | splitProse %}
   {% set paths = collections.posts | readingPaths(page.url) %}
   {% set hubs = topicHubs | hubsFor(tags, page.url) %}

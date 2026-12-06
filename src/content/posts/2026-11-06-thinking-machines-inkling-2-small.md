@@ -21,6 +21,9 @@ image:
   height: 720
 correction: ""
 sources:
+  - title: "Introducing Inkling 2 Small"
+    url: https://thinkingmachines.ai/news/inkling-2-small/
+    publisher: Thinking Machines Lab, 5 Nov 2026
   - title: "Thinking Machines on X: Introducing Inkling 2 Small"
     url: https://x.com/thinkymachines/status/2118489527362912566
     publisher: Thinking Machines on X, 5 Nov 2026
@@ -30,9 +33,6 @@ sources:
   - title: "John Schulman on X: Inkling 2 Small release"
     url: https://x.com/johnschulman2/status/2118528596340039790
     publisher: John Schulman on X, 6 Nov 2026
-  - title: "Introducing Inkling 2 Small"
-    url: https://thinkingmachines.ai/news/inkling-2-small/
-    publisher: Thinking Machines Lab, 5 Nov 2026
 ---
 
 Thinking Machines Lab [announced on X](https://x.com/thinkymachines/status/2118489527362912566) on 5 November 2026 that Inkling 2 Small is available for fine-tuning and inference on Tinker, with a full weight release planned soon. The verified company account wrote:

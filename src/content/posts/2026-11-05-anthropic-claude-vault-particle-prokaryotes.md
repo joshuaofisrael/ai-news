@@ -21,15 +21,15 @@ image:
   height: 720
 correction: ""
 sources:
-  - title: "Anthropic on X: Claude maps first prokaryotic vault particle"
-    url: https://x.com/AnthropicAI/status/2118073665296228863
-    publisher: Anthropic on X, 4–5 Nov 2026
   - title: "Investigating vault particles with Claude"
     url: https://www.anthropic.com/research/investigating-vault-particles-with-claude
     publisher: Anthropic Research, 4 Nov 2026
   - title: "Preprint PDF (Athukoralage et al. 2026)"
     url: https://www-cdn.anthropic.com/76e55fbe85697afbaae16b839498dc00797dec30.pdf
     publisher: Anthropic CDN (submitted to bioRxiv; link not live yet per Anthropic)
+  - title: "Anthropic on X: Claude maps first prokaryotic vault particle"
+    url: https://x.com/AnthropicAI/status/2118073665296228863
+    publisher: Anthropic on X, 4–5 Nov 2026
 ---
 
 Anthropic [posted on X](https://x.com/AnthropicAI/status/2118073665296228863) that its biology research team worked with Claude to map the first 3D structure of a vault particle from bacterial life. The company published the full write-up on 4 November 2026 as [Investigating vault particles with Claude](https://www.anthropic.com/research/investigating-vault-particles-with-claude). Vaults are barrel-shaped protein shells among the largest complexes in cells; their biological function is still unknown.

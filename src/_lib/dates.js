@@ -25,6 +25,31 @@ export function utcPathDate(value) {
   return dt ? dt.toFormat("yyyy/LL/dd") : "";
 }
 
+const MONTHS = [
+  "January",
+  "February",
+  "March",
+  "April",
+  "May",
+  "June",
+  "July",
+  "August",
+  "September",
+  "October",
+  "November",
+  "December",
+];
+
+// Calendar date only. YAML dates are UTC midnights, so a zoned format would show the previous evening.
+export function calendarDate(value) {
+  if (value instanceof Date && !Number.isNaN(value.getTime())) {
+    return `${value.getUTCDate()} ${MONTHS[value.getUTCMonth()]} ${value.getUTCFullYear()}`;
+  }
+  const match = String(value || "").match(/^(\d{4})-(\d{2})-(\d{2})/);
+  if (!match) return "";
+  return `${Number(match[3])} ${MONTHS[Number(match[2]) - 1]} ${match[1]}`;
+}
+
 export function readableDate(value, withTime = false) {
   const dt = dateTime(value);
   if (!dt) return "";

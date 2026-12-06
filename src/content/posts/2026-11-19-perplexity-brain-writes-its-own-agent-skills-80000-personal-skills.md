@@ -21,10 +21,6 @@ image:
   height: 720
 correction: ''
 sources:
-  - title: 'Perplexity on X: Brain now automatically creates self-improving agent skills for you'
-    url: https://x.com/perplexity_ai/status/2123449395882701224
-    publisher: Perplexity on X
-    date: '2026-11-19'
   - title: Self-improving skills
     url: https://www.perplexity.ai/hub/blog/self-improving-skills
     publisher: Perplexity
@@ -33,6 +29,10 @@ sources:
     url: https://www.unite.ai/perplexity-brain-creates-and-updates-agent-skills-from-experience/
     publisher: Unite.AI
     date: '2026-11-18'
+  - title: 'Perplexity on X: Brain now automatically creates self-improving agent skills for you'
+    url: https://x.com/perplexity_ai/status/2123449395882701224
+    publisher: Perplexity on X
+    date: '2026-11-19'
 ---
 
 Perplexity wants its agent to stop asking you the same questions twice. "Computer's personalized self-improvement agent, Brain, now automatically creates self-improving agent skills for you," the company [posted on X](https://x.com/perplexity_ai/status/2123449395882701224) on Thursday. "Brain learns how you work from past sessions and memory, then writes and updates personalized skills for future tasks."

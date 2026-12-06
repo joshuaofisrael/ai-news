@@ -22,6 +22,10 @@ image:
   height: 720
 correction: ''
 sources:
+  - title: Genie 4 is now available on the Gemini API
+    url: https://blog.google/innovation-and-ai/technology/developers-tools/genie-4-in-gemini-api/
+    publisher: Google
+    date: '2026-11-19'
   - title: 'Logan Kilpatrick on X: Introducing Genie 4 in the Gemini API + Google AI Studio'
     url: https://x.com/OfficialLoganK/status/2123467449257623770
     publisher: Logan Kilpatrick on X
@@ -29,10 +33,6 @@ sources:
   - title: 'Sundar Pichai on X: you can type new prompts while exploring a generated world'
     url: https://x.com/sundarpichai/status/2123241253982916795
     publisher: Sundar Pichai on X
-    date: '2026-11-19'
-  - title: Genie 4 is now available on the Gemini API
-    url: https://blog.google/innovation-and-ai/technology/developers-tools/genie-4-in-gemini-api/
-    publisher: Google
     date: '2026-11-19'
 ---
 

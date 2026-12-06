@@ -21,9 +21,6 @@ image:
   height: 720
 correction: ""
 sources:
-  - title: "METR on X: publishing Anthropic AI R&D acceleration assessment"
-    url: https://x.com/METR_Evals/status/2118412183860351084
-    publisher: METR on X, 5 Nov 2026
   - title: "Independent Assessment of AI R&D Acceleration at Anthropic in October 2026"
     url: https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment/
     publisher: METR, 5 Nov 2026
@@ -33,6 +30,9 @@ sources:
   - title: "Reuters: Anthropic models improving nearly twice as fast with AI help"
     url: https://www.investing.com/news/stock-market-news/anthropics-models-improving-nearly-twice-as-fast-with-help-from-ai-study-finds-5005320
     publisher: Reuters via Investing.com, 5 Nov 2026
+  - title: "METR on X: publishing Anthropic AI R&D acceleration assessment"
+    url: https://x.com/METR_Evals/status/2118412183860351084
+    publisher: METR on X, 5 Nov 2026
 ---
 
 METR [posted on X](https://x.com/METR_Evals/status/2118412183860351084) on 5 November 2026 that it is publishing results from a high-access review inside Anthropic on whether AI itself is accelerating AI development:

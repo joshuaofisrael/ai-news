@@ -22,10 +22,6 @@ image:
   height: 720
 correction: ''
 sources:
-  - title: 'Sam Altman on X: 6.2 Sol and Astra are out'
-    url: https://x.com/sama/status/2122798039899263456
-    publisher: Sam Altman on X
-    date: '2026-11-17'
   - title: Introducing GPT-6.2 Astra and Sol
     url: https://openai.com/index/introducing-gpt-6-2-astra-sol/
     publisher: OpenAI
@@ -37,6 +33,10 @@ sources:
   - title: OpenAI releases its updated GPT-6.2 Astra model
     url: https://www.theverge.com/tech/1035483/openai-releases-its-updated-gpt-6-2-astra-model
     publisher: The Verge
+    date: '2026-11-17'
+  - title: 'Sam Altman on X: 6.2 Sol and Astra are out'
+    url: https://x.com/sama/status/2122798039899263456
+    publisher: Sam Altman on X
     date: '2026-11-17'
 ---
 

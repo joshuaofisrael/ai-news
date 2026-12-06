@@ -21,7 +21,9 @@ import {
   rfc822,
   thisYear,
   toDate,
+  calendarDate,
 } from "./src/_lib/dates.js";
+import { leadDocument } from "./src/_lib/sources.js";
 
 import { readdirSync, readFileSync } from "node:fs";
 
@@ -103,6 +105,8 @@ export default function (eleventyConfig) {
   eleventyConfig.addFilter("faqSchema", (items) => JSON.stringify({ "@context": "https://schema.org", "@type": "FAQPage", mainEntity: (items || []).map((i) => ({ "@type": "Question", name: i.q, acceptedAnswer: { "@type": "Answer", text: i.a } })) }).replace(/</g, "\\u003c"));
   eleventyConfig.addFilter("absUrl", (value) => absoluteUrl(value || "/", siteUrl));
   eleventyConfig.addFilter("isoDate", (value) => isoDate(value));
+  eleventyConfig.addFilter("calendarDate", (value) => calendarDate(value));
+  eleventyConfig.addFilter("leadDocument", (sources) => leadDocument(sources));
   eleventyConfig.addFilter("readableDate", (value) => readableDate(value, false));
   eleventyConfig.addFilter("readableDateTime", (value) => readableDate(value, true));
   eleventyConfig.addFilter("rfc822", (value) => rfc822(value));

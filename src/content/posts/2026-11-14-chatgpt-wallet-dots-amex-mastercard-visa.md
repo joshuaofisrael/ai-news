@@ -25,6 +25,10 @@ sources:
     url: https://openai.com/index/introducing-chatgpt-wallet/
     publisher: OpenAI
     date: '2026-11-13'
+  - title: AI Compass, Friday 13 November 2026
+    url: https://ashutoshai.com/ai-compass/2026/11/13/
+    publisher: AI Compass
+    date: '2026-11-13'
   - title: 'ChatGPT on X: ChatGPT Wallet is rolling out starting today to dots'
     url: https://x.com/ChatGPT/status/2121283151729496235
     publisher: X
@@ -32,10 +36,6 @@ sources:
   - title: 'Greg Brockman on X: make secure purchases with your dot'
     url: https://x.com/gdb/status/2121295213025194172
     publisher: X
-    date: '2026-11-13'
-  - title: AI Compass, Friday 13 November 2026
-    url: https://ashutoshai.com/ai-compass/2026/11/13/
-    publisher: AI Compass
     date: '2026-11-13'
 ---
 

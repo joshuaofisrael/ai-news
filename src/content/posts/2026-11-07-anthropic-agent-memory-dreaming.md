@@ -21,12 +21,12 @@ image:
   height: 720
 correction: ""
 sources:
-  - title: "Anthropic on X: components of agent memory"
-    url: https://x.com/AnthropicAI/status/2118814753154064501
-    publisher: "Anthropic on X"
   - title: "The components of agent memory"
     url: https://www.anthropic.com/research/components-of-agent-memory
     publisher: "Anthropic"
+  - title: "Anthropic on X: components of agent memory"
+    url: https://x.com/AnthropicAI/status/2118814753154064501
+    publisher: "Anthropic on X"
 ---
 
 Anthropic [wrote on X](https://x.com/AnthropicAI/status/2118814753154064501) on 6 November 2026 that memory is what lets Claude learn from experience, and that a new engineering post explains how "dreaming" helps the model organize what it has learned.

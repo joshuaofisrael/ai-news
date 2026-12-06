@@ -1,5 +1,6 @@
 import site from "./_data/site.js";
 import { tagLabel } from "./_lib/labels.js";
+import { isThinListing } from "./_lib/taxonomy.js";
 
 export default {
   layout: "layouts/base.njk",
@@ -16,7 +17,7 @@ export default {
     },
     robots(data) {
       const count = (data.collections.posts || []).filter((post) => (post.data.tags || []).includes(data.tag)).length;
-      return count < 3 ? "noindex, follow" : undefined;
+      return isThinListing(count) ? "noindex, follow" : undefined;
     },
     breadcrumbs(data) {
       return [

@@ -20,15 +20,15 @@ image:
   height: 720
 correction: ""
 sources:
-  - title: "Post announcing FlashProve"
-    url: https://x.com/AnthropicAI/status/2117710942826123294
-    publisher: Anthropic on X, 3 Nov 2026
   - title: "Progress on provable inference for large language models"
     url: https://www.anthropic.com/research/provable-inference
     publisher: Anthropic
   - title: "anthropics/FlashProve"
     url: https://github.com/anthropics/FlashProve/
     publisher: GitHub
+  - title: "Post announcing FlashProve"
+    url: https://x.com/AnthropicAI/status/2117710942826123294
+    publisher: Anthropic on X, 3 Nov 2026
 ---
 
 Anthropic has released FlashProve, an open-source prototype meant to let anyone check that a reply really came from the AI model a provider says it used. The company [announced it on X on 3 November](https://x.com/AnthropicAI/status/2117710942826123294): "New Anthropic research: progress on provable inference for large language models. Here, we introduce FlashProve. Building on established cryptographic techniques, FlashProve allows developers to verify whether a given response came from a given AI model."
