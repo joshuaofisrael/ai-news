@@ -21,14 +21,14 @@ image:
   height: 720
 correction: ''
 sources:
-  - title: 'OpenAI on X: first post on our new science blog'
-    url: https://x.com/OpenAI/status/2122123437141553630
-    publisher: OpenAI on X
-    date: '2026-11-16'
   - title: A step toward defining the Standard Model on a lattice
     url: https://openai.com/index/step-toward-defining-the-standard-model
     publisher: OpenAI
     date: '2026-11-15'
+  - title: 'OpenAI on X: first post on our new science blog'
+    url: https://x.com/OpenAI/status/2122123437141553630
+    publisher: OpenAI on X
+    date: '2026-11-16'
 ---
 
 OpenAI has started a science blog, and its first guest post makes a large claim about its newest model. The company [said on X](https://x.com/OpenAI/status/2122123437141553630) late on Sunday 15 November (US Eastern time) that physicist Nathaniel Craig "shares how he worked with GPT-6 Astra to develop a candidate lattice definition of the Standard Model".

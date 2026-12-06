@@ -8,6 +8,8 @@ import categories from "../src/_data/categories.js";
 import topicHubs from "../src/_data/topicHubs.js";
 import explainerPages from "../src/_data/explainerPages.js";
 import { publishAsOfMs, thisYear, utcPathDate } from "../src/_lib/dates.js";
+import { PRODUCT_CATEGORIES, sourceKind } from "../src/_lib/sources.js";
+import { isThinListing, isThinTopic, postsForTopic } from "../src/_lib/taxonomy.js";
 import markdownIt from "markdown-it";
 import { runGate, checkPost, isHeld } from "./legal-hold.mjs";
 import { figureShortcode, installFigures } from "../src/_lib/figure.js";
@@ -156,6 +158,26 @@ async function exists(file) {
   }
 }
 
+const catalogPosts = [];
+for (const name of await readdir(path.resolve("src/content/posts"))) {
+  if (!name.endsWith(".md")) continue;
+  const raw = await readFile(path.join(path.resolve("src/content/posts"), name), "utf8");
+  const front = raw.match(/^---\r?\n([\s\S]*?)\r?\n---/);
+  if (!front) continue;
+  const matter = front[1];
+  if (/^draft:\s*true\s*$/m.test(matter) || /^status:\s*["']?HOLD_REVIEW/m.test(matter)) continue;
+  const dateValue = (matter.match(/^date:\s*["']?([^"'\n]+)["']?\s*$/m) || [])[1];
+  const date = dateValue ? new Date(dateValue) : null;
+  if (date && !Number.isNaN(date.getTime()) && date.getTime() > publishAsOfMs()) continue;
+  const tagBlock = (matter.split(/^tags:\s*$/m)[1] || "").split(/\n(?=[A-Za-z])/)[0];
+  const tags = [...tagBlock.matchAll(/^\s+-\s+["']?([^"'\s]+)["']?\s*$/gm)].map((match) => match[1]);
+  const slug = name.replace(/\.md$/, "").replace(/^\d{4}-\d{2}-\d{2}-/, "");
+  catalogPosts.push({ tags, url: `/${slug}/` });
+}
+const thinTopics = new Map(
+  topicHubs.map((topic) => [topic.slug, isThinTopic(topic, postsForTopic(catalogPosts, topic).length)]),
+);
+
 const files = await walk(root);
 const htmlFiles = files.filter((file) => file.endsWith(".html"));
 const htmlvalidate = new HtmlValidate({
@@ -228,18 +250,31 @@ for (const file of htmlFiles) {
   if (canonical && canonical !== expected) fail(`${rel} canonical is ${canonical}, expected ${expected}`);
   if (ogUrl && canonical && ogUrl !== canonical) fail(`${rel} og:url does not match canonical`);
   if (rel === "404.html" && !robots.includes("noindex")) fail("404.html must be noindex");
-  const thinAllowed = /^tag\//.test(rel);
-  if (rel !== "404.html" && !thinAllowed && robots.includes("noindex")) fail(`${rel} is unexpectedly noindex`);
-  if (thinAllowed) {
+  const thinTag = /^tag\//.test(rel);
+  const topicPage = /^topics\/[^/]+\/index\.html$/.test(rel);
+  if (rel !== "404.html" && !thinTag && !topicPage && robots.includes("noindex")) fail(`${rel} is unexpectedly noindex`);
+  if (thinTag) {
     const n = (html.match(/<li>\s*<article/g) || []).length;
-    if (robots.includes("noindex") && n >= 3) fail(`${rel} has ${n} stories but is noindex`);
-    if (!robots.includes("noindex") && n < 3) fail(`${rel} has ${n} stories and should be noindex`);
+    if (robots.includes("noindex") && !isThinListing(n)) fail(`${rel} has ${n} stories but is noindex`);
+    if (!robots.includes("noindex") && isThinListing(n)) fail(`${rel} has ${n} stories and should be noindex`);
+  }
+  if (topicPage) {
+    const slug = rel.split("/")[1];
+    if (!thinTopics.has(slug)) fail(`${rel} has no topic hub`);
+    else if (thinTopics.get(slug) && !robots.includes("noindex")) fail(`${rel} is a thin topic and should be noindex`);
+    else if (!thinTopics.get(slug) && robots.includes("noindex")) fail(`${rel} is a topic hub and should stay indexed`);
   }
   if (robots.includes("noindex")) noindexPages.push(canonical);
-  // GA4 must only load through the consent script, with Consent Mode v2 defaulting to denied.
-  if (/<script[^>]+googletagmanager\.com/i.test(html)) fail(`${rel} loads gtag.js directly instead of after consent`);
-  if (!/gtag\('consent','default',\{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'denied'/.test(html)) fail(`${rel} is missing Consent Mode v2 default-denied`);
+  // GA4 tag is on every page. Consent Mode stays denied until Accept, so cookies are not set first.
+  const gaSnippet = `https://www.googletagmanager.com/gtag/js?id=${site.ga4Id}`;
+  if (!html.includes(gaSnippet)) fail(`${rel} is missing the GA4 snippet`);
+  if (!html.includes(`gtag('config','${site.ga4Id}'`)) fail(`${rel} does not configure ${site.ga4Id}`);
+  if (!/gtag\('consent','default',\{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'denied'/.test(html)) fail(`${rel} is missing Consent Mode default denied`);
   if (!html.includes('consent.js" data-ga="G-V3LFT40PLN"')) fail(`${rel} is missing the GA4 consent loader`);
+  const beaconPos = html.indexOf("static.cloudflareinsights.com/beacon.min.js");
+  const gaPos = html.indexOf(gaSnippet);
+  if (beaconPos < 0) fail(`${rel} is missing the Cloudflare beacon`);
+  if (gaPos > beaconPos && beaconPos >= 0) fail(`${rel} loads the GA4 tag after the Cloudflare beacon`);
   // AdSense detached 21 Nov 2026 until the account is approved (see seo-central/site-seo-rules.md). Do not re-add.
   if (html.includes("adsbygoogle.js") || html.includes("google-adsense-account")) fail(`${rel} has the AdSense tag; it stays off until this site is active in seo-central/adsense-queue.md`);
 
@@ -451,9 +486,21 @@ for (const name of postFiles) {
   if (!/^tags:\s*$/m.test(matter)) fail(`${name} is missing tags`);
   if (!/^sources:\s*$/m.test(matter)) fail(`${name} is missing sources`);
   if (!/^updated:\s*\S/m.test(matter)) fail(`${name} is missing updated`);
-  const urls = [...matter.matchAll(/^\s+url:\s+(https?:\/\/\S+)\s*$/gm)].map((match) => match[1]);
+  const sourceBlock = (matter.split(/^sources:\s*$/m)[1] || "").split(/\n(?=[A-Za-z])/ )[0];
+  const urls = [...sourceBlock.matchAll(/url:\s+["']?(https?:\/\/[^\s"']+)/g)].map((match) => match[1]);
   if (urls.length < 1) fail(`${name} needs at least one https source URL`);
   const category = (matter.match(/^category:\s*(\S+)\s*$/m) || [])[1];
+  if (category && PRODUCT_CATEGORIES.has(category)) {
+    const kinds = urls.map((url) => sourceKind(url));
+    const hasDocument = kinds.includes("document");
+    const checked = /^sourceCheck:\s*["']?\d{4}-\d{2}-\d{2}/m.test(matter);
+    if (hasDocument && kinds[0] !== "document") {
+      fail(`${name} lists a company document after a social post or a news report`);
+    }
+    if (!hasDocument && !checked) {
+      fail(`${name} needs a company document or a sourceCheck date`);
+    }
+  }
   if (category && !categorySlugs.has(category)) fail(`${name} uses unknown category ${category}`);
   if (!matter.includes("credit: \"Image: AI Headline Hub\"")) {
     fail(`${name} image credit must be "Image: AI Headline Hub"`);

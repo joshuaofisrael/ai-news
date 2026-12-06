@@ -21,13 +21,17 @@ image:
   height: 720
 correction: ''
 sources:
+  - title: Apple launches research study to explore the use of AI for health
+    url: https://www.apple.com/newsroom/2026/11/apple-launches-research-study-to-explore-the-use-of-ai-for-health/
+    publisher: Apple
+    date: '2026-11-15'
   - title: Apple launches new app to study how people use AI for health
     url: https://techcrunch.com/2026/11/15/apple-launches-new-app-to-study-how-people-use-ai-for-health/
     publisher: TechCrunch
     date: '2026-11-15'
 ---
 
-Apple has launched a research app to study how people use AI to answer health questions, [TechCrunch reports](https://techcrunch.com/2026/11/15/apple-launches-new-app-to-study-how-people-use-ai-for-health/). It is working with OpenEvidence, a healthcare-focused AI company.
+Apple has launched a research app to study how people use AI to answer health questions. The company account is the [newsroom post](https://www.apple.com/newsroom/2026/11/apple-launches-research-study-to-explore-the-use-of-ai-for-health/). [TechCrunch](https://techcrunch.com/2026/11/15/apple-launches-new-app-to-study-how-people-use-ai-for-health/) also reported the launch. Apple is working with OpenEvidence, a healthcare focused AI company.
 
 ## Who can join
 

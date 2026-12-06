@@ -21,13 +21,13 @@ image:
   height: 720
 correction: ''
 sources:
-  - title: 'OpenAI on X: new data on how AI is changing research at OpenAI'
-    url: https://x.com/OpenAI/status/2123191365983248653
-    publisher: OpenAI on X
-    date: '2026-11-18'
   - title: 'Research acceleration: The jagged frontier'
     url: https://openai.com/index/research-acceleration-jagged-frontier/
     publisher: OpenAI
+    date: '2026-11-18'
+  - title: 'OpenAI on X: new data on how AI is changing research at OpenAI'
+    url: https://x.com/OpenAI/status/2123191365983248653
+    publisher: OpenAI on X
     date: '2026-11-18'
 ---
 

@@ -22,13 +22,13 @@ image:
   height: 720
 correction: ''
 sources:
-  - title: 'OpenAI on X: models identified up to 14% PPA improvement on flagship GPU IP with AMD'
-    url: https://x.com/OpenAI/status/2123100386638877054
-    publisher: OpenAI on X
-    date: '2026-11-18'
   - title: Advancing chip design with OpenAI models
     url: https://openai.com/index/advancing-chip-design-with-our-models/
     publisher: OpenAI
+    date: '2026-11-18'
+  - title: 'OpenAI on X: models identified up to 14% PPA improvement on flagship GPU IP with AMD'
+    url: https://x.com/OpenAI/status/2123100386638877054
+    publisher: OpenAI on X
     date: '2026-11-18'
 ---
 

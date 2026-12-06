@@ -509,6 +509,13 @@ figcaption,
   font-size: 0.95rem;
 }
 
+.document-note {
+  margin: 0 0 1.2rem;
+  padding: 0.8rem 1rem;
+  background: var(--card);
+  border-left: 4px solid var(--link);
+}
+
 .thread {
   margin: 1.5rem 0;
 }

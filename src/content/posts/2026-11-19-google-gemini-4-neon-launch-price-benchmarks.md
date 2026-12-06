@@ -22,13 +22,13 @@ image:
   height: 720
 correction: ''
 sources:
-  - title: 'Sundar Pichai on X: Gemini 4 Neon begins rolling out today'
-    url: https://x.com/sundarpichai/status/2123167780988125621
-    publisher: Sundar Pichai on X
-    date: '2026-11-18'
   - title: Introducing Gemini 4 Neon
     url: https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/
     publisher: Google
+    date: '2026-11-18'
+  - title: 'Sundar Pichai on X: Gemini 4 Neon begins rolling out today'
+    url: https://x.com/sundarpichai/status/2123167780988125621
+    publisher: Sundar Pichai on X
     date: '2026-11-18'
 ---
 

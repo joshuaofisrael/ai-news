@@ -3,6 +3,7 @@ title: "ChatGPT is reportedly building a Search Console-style dashboard for busi
 description: "OpenAI appears to be testing a Business Hub tool that would show verified businesses how often ChatGPT mentions them and how many clicks they get. OpenAI has not announced it."
 date: 2026-11-07T15:50:00.000Z
 updated: "2026-11-07T15:50:00.000Z"
+sourceCheck: 2026-12-06
 category: tools-products
 tags:
   - openai
@@ -21,15 +22,15 @@ image:
   height: 720
 correction: ""
 sources:
-  - title: "Juozas Kaziukėnas on X: ChatGPT is building an analytics tool"
-    url: https://x.com/juokaz/status/2118670844159197284
-    publisher: "X"
   - title: "OpenAI testing business tools to track performance within ChatGPT"
     url: https://searchengineland.com/openai-testing-business-tools-to-track-performance-within-chatgpt-500841
     publisher: "Search Engine Land"
   - title: "OpenAI Creating ChatGPT Tools For Business For Analytics & Citations"
     url: https://www.seroundtable.com/chatgpt-tools-for-business-42476.html
     publisher: "Search Engine Roundtable"
+  - title: "Juozas Kaziukėnas on X: ChatGPT is building an analytics tool"
+    url: https://x.com/juokaz/status/2118670844159197284
+    publisher: "X"
 ---
 
 OpenAI appears to be building a dashboard that would show businesses how often they come up in ChatGPT answers and how many people click through to their websites. OpenAI has not announced the feature, and what is known so far comes from screenshots and reports.

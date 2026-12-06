@@ -22,6 +22,16 @@ image:
   height: 720
 correction: ''
 sources:
+  - title: Muse from Meta on the Chrome Web Store
+    url: https://chromewebstore.google.com/detail/muse-from-meta/jnakhhjmpmoohbjgfccbccfoifnmbdjd
+    publisher: Meta Platforms
+  - title: How your Muse agent browses the web
+    url: https://www.meta.com/help/superintelligence/2124746764949121/
+    publisher: Meta
+  - title: Meta is putting Muse in a Chrome sidebar, and the official announcement just arrived
+    url: https://www.digitaltrends.com/computing/meta-is-putting-muse-in-a-chrome-sidebar-and-the-official-announcement-just-arrived/
+    publisher: Digital Trends
+    date: '2026-11-19'
   - title: 'Alexandr Wang on X: muse chrome extension, available now'
     url: https://x.com/alexandr_wang/status/2123591819300934128
     publisher: Alexandr Wang on X
@@ -30,13 +40,11 @@ sources:
     url: https://x.com/alexandr_wang/status/2123596935231856931
     publisher: Alexandr Wang on X
     date: '2026-11-20'
-  - title: Meta is putting Muse in a Chrome sidebar, and the official announcement just arrived
-    url: https://www.digitaltrends.com/computing/meta-is-putting-muse-in-a-chrome-sidebar-and-the-official-announcement-just-arrived/
-    publisher: Digital Trends
-    date: '2026-11-19'
 ---
 
 Meta's AI agent already had a crowd in Chrome before Meta said a word. "Belated Muse feature alert," Meta's chief AI officer Alexandr Wang [posted on X](https://x.com/alexandr_wang/status/2123591819300934128) late on Thursday. "Muse chrome extension, available now! 200,000 of you are already feeling the magic, but muse chrome extension lets you use muse directly from a chrome sidebar, and easier browser use!"
+
+The listing itself is [Muse from Meta on the Chrome Web Store](https://chromewebstore.google.com/detail/muse-from-meta/jnakhhjmpmoohbjgfccbccfoifnmbdjd). Meta also describes the extension in [How your Muse agent browses the web](https://www.meta.com/help/superintelligence/2124746764949121/). The 200,000 user figure is from the post on X.
 
 ## What the extension does
 

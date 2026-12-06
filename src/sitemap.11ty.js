@@ -1,6 +1,7 @@
 import { absoluteUrl } from "./_lib/urls.js";
 import { isoDate } from "./_lib/dates.js";
 import { xmlEscape } from "./_lib/xml.js";
+import { isThinListing, isThinTopic } from "./_lib/taxonomy.js";
 
 export const data = {
   permalink: "/sitemap.xml",
@@ -38,6 +39,7 @@ export function render(data) {
       if ((topic.matchTags || []).some((tag) => tags.includes(tag))) return true;
       return (topic.extraSlugs || []).some((slug) => String(post.url || "").endsWith(`/${slug}/`));
     });
+    if (isThinTopic(topic, stories.length)) continue;
     entries.push(
       urlEntry(
         absoluteUrl(`/topics/${topic.slug}/`, site.url),
@@ -58,7 +60,7 @@ export function render(data) {
 
   for (const tag of data.collections.tagList || []) {
     const stories = posts.filter((post) => (post.data.tags || []).includes(tag));
-    if (stories.length < 3) continue; // thin pages are noindex
+    if (isThinListing(stories.length)) continue;
     entries.push(
       urlEntry(absoluteUrl(`/tag/${tag}/`, site.url), stories[0] ? isoDate(stories[0].date) : ""),
     );

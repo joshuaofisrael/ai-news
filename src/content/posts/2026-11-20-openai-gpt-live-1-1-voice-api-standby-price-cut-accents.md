@@ -22,10 +22,6 @@ image:
   height: 720
 correction: ''
 sources:
-  - title: 'OpenAI Developers on X: GPT-Live-1.1 is now available in the API'
-    url: https://x.com/OpenAIDevs/status/2123506733524136446
-    publisher: OpenAI Developers on X
-    date: '2026-11-19'
   - title: GPT-Live-1.1 model page
     url: https://developers.openai.com/api/docs/models/gpt-live-1.1
     publisher: OpenAI
@@ -33,6 +29,10 @@ sources:
   - title: Managing GPT-Live sessions
     url: https://developers.openai.com/api/docs/guides/live-conversations
     publisher: OpenAI
+    date: '2026-11-19'
+  - title: 'OpenAI Developers on X: GPT-Live-1.1 is now available in the API'
+    url: https://x.com/OpenAIDevs/status/2123506733524136446
+    publisher: OpenAI Developers on X
     date: '2026-11-19'
 ---
 

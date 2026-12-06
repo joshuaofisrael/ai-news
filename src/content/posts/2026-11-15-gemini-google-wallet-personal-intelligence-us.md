@@ -21,6 +21,10 @@ image:
   height: 720
 correction: ''
 sources:
+  - title: Connect Google Wallet to Gemini for personal finance insights
+    url: https://blog.google/innovation-and-ai/products/gemini-app/google-wallet-gemini-app/
+    publisher: Google
+    date: '2026-11-13'
   - title: Google adds Wallet to Gemini for finance insights
     url: https://www.testingcatalog.com/google-adds-wallet-to-gemini-for-finance-insights/
     publisher: TestingCatalog
@@ -31,7 +35,7 @@ sources:
     date: '2026-11-13'
 ---
 
-Google has started letting Gemini answer questions using a person's Google Wallet data. As of 13 November, every Gemini app user in the US can connect Wallet on Android, iOS and the web, [Talk Android reports](https://www.talkandroid.com/535020-google-wallet-gemini-personal-finance/), citing Google's announcement.
+Google's post, [Connect Google Wallet to Gemini for personal finance insights](https://blog.google/innovation-and-ai/products/gemini-app/google-wallet-gemini-app/), says that as of 13 November every Gemini app user in the US can connect Wallet on Android, iOS and the web. [Talk Android](https://www.talkandroid.com/535020-google-wallet-gemini-personal-finance/) reported the same announcement.
 
 ## How it works
 

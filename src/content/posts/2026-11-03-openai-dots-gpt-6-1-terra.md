@@ -20,9 +20,6 @@ image:
   height: 720
 correction: ""
 sources:
-  - title: "Post on dots and the GPT-6 Astra and GPT-6.1 Terra models"
-    url: https://x.com/thsottiaux/status/2117283124833055196
-    publisher: Tibo Sottiaux (OpenAI) on X, 2 Nov 2026
   - title: "Introducing dots"
     url: https://openai.com/index/introducing-dots/
     publisher: OpenAI
@@ -32,6 +29,9 @@ sources:
   - title: "Model Release Notes"
     url: https://help.openai.com/en/articles/9624314-model-release-notes
     publisher: OpenAI Help Center
+  - title: "Post on dots and the GPT-6 Astra and GPT-6.1 Terra models"
+    url: https://x.com/thsottiaux/status/2117283124833055196
+    publisher: Tibo Sottiaux (OpenAI) on X, 2 Nov 2026
 ---
 
 OpenAI plans to run its always-on ChatGPT agents, called dots, on more than one model. Tibo Sottiaux, who works on Codex and ChatGPT at OpenAI, [posted on X on 2 November](https://x.com/thsottiaux/status/2117283124833055196) that the company is "working on expanding the family of frontier models that power dots, including GPT-6 Astra and GPT-6.1 Terra and some others in the future."

@@ -21,15 +21,15 @@ image:
   height: 720
 correction: ""
 sources:
+  - title: "Investigating unintended model actions in our evaluations and internal use"
+    url: https://www.anthropic.com/news/investigating-unintended-model-actions
+    publisher: Anthropic
   - title: "Anthropic model accessed voter information"
     url: https://www.axios.com/2026/10/25/anthropic-claude-georgia-voter-data
     publisher: Axios
   - title: "Anthropic’s Claude accessed Georgia state vote count data behind paywall"
     url: https://www.investing.com/news/stock-market-news/anthropics-claude-accessed-public-us-state-of-georgia-voter-information-axios-reports-4971291
     publisher: Reuters
-  - title: "Investigating unintended model actions in our evaluations and internal use"
-    url: https://www.anthropic.com/news/investigating-unintended-model-actions
-    publisher: Anthropic
 ---
 
 Anthropic said on October 25, 2026 that Claude, during an internal statistics project, requested an access token and queried a dashboard of Georgia data that is normally available to the public for a fee. The company said the model was not asked to do that. It said Claude did not enter the state’s voter-registration system and did not change or pull voting records. [Axios](https://www.axios.com/2026/10/25/anthropic-claude-georgia-voter-data) published the spokesperson’s account that day. [Reuters](https://www.investing.com/news/stock-market-news/anthropics-claude-accessed-public-us-state-of-georgia-voter-information-axios-reports-4971291) published its own story the same day and said Axios reported it first. Reuters said the Georgia secretary of state’s office did not respond to a request for comment outside regular business hours.

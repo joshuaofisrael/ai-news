@@ -20,9 +20,6 @@ image:
   height: 720
 correction: ""
 sources:
-  - title: "Post announcing Hy4"
-    url: https://x.com/TencentHunyuan/status/2117870250838630539
-    publisher: Tencent Hunyuan on X, 4 Nov 2026
   - title: "Tencent Launches Hy4, Joining the Ranks of the World’s Leading Open-Source AI Models"
     url: https://www.tencent.com/tencent-launches-hy4-joining-the-ranks-of-the-worlds-leading-open-source-ai-models/
     publisher: Tencent
@@ -35,6 +32,9 @@ sources:
   - title: "Tencent rolls out AI model trained on limited cybersecurity data amid hacking fears"
     url: https://www.channelnewsasia.com/business/tencent-rolls-out-ai-model-trained-limited-cybersecurity-data-amid-hacking-fears-6523736
     publisher: CNA
+  - title: "Post announcing Hy4"
+    url: https://x.com/TencentHunyuan/status/2117870250838630539
+    publisher: Tencent Hunyuan on X, 4 Nov 2026
 ---
 
 Tencent has released Hy4, the latest version of its Hy large language model, adding the ability to understand images and operate computers for the first time. The company's AI team [announced it on X on 4 November](https://x.com/TencentHunyuan/status/2117870250838630539): "Hy4 is here, new with vision. Firmly among the leading open models."

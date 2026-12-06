@@ -21,12 +21,12 @@ image:
   height: 720
 correction: ""
 sources:
-  - title: "OpenAI on X: Introducing GPT-6 Cyber"
-    url: https://x.com/OpenAI/status/2118390190246879554
-    publisher: OpenAI on X, 5 Nov 2026
   - title: "GPT-6 Cyber: Advancing the frontier of aligned cybersecurity agents"
     url: https://openai.com/index/introducing-gpt-6-cyber
     publisher: OpenAI, 5 Nov 2026
+  - title: "OpenAI on X: Introducing GPT-6 Cyber"
+    url: https://x.com/OpenAI/status/2118390190246879554
+    publisher: OpenAI on X, 5 Nov 2026
 ---
 
 OpenAI [posted on X](https://x.com/OpenAI/status/2118390190246879554) on 5 November 2026 that it is shipping a dedicated cybersecurity model. The company framed the release as a step that couples more capable security research with stricter respect for the boundaries researchers set.

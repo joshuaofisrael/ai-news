@@ -21,6 +21,12 @@ image:
   height: 720
 correction: ""
 sources:
+  - title: "Gemini Omni 1.2 Flash: 15-second video and lower pricing"
+    url: https://blog.google/innovation-and-ai/technology/developers-tools/introducing-gemini-omni-1-2-flash/
+    publisher: Google The Keyword, 5 Nov 2026
+  - title: "Gemini Omni 1.2 Flash now GA on Google Cloud"
+    url: https://cloud.google.com/blog/products/ai-machine-learning/gemini-omni-1-2-flash-generally-available
+    publisher: Google Cloud Blog, 5 Nov 2026
   - title: "Google on X: Meet Gemini Omni 1.2 Flash"
     url: https://x.com/Google/status/2118390406316728555
     publisher: Google on X, 5 Nov 2026
@@ -30,12 +36,6 @@ sources:
   - title: "Google on X: rollout across Cloud, Flow, Vids, Ads, AI Studio, Gemini app"
     url: https://x.com/Google/status/2118390413870412082
     publisher: Google on X, 5 Nov 2026
-  - title: "Gemini Omni 1.2 Flash: 15-second video and lower pricing"
-    url: https://blog.google/innovation-and-ai/technology/developers-tools/introducing-gemini-omni-1-2-flash/
-    publisher: Google The Keyword, 5 Nov 2026
-  - title: "Gemini Omni 1.2 Flash now GA on Google Cloud"
-    url: https://cloud.google.com/blog/products/ai-machine-learning/gemini-omni-1-2-flash-generally-available
-    publisher: Google Cloud Blog, 5 Nov 2026
 ---
 
 Google [posted on X](https://x.com/Google/status/2118390406316728555) on 5 November 2026 that Gemini Omni 1.2 Flash, its updated video generation model from Google DeepMind, is rolling out with longer clips, conversational editing and a lower API price. Google AI Studio [posted the same day](https://x.com/GoogleAIStudio/status/2118390015382454491) that the model is available in AI Studio and the Gemini API.
