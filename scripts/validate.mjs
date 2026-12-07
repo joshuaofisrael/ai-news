@@ -236,10 +236,29 @@ for (const file of htmlFiles) {
     if (!robots.includes("noindex") && n < 3) fail(`${rel} has ${n} stories and should be noindex`);
   }
   if (robots.includes("noindex")) noindexPages.push(canonical);
-  // GA4 must only load through the consent script, with Consent Mode v2 defaulting to denied.
-  if (/<script[^>]+googletagmanager\.com/i.test(html)) fail(`${rel} loads gtag.js directly instead of after consent`);
-  if (!/gtag\('consent','default',\{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'denied'/.test(html)) fail(`${rel} is missing Consent Mode v2 default-denied`);
-  if (!html.includes('consent.js" data-ga="G-V3LFT40PLN"')) fail(`${rel} is missing the GA4 consent loader`);
+  // GA4 loads on every page (Consent Mode v2 advanced). The region default denies analytics storage. The global default grants it. A stored Reject is applied before config. Ads storage stays denied.
+  const headEnd = html.indexOf("</head>");
+  const gtagSrc = `https://www.googletagmanager.com/gtag/js?id=${site.ga4Id}`;
+  const gtagAt = html.indexOf(gtagSrc);
+  if (gtagAt < 0 || gtagAt > headEnd) fail(`${rel} is missing unconditional gtag.js in <head>`);
+  const regionDefault = "gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'denied',region:['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IE','IT','LV','LT','LU','MT','NL','PL','PT','RO','SK','SI','ES','SE','IS','LI','NO','GB','CH'],wait_for_update:500});";
+  const globalDefault = "gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'granted'});";
+  const regionAt = html.indexOf(regionDefault);
+  const globalAt = html.indexOf(globalDefault);
+  if (regionAt < 0 || regionAt > headEnd) fail(`${rel} is missing the region Consent Mode default`);
+  if (globalAt < 0 || globalAt > headEnd) fail(`${rel} is missing the global Consent Mode default`);
+  if (regionAt > globalAt) fail(`${rel} region consent default must come before the global default`);
+  const deniedUpdate = "gtag('consent','update',{analytics_storage:'denied'})";
+  const grantedUpdate = "gtag('consent','update',{analytics_storage:'granted'})";
+  const configAt = html.indexOf(`gtag('config', '${site.ga4Id}'`);
+  if (configAt < 0 || configAt > headEnd) fail(`${rel} is missing the gtag config call in <head>`);
+  if (html.indexOf(deniedUpdate) < 0 || html.indexOf(deniedUpdate) > configAt) fail(`${rel} stored Reject must set analytics_storage denied before config`);
+  if (html.indexOf(grantedUpdate) < 0 || html.indexOf(grantedUpdate) > configAt) fail(`${rel} stored Accept must set analytics_storage granted before config`);
+  if (html.indexOf(deniedUpdate) > html.indexOf(grantedUpdate)) fail(`${rel} stored Reject must be checked before stored Accept`);
+  if (!html.includes('consent.js" data-ga="' + site.ga4Id + '"')) fail(`${rel} is missing the cookie banner script`);
+  if (/ad_storage:'granted'|ad_user_data:'granted'|ad_personalization:'granted'|ga-disable-|type="text\/plain"[^>]*googletagmanager/.test(html)) {
+    fail(`${rel} still gates Google Analytics or grants ads storage`);
+  }
   // AdSense detached 21 Nov 2026 until the account is approved (see seo-central/site-seo-rules.md). Do not re-add.
   if (html.includes("adsbygoogle.js") || html.includes("google-adsense-account")) fail(`${rel} has the AdSense tag; it stays off until this site is active in seo-central/adsense-queue.md`);
 
@@ -351,6 +370,13 @@ for (const file of htmlFiles) {
   }
   if (pagePath === "privacy/index.html" && !/FormSubmit\.co is the processor/.test(html)) {
     fail(`${rel} must name FormSubmit as the message processor`);
+  }
+  if (pagePath === "privacy/index.html") {
+    if (/not loaded until you choose Accept|is not loaded unless you click Accept/i.test(html)) {
+      fail(`${rel} still says Google Analytics is not loaded until Accept`);
+    }
+    if (!html.includes("Google Analytics loads on every visit")) fail(`${rel} must say Google Analytics loads on every visit`);
+    if (!html.includes("cookieless pings")) fail(`${rel} must describe cookieless pings before Accept`);
   }
   const footer = html.split('<footer class="site-footer">')[1]?.split("</footer>")[0] || "";
   if (!linksToContact(footer, file)) fail(`${rel} footer does not link to the contact page`);
@@ -695,6 +721,20 @@ for (const file of sourceFiles) {
   const text = await readFile(file, "utf8");
   for (const pattern of banned) {
     if (pattern.test(text)) fail(`source ${path.relative(sourceRoot, file)} still contains ${pattern}`);
+  }
+}
+
+const consentJs = await readText(path.join("assets", "js", "consent.js"));
+if (consentJs) {
+  if (/googletagmanager\.com/.test(consentJs)) fail("consent.js still injects gtag.js");
+  if (/ga-disable-/.test(consentJs)) fail("consent.js sets a ga-disable flag");
+  if (/type\s*=\s*["']text\/plain["']/.test(consentJs)) fail("consent.js uses a text/plain loader");
+  if (/ad_storage\s*:\s*["']granted["']|ad_user_data\s*:\s*["']granted["']|ad_personalization\s*:\s*["']granted["']/.test(consentJs)) {
+    fail("consent.js grants ads storage");
+  }
+  if (!consentJs.includes("mtm-analytics-consent")) fail("consent.js dropped the consent storage key");
+  if (!consentJs.includes('analytics_storage: v === "granted" ? "granted" : "denied"')) {
+    fail("consent.js does not update analytics_storage from the banner choice");
   }
 }
 
