@@ -2,7 +2,7 @@
 title: "OpenAI's Sottiaux: dots will add GPT-6.1 Terra and more models"
 description: "OpenAI's Tibo Sottiaux says dots, ChatGPT's always-on agents, will run on more models, including GPT-6.1 Terra. No date, price or new plan was given."
 date: 2026-11-03T08:05:00.000Z
-updated: "2026-11-03T08:05:00.000Z"
+updated: "2026-12-09T18:30:00.000Z"
 category: tools-products
 tags:
   - openai
@@ -13,6 +13,7 @@ draft: false
 image:
   src: /images/stories/openai-dots-gpt-6-1-terra.webp
   alt: A laptop on a dark desk showing a simple branching diagram of connected nodes, suggesting one task routed to several models, with no people, logos, or readable text.
+  caption: "The laptop showing a branching diagram of connected nodes is an illustration, not a photograph of dots routing work across models."
   credit: "Image: AI Headline Hub"
   source_url: https://github.com/joshuaofisrael/ai-news/blob/main/src/assets/photos/stories/openai-dots-gpt-6-1-terra.jpg
   licence: AI Headline Hub
@@ -57,3 +58,5 @@ The [OpenAI Help Center release notes](https://help.openai.com/en/articles/96243
 - **Billing.** It is not clear how usage allowances will count when a dot mixes Astra and Terra.
 
 Readers following OpenAI's agent products can find earlier coverage on the [AI agents hub](/topics/ai-agents/) and the [OpenAI hub](/topics/openai/).
+
+Tibo Sottiaux's post says dots will gain a wider set of frontier models, and he names GPT-6 Astra and GPT-6.1 Terra among them. That is a staff member describing a plan for the product. It is not the release note that would list a date, a price, and who can select the model today.

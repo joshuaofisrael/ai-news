@@ -2,7 +2,7 @@
 title: "Meta launches a $35bn stock sale and plans $60bn more"
 description: "Meta is selling about $35bn of stock and plans a further $60bn at-the-market programme. It puts this year’s AI capital spending at $135–145bn."
 date: 2026-10-26T18:00:00.000Z
-updated: "2026-10-27T14:15:00.000Z"
+updated: "2026-12-09T18:30:00.000Z"
 category: industry-business
 tags:
   - infrastructure
@@ -14,6 +14,7 @@ draft: false
 image:
   src: /images/stories/meta-95-billion-equity-plan.webp
   alt: An aerial view of a large data center campus under construction at golden hour, with cranes and a substation and no people, logos, or signage.
+  caption: "An aerial view of a large data center campus under construction at golden hour, with cranes and a substation,."
   credit: "Image: AI Headline Hub"
   source_url: https://github.com/joshuaofisrael/ai-news/blob/main/src/assets/photos/stories/meta-95-billion-equity-plan.jpg
   licence: AI Headline Hub
@@ -50,3 +51,6 @@ Meta's materials put 2026 capital expenditure at $135 billion to $145 billion. T
 Big tech has mostly paid for AI from cash flow and debt. A sale of new shares on this scale, plus chipmakers saying they might buy in, shows how far [AI infrastructure](/topics/ai-infrastructure/) costs have outgrown even very large operating budgets. It also links suppliers more closely to their biggest customer. Existing shareholders face dilution in exchange for faster capacity.
 
 Related reporting: [SpaceX, Musk and GPU debt](/2026/10/26/spacex-musk-gpu-debt/) · [Commerce awards for chips, power and R&D](/2026/10/24/commerce-chips-power-rd-awards/) · [Anthropic files for its IPO](/2026/10/26/anthropic-files-s1-ipo/)
+
+## Two sales, then a plan
+Meta's 26 October announcement splits the money. One piece is a stock sale it is doing. Another figure is spending it says it plans, including AI. Adding them into a single "$95 billion" cheque erases the difference between capital raised and capital the company says it intends to spend.

@@ -2,7 +2,7 @@
 title: Google DeepMind releases AlphaGenome 2, predicting DNA variant effects cell by cell
 description: AlphaGenome 2 predicts how DNA variants act in specific cell types and finds nearly twice as many expression-changing variants, DeepMind says.
 date: '2026-11-12T12:55:00.000Z'
-updated: '2026-11-12T12:55:00.000Z'
+updated: "2026-12-09T18:30:00.000Z"
 category: models-research
 tags:
   - google-deepmind
@@ -14,6 +14,7 @@ draft: false
 image:
   src: /images/stories/alphagenome-2-cell-type-dna-variant-model.webp
   alt: Scientist seen from behind at a microscope beside a molecular structure on a monitor, no logos or readable text
+  caption: "A scientist seen from behind at a microscope, beside a molecular structure on a monitor,."
   credit: "Image: AI Headline Hub"
   source_url: https://github.com/joshuaofisrael/ai-news/blob/main/src/assets/photos/stories/alphagenome-2-cell-type-dna-variant-model.jpg
   licence: AI Headline Hub
@@ -44,3 +45,5 @@ According to DeepMind, AlphaGenome 2 was trained on bulk and single cell data fr
 [The Verge reported](https://www.theverge.com/ai-artificial-intelligence/1031524/google-deepmind-alphagenome-2-genetic-ai-model) that the new model will not replace the original soon. DeepMind genomics lead Žiga Avsec told the outlet its finer predictions are more expensive to compute, which is why the genome-wide AlphaGenome Atlas released in September was built with the earlier model.
 
 DeepMind states that AlphaGenome and AlphaGenome 2 are for research use only and have not been validated or approved for clinical or diagnostic purposes. The results described here are the company's own and have not been independently replicated by AI Headline Hub.
+
+DeepMind's 11 November post releases AlphaGenome 2 for people studying how a DNA variant behaves in a given cell type. The access line on that post is research use. A clinic looking for a diagnostic clearance will not find one there.

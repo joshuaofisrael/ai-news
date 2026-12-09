@@ -2,7 +2,7 @@
 title: "TeraWulf secures Google credit backstop for ~$19B Anthropic lease at Kentucky Justified campus"
 description: "TeraWulf said Google will credit-support project debt for Anthropic's ~$19B Justified leases in Kentucky and signed a Fluor EPC for three buildings, ready from late 2027 through Q2 2028."
 date: 2026-11-05T14:30:00.000Z
-updated: "2026-11-05T14:30:00.000Z"
+updated: "2026-12-09T18:30:00.000Z"
 category: industry-business
 tags:
   - anthropic
@@ -14,6 +14,7 @@ draft: false
 image:
   src: /images/stories/terawulf-google-anthropic-justified-kentucky.webp
   alt: Aerial view of a large rural data-center campus with long windowless halls and transmission lines, no logos or readable text
+  caption: "The aerial view of a rural data-center campus with long halls and transmission lines is an illustration, not a photograph of the Justified financing."
   credit: "Image: AI Headline Hub"
   source_url: https://github.com/joshuaofisrael/ai-news/blob/main/src/assets/photos/stories/terawulf-google-anthropic-justified-kentucky.jpg
   licence: AI Headline Hub
@@ -49,3 +50,5 @@ TeraWulf said the Fluor EPC covers engineering, procurement, construction, testi
 ## Why it matters (analysis)
 
 Long-dated AI leases are only as bankable as the credit stack behind them. Pairing Anthropic's contracted demand with Google credit support and a named EPC partner is TeraWulf's attempt to turn a Kentucky campus into financeable infrastructure rather than a speculative build. Delivery still depends on power, labour and whether GMP pricing and milestones hold—risks the company lists in its forward-looking statements. This desk did not independently verify lease economics or Google's contractual step-in rights beyond the cited press release, 8-K and CoinDesk report.
+
+The Kentucky lease, the Google credit backstop, and the Fluor construction contract answer different questions. One is who pays if the rent slips. One is who builds the halls and on what schedule. One is the demand Anthropic is attached to. About $19 billion is the scale of the lease in the financing story, not a single invoice.

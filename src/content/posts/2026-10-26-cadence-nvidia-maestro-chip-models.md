@@ -2,7 +2,7 @@
 title: "Cadence and Nvidia launch Maestro models for chip design"
 description: "Cadence's Maestro models, built on Nvidia Nemotron, are for chip-design agents. Cadence claims up to 30% better results and up to 5x token efficiency."
 date: 2026-10-26T18:00:00.000Z
-updated: "2026-10-27T14:15:00.000Z"
+updated: "2026-12-09T18:30:00.000Z"
 category: tools-products
 tags:
   - chips
@@ -14,6 +14,7 @@ draft: false
 image:
   src: /images/stories/cadence-nvidia-maestro-chip-models.webp
   alt: A silicon wafer with iridescent chip dies resting in a carrier in a cleanroom, with no people, logos, or readable text.
+  caption: "A silicon wafer with iridescent chip dies in a carrier in a cleanroom."
   credit: "Image: AI Headline Hub"
   source_url: https://github.com/joshuaofisrael/ai-news/blob/main/src/assets/photos/stories/cadence-nvidia-maestro-chip-models.jpg
   licence: AI Headline Hub
@@ -50,3 +51,5 @@ Paul Cunningham of Cadence told [The Next Platform](https://www.nextplatform.com
 Chip design is skilled, slow work, and design tools are a bottleneck for the [AI infrastructure](/topics/ai-infrastructure/) boom. Specialised models that understand EDA tasks could cut costs if the claims hold up. They also tie Nvidia's model stack into the tools used to design rival chips. This connects to broader questions about [AI and work](/topics/ai-and-work/), since vendors are pitching agents as productivity multipliers for engineers.
 
 Related reporting: [Commerce awards for chips, power and R&D](/2026/10/24/commerce-chips-power-rd-awards/) · [Musk’s statement that SpaceX closed debt for GPUs](/2026/10/26/spacex-musk-gpu-debt/) · [what this desk means by an AI agent](/explainers/what-is-an-ai-agent/) · [Meta's $35bn stock sale for AI](/2026/10/26/meta-95-billion-equity-plan/)
+
+StreetInsider's 26 October account is Cadence describing Maestro, a set of models built with Nvidia for chip design. The "up to" figures in that account are Cadence's ceilings for different jobs. They do not add. A designer who needs one of those jobs should read which model Cadence attached to it.

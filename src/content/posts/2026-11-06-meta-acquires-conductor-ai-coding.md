@@ -2,7 +2,7 @@
 title: "Meta acquires Conductor, an AI coding startup for multi agent workflows"
 description: "Meta has acquired Conductor, whose product helps developers run and coordinate multiple coding agents. Terms were not disclosed. Conductor Cloud shuts on 20 November 2026."
 date: 2026-11-06T13:00:00.000Z
-updated: "2026-11-06T13:00:00.000Z"
+updated: "2026-12-09T18:30:00.000Z"
 category: industry-business
 tags:
   - meta
@@ -13,6 +13,7 @@ draft: false
 image:
   src: /images/stories/meta-acquires-conductor-ai-coding.webp
   alt: "Silicon wafer on a cleanroom bench under soft overhead lights with no logos or readable text"
+  caption: "A silicon wafer on a cleanroom bench under soft overhead lights."
   credit: "Image: AI Headline Hub"
   source_url: https://github.com/joshuaofisrael/ai-news/blob/main/src/assets/photos/stories/meta-acquires-conductor-ai-coding.jpg
   licence: AI Headline Hub
@@ -45,3 +46,5 @@ Conductor says it is joining Meta. TechCrunch independently reported the acquisi
 ## Caveats
 
 Deal terms remain private. Product plans after the cloud shutdown are not detailed beyond critical updates for the local app. This article does not treat the acquisition as a signal about Meta's competitive position beyond what the named sources say.
+
+Conductor's own announcement gives cloud customers a shutdown date of 20 November 2026 and says the local app continues. The price Meta paid is not disclosed. If your team runs Conductor Cloud, that date is the one to put on a calendar. The acquisition price is a blank.

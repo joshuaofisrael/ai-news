@@ -2,7 +2,7 @@
 title: "OpenAI closes about $11 billion at a $1.25 trillion valuation"
 description: "Reports say OpenAI has completed an initial roughly $11 billion close in a funding round valuing the company at $1.25 trillion, short of earlier $30 billion talk."
 date: 2026-11-07T12:20:00.000Z
-updated: "2026-11-07T12:20:00.000Z"
+updated: "2026-12-09T18:30:00.000Z"
 category: funding
 tags:
   - openai
@@ -14,6 +14,7 @@ draft: false
 image:
   src: /images/stories/openai-11b-raise-1-25t-valuation.webp
   alt: "Empty glass conference table under soft office lights with unmarked notebooks"
+  caption: "The empty glass conference table and unmarked notebooks are an illustration, not a photograph of the reported funding close."
   credit: "Image: AI Headline Hub"
   source_url: https://github.com/joshuaofisrael/ai-news/blob/main/src/assets/photos/stories/openai-11b-raise-1-25t-valuation.jpg
   licence: AI Headline Hub
@@ -53,3 +54,5 @@ TechCrunch noted that the news arrived the same day Bloomberg separately reporte
 An initial close can lock early capital while leaving room for later commitments. Until OpenAI or its lead investors publish confirmed terms, the $11 billion figure, the $1.25 trillion valuation and the possible ~$20 billion total remain reported ranges rather than settled company disclosures.
 
 For enterprise buyers and developers watching OpenAI’s balance sheet, the practical takeaway is modest: capital continues to flow into the lab, but at a lower headline valuation ambition than earlier $30 billion / higher-valuation talk suggested.
+
+TechCrunch, citing Bloomberg, describes about $11 billion as an initial close toward a round that could reach about $20 billion, at a $1.25 trillion valuation. Unite.AI's Reuters summary names SoftBank and MGX via people familiar with the matter, and a step down from $1.5 trillion. OpenAI had not posted the terms. The March round those pieces cite, $122 billion committed at an $852 billion valuation, is an earlier close.

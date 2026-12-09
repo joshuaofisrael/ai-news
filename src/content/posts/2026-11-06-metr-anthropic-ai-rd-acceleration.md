@@ -2,7 +2,7 @@
 title: "METR: Anthropic’s model progress likely ~2x historical pace, mostly from AI in R&D"
 description: "METR’s 5 Nov 2026 assessment says Anthropic is likely improving well-specified task capabilities at about twice the March 2024–October 2025 rate, mostly from AI used in R&D."
 date: 2026-11-06T13:22:00.000Z
-updated: "2026-11-06T13:22:00.000Z"
+updated: "2026-12-09T18:30:00.000Z"
 category: models-research
 tags:
   - anthropic
@@ -14,6 +14,7 @@ draft: false
 image:
   src: /images/stories/metr-anthropic-ai-rd-acceleration.webp
   alt: Open-plan AI research lab with whiteboards and laptops, no faces logos or readable text.
+  caption: "The open-plan research lab with whiteboards and laptops is an illustration, not a photograph of METR's review inside Anthropic."
   credit: "Image: AI Headline Hub"
   source_url: https://github.com/joshuaofisrael/ai-news/blob/main/src/assets/photos/stories/metr-anthropic-ai-rd-acceleration.jpg
   licence: AI Headline Hub
@@ -50,3 +51,5 @@ Associated Press and Reuters coverage of the same report summarizes METR’s ~2x
 ## Caveats
 
 All quantitative claims above are METR’s (or secondary reporting of METR’s). Anthropic’s internal data were not independently re-measured for this article. METR itself stresses uncertainty bands and redactions. Treat the ~2x / ~80% figures as METR’s stated judgments, not confirmed ground truth.
+
+METR's note says Anthropic's pace looks like about twice a historical baseline, and it says most of that comes from AI used inside research and development. The report gives a band, not only the midpoint people will quote. METR had access this story does not reproduce. Quote the band if you quote the multiple.

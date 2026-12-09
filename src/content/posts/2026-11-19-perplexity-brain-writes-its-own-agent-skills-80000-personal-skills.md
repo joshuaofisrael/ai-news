@@ -2,7 +2,7 @@
 title: Perplexity's agent now writes its own skills by watching how you work, and it has already written 80,000 of them
 description: Perplexity says Brain, the personalisation system in its Computer agent, now creates and updates reusable skills from your past sessions. It reports 80,000+ personal skills written for 20,000+ users since August.
 date: '2026-11-19T17:20:00.000Z'
-updated: '2026-11-19T17:20:00.000Z'
+updated: "2026-12-09T18:30:00.000Z"
 category: tools-products
 tags:
   - perplexity
@@ -14,6 +14,7 @@ draft: false
 image:
   src: /images/stories/perplexity-brain-writes-its-own-agent-skills-80000-personal-skills.webp
   alt: Desk with an empty headset and abstract chat bubble graphics on a monitor, no people, logos or readable text
+  caption: "A desk with an empty headset and abstract chat bubble graphics on a monitor."
   credit: "Image: AI Headline Hub"
   source_url: https://github.com/joshuaofisrael/ai-news/blob/main/src/assets/photos/stories/perplexity-brain-writes-its-own-agent-skills-80000-personal-skills.jpg
   licence: AI Headline Hub
@@ -58,3 +59,5 @@ The feature is available to US Max subscribers, switched on by default for eligi
 ## Our read
 
 Analysis: agents that learn your habits are only as good as their brakes. The cap of 10 skills and the human sign-off on shared skills are the right instincts; the open question is how this works once skills are shared across whole teams, which Perplexity says comes next.
+
+Perplexity's Thursday post says Brain now writes skills by watching how you work, and that it has already written 80,000 of them across users. Your own list is capped at 10, with a retirement step and a written reason. The 80,000 is the company's stock. The 10 is the limit on one account.

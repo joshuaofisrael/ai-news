@@ -2,7 +2,7 @@
 title: Microsoft will license MAI model weights so companies can run and customise them in their own Azure tenants
 description: Announced at Ignite, MAI Licensed Weights is coming soon through Microsoft's Frontier Company engagements. Microsoft has not published prices or licence terms.
 date: '2026-11-18T13:40:00.000Z'
-updated: '2026-11-18T13:40:00.000Z'
+updated: "2026-12-09T18:30:00.000Z"
 category: industry-business
 tags:
   - microsoft
@@ -15,6 +15,7 @@ draft: false
 image:
   src: /images/stories/microsoft-mai-licensed-weights-azure-ignite-2026.webp
   alt: Foggy hyperscale data centre campus beside a river, no people, logos or readable text
+  caption: "A foggy hyperscale data centre campus beside a river."
   credit: "Image: AI Headline Hub"
   source_url: https://github.com/joshuaofisrael/ai-news/blob/main/src/assets/photos/stories/microsoft-mai-licensed-weights-azure-ignite-2026.jpg
   licence: AI Headline Hub
@@ -51,3 +52,5 @@ The licensing plan came alongside a wider [MAI launch at Ignite](https://microso
 ## Our read
 
 Analysis: licensed weights put Microsoft between closed, hosted models and open-weight downloads. Companies get more control without Microsoft giving the weights away. Whether it catches on will depend on the licence terms and prices, which Microsoft has not yet shared.
+
+At Ignite on Tuesday, Microsoft's AI post introduced MAI Licensed Weights on Azure. The offer is control: customers license weights rather than only calling an endpoint. Customer results in the post are Microsoft's citations. The licence text itself is not pasted into that blog.

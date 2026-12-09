@@ -2,7 +2,7 @@
 title: OpenAI’s new voice model can listen while it talks, and now it costs less to keep it waiting
 description: OpenAI released GPT-Live-1.1 in its API. The full-duplex voice model has steadier accents across languages and a new standby rate of $0.02 a minute when a WebRTC session is paused, against $0.05 a minute when active.
 date: '2026-11-20T13:55:00.000Z'
-updated: '2026-11-20T13:55:00.000Z'
+updated: "2026-12-09T18:30:00.000Z"
 category: tools-products
 tags:
   - openai
@@ -15,6 +15,7 @@ draft: false
 image:
   src: /images/stories/openai-gpt-live-1-1-voice-api-standby-price-cut-accents.webp
   alt: Studio microphone in front of a screen showing an abstract audio waveform, no people, logos or readable text
+  caption: "A studio microphone in front of a screen showing an abstract audio waveform."
   credit: "Image: AI Headline Hub"
   source_url: https://github.com/joshuaofisrael/ai-news/blob/main/src/assets/photos/stories/openai-gpt-live-1-1-voice-api-standby-price-cut-accents.jpg
   licence: AI Headline Hub
@@ -55,3 +56,5 @@ For customer-service lines or voice assistants that spend much of a call waiting
 Voice is becoming a main way people use AI agents, and the companies building them care about two things: whether the bot sounds natural and what a long call costs. GPT-Live-1.1 targets both. It joins a busy month for OpenAI, covered in our story on [the GPT-6.2 launch](/2026/11/18/openai-gpt-6-2-astra-sol-launch-altman-ultrafast/).
 
 OpenAI did not publish benchmark numbers for the "more reliably" claim on the model page, which lists performance as "not specified".
+
+OpenAI Developers' Thursday post puts GPT-Live-1.1 in the API, with accents it compares to GPT-Live-1, and a lower price for time spent waiting. Active minutes and standby minutes are separate lines. The standby rate is on the model page. "More reliable" as a vibe is not the line item.

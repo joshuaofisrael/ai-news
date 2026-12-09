@@ -2,7 +2,7 @@
 title: DeepMind's AlphaProof Code formally verifies the Signal protocol's code
 description: Google DeepMind says its AlphaProof Code agents proved key security properties of Signal's cryptographic implementation in four weeks, a first at this depth.
 date: '2026-11-11T14:45:00.000Z'
-updated: '2026-11-11T14:45:00.000Z'
+updated: "2026-12-09T18:30:00.000Z"
 category: models-research
 tags:
   - google-deepmind
@@ -14,6 +14,7 @@ draft: false
 image:
   src: /images/stories/alphaproof-code-verifies-signal-protocol.webp
   alt: Glowing purple and cyan fiber-optic strands in close-up, no logos or text
+  caption: "The glowing purple and cyan fiber-optic strands are an illustration, not a photograph of the Signal verification work."
   credit: "Image: AI Headline Hub"
   source_url: https://github.com/joshuaofisrael/ai-news/blob/main/src/assets/photos/stories/alphaproof-code-verifies-signal-protocol.jpg
   licence: AI Headline Hub
@@ -46,3 +47,5 @@ Ehren Kret, Signal's chief technology officer, is quoted in the DeepMind post: "
 DeepMind says it is open-sourcing the formal verification artifacts and a technical paper. The blog presents the result as groundwork for verifying other critical software, and mentions pairing the techniques with automated defense agents such as CodeMender. Those are stated research aims, not independent tests of other systems.
 
 The announcement landed the same week Google made [Gemini 4 Carbon](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available/) widely available. That product post also describes AlphaProof Code as a Carbon-assisted formal verification project on Signal's protocol.
+
+DeepMind's 11 November account, from Kohli and Chaudhuri, says AlphaProof Code checked the Signal protocol's implementation. The lab's X post points at the same result. What was shown is a formal check of that code. The proof was not re-run for this story.

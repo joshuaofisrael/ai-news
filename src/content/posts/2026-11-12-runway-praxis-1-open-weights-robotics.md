@@ -2,7 +2,7 @@
 title: Runway releases Praxis-1 robot model with open weights under Apache 2.0
 description: Runway's 27B-parameter Praxis-1, which predicts video and robot actions together, is now downloadable for commercial use under Apache 2.0.
 date: '2026-11-12T12:10:00.000Z'
-updated: '2026-11-12T12:10:00.000Z'
+updated: "2026-12-09T18:30:00.000Z"
 category: models-research
 tags:
   - runway
@@ -14,6 +14,7 @@ draft: false
 image:
   src: /images/stories/runway-praxis-1-open-weights-robotics.webp
   alt: White robotic arm handling a vial in a bright research lab, no logos or readable text
+  caption: "A white robotic arm handling a vial in a bright research lab."
   credit: "Image: AI Headline Hub"
   source_url: https://github.com/joshuaofisrael/ai-news/blob/main/src/assets/photos/stories/runway-praxis-1-open-weights-robotics.jpg
   licence: AI Headline Hub
@@ -42,3 +43,5 @@ Runway calls Praxis-1 a world action model: it predicts what a scene will look l
 On performance, Runway says Praxis-1 tops NVIDIA's RoboLab-120 leaderboard among world action models, reaching 46.2% success over 1,200 episodes against 42.9% for FLUX 3 Action and 28.0% for π0.5. It also reports 80.0% success on SimplerEnv after fine-tuning on Google's RT-1 robot, which was not in its training data, compared with 52.4% for the original RT-1 policy. These are Runway's figures.
 
 The checkpoints are published in a [Hugging Face collection](https://huggingface.co/collections/runwayml/praxis-1) that includes a base model plus versions for single-arm DROID and bimanual YAM rigs, LeRobot layouts and 4-bit NVFP4 variants. Runway says the model supports full fine-tuning and LoRA and runs on NVIDIA hardware from data centre GPUs down to Jetson Thor on the robot itself, with hosted inference also offered.
+
+Runway's post puts Praxis-1 weights under Apache 2.0. That licence answers who may use them. The percentages in the same post are Runway's measurements of the robot model. Apache 2.0 does not vouch for those percentages.

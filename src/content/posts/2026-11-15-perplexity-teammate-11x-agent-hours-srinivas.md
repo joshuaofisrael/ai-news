@@ -2,7 +2,7 @@
 title: Perplexity CEO says Teammate agents now add 11 times more work hours a week than in September
 description: Aravind Srinivas says agent hours from Perplexity Teammate are now 11 times the September level, up from 7 times a week earlier. The figures are his own claims.
 date: '2026-11-15T14:00:00.000Z'
-updated: '2026-11-15T14:00:00.000Z'
+updated: "2026-12-09T18:30:00.000Z"
 category: industry-business
 tags:
   - perplexity
@@ -14,6 +14,7 @@ draft: false
 image:
   src: /images/stories/perplexity-teammate-11x-agent-hours-srinivas.webp
   alt: Aerial night city with glowing data streams connecting buildings, no logos or readable text
+  caption: "An aerial night city with glowing data streams between buildings."
   credit: "Image: AI Headline Hub"
   source_url: https://github.com/joshuaofisrael/ai-news/blob/main/src/assets/photos/stories/perplexity-teammate-11x-agent-hours-srinivas.jpg
   licence: AI Headline Hub
@@ -54,3 +55,5 @@ Perplexity launched Teammates, personal work agents that run tasks on a user's b
 ## Our read
 
 Analysis: the numbers describe Perplexity's own employees, a group that is likely to adopt the product faster than outside customers. They show how the company wants Teammate to be judged, in hours of work and cost per hour, but they are not yet evidence of how the agents perform for paying users.
+
+Srinivas's Saturday post, 14 November US Eastern, says Teammate is now producing 11 times as many agent hours a week as in September. Hours and dollars show up as separate remarks. The September baseline and the definition of an hour are not on a page this story can point you to.

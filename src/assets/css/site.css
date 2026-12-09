@@ -353,8 +353,20 @@ figcaption,
 
 .story-media figcaption {
   margin: 0;
-  padding: 0.45rem 0.7rem 0.6rem;
+  padding: 0.45rem 0.7rem 0.65rem;
   background: var(--card);
+}
+
+.story-media .caption {
+  margin: 0;
+  padding: 0.55rem 0.7rem 0;
+  background: var(--card);
+  color: var(--muted);
+  font-size: 0.92rem;
+}
+
+.story-media .caption + figcaption {
+  padding-top: 0.2rem;
 }
 
 .ai-label {

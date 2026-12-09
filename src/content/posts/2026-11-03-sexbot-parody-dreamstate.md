@@ -2,7 +2,7 @@
 title: "Viral 'Sexbot' Launch on X Is a Parody, Its Own Website Says"
 description: "Dreamstate founder Luis Vale's 'Sexbot' announcement drew hundreds of thousands of views. The product site says there is no robot and calls it a parody."
 date: 2026-11-03T20:50:00.000Z
-updated: "2026-11-03T20:50:00.000Z"
+updated: "2026-12-09T18:30:00.000Z"
 category: industry-business
 tags:
   - ai-companions
@@ -12,6 +12,7 @@ draft: false
 image:
   src: /images/stories/sexbot-parody-dreamstate.webp
   alt: "A smartphone lying on a wooden table in a dim apartment, with an empty armchair beside a rainy window at dusk"
+  caption: "The smartphone on a wooden table, with an empty armchair and a rainy window, is an illustration, not a photograph of the Sexbot posts or of Dreamstate."
   credit: "Image: AI Headline Hub"
   source_url: https://github.com/joshuaofisrael/ai-news/blob/main/src/assets/photos/stories/sexbot-parody-dreamstate.jpg
   licence: AI Headline Hub
@@ -54,3 +55,5 @@ Vale says the team raised $5M "to build it". AI Headline Hub found no investor a
 The pitch borrowed the language that real AI companion companies use, an always-available partner marketed as a remedy for loneliness, and the timing echoed recent consumer humanoid-robot launches that open with deposit-backed pre-orders. Replies under the post split between disgust, jokes and confusion, with many users asking whether it was real. X's own Grok assistant answered several of those replies by pointing to the site's parody disclosure.
 
 For marketers, the episode shows how cheaply a convincing hardware launch can now be staged with a video, a landing page and coordinated reposts. For readers, it is a reminder to check the link before treating a funding or product claim on social media as news.
+
+Luis Vale's post and Mary's post announce Sexbot, a $5 million raise, pre-orders, a video, and a waitlist. Vale's site calls the project a parody. The order page is where the price and the waitlist actually live. Open that page before repeating a product claim that only appears in the social posts.

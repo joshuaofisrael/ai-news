@@ -6,7 +6,7 @@ permalink: /contact/
 schemaKind: ContactPage
 tags:
   - page
-updated: 2026-10-23
+updated: 2026-12-09
 dek: A note to the desk. It is used only to reply.
 extraScripts:
   - /assets/js/contact.js
@@ -17,6 +17,10 @@ breadcrumbs:
     url: /contact/
 ---
 <p>{{ site.name }} is owned and operated by {{ site.legalName }}. {{ site.legalName }} does not publish a street address.</p>
+{% figureHtml "/images/hero/datacenter.webp", "Server racks glowing blue in a data-center corridor.", "The site's corridor picture, reused here so the contact page is not a bare form. It is not an office address." %}
+<p>Write when a story has a factual error, when a primary document says something the story missed, or when a page on this site is broken. The desk reads notes to reply, to correct a story, or to fix the site. It does not offer consulting, and a message is not a submission for publication unless you are pointing at a public document the desk can link.</p>
+<p>A correction is faster to check when you include three things. The URL of the page, the sentence that is wrong, and the document that shows the right version. A link beats a paraphrase. If the issue is a missing date or a figure that mixed a proposal with a closed deal, say which of those you think the source supports.</p>
+<p>Security reports about this website go through <a href="/.well-known/security.txt">security.txt</a>, not through a story tip. Do not send passwords, payment card numbers, or other secrets in any note.</p>
 <div id="contact-status" class="contact-status" role="status" aria-live="polite" aria-atomic="true" tabindex="-1"></div>
 <form id="contact-form" class="contact-form" method="post" action="/contact/" novalidate>
   <div class="hp" aria-hidden="true">
@@ -48,3 +52,9 @@ breadcrumbs:
 <p>If a story has a factual error, include the story URL, the sentence that is wrong, and the correction. A primary source helps. Read how fixes are shown on the <a href="/editorial-policy/">editorial policy</a> page.</p>
 <h2>Other ways to write</h2>
 <p><a href="{{ site.contactUrl }}">Open an issue on the project repository</a> if the form is unavailable. Report a vulnerability in this website through <a href="/.well-known/security.txt">security.txt</a>.</p>
+<h2>What happens after you send a note</h2>
+<p>The form hands the message to FormSubmit.co, which forwards it to the publisher. This site does not keep its own copy. There is no public tracker and no promised reply window, because the desk will not invent a service level it does not run. Corrections that check out are handled as the <a href="/editorial-policy/">editorial policy</a> describes: the story changes, and a factual error gets a note at the top.</p>
+<p>If you are looking for how the desk researches a page, that account is on <a href="/about/">About</a>. Advertising and analytics choices are on the <a href="/privacy/">privacy policy</a>. Neither of those pages is a place to send a tip. Use the form.</p>
+<h2>What the desk will not do with a note</h2>
+<p>A message does not buy coverage, and it does not pull a story because the subject dislikes the tone. The editorial policy says a takedown needs a claim that something is false or unlawful, and why a correction would not fix it. Praise and complaints about a headline are read. They are not a second editing desk.</p>
+<p>Do not ask the desk to tell you whether to buy a model, comply with a rule, or trust a medical or legal answer a chatbot gave you. The site does not do that work. If you are reporting a broken link, name the page and the link. If you are reporting a picture that implies a real event, name the page. The image policy is the standard the caption is supposed to meet.</p>

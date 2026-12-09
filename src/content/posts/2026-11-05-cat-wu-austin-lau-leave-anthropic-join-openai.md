@@ -2,7 +2,7 @@
 title: "Cat Wu and Austin Lau leave Anthropic for OpenAI"
 description: "Claude Code product lead Cat Wu is joining OpenAI to run Core Products PM, and growth marketer Austin Lau says he has also moved to OpenAI, both announcing on X."
 date: 2026-11-05T12:06:00.000Z
-updated: "2026-11-05T13:30:00.000Z"
+updated: "2026-12-09T18:30:00.000Z"
 category: industry-business
 tags:
   - openai
@@ -14,6 +14,7 @@ draft: false
 image:
   src: /images/stories/cat-wu-austin-lau-leave-anthropic-join-openai.webp
   alt: Empty glass-walled open office with two unused desks facing a city window at dusk, soft blue monitor glow, no people, no logos, no readable text.
+  caption: "The empty glass-walled office and two unused desks are an illustration, not a photograph of Wu or Lau leaving Anthropic."
   credit: "Image: AI Headline Hub"
   source_url: https://github.com/joshuaofisrael/ai-news/blob/main/src/assets/photos/stories/cat-wu-austin-lau-leave-anthropic-join-openai.jpg
   licence: AI Headline Hub
@@ -71,3 +72,5 @@ Lau’s post was shorter, and he did not name a title at OpenAI:
 [The Decoder](https://the-decoder.com/anthropic-loses-product-lead-catherine-wu-behind-claude-code-to-openai/) described Lau as a growth marketing manager moving from Anthropic to OpenAI. In his own words, he helped build Anthropic’s growth function. Treat secondary biography as such; the only primary claim in his post is that he has joined OpenAI.
 
 Talent moves are not product releases. Nothing in either post confirms roadmap changes at OpenAI or Anthropic. What is clear from the primary posts is that two Anthropic product and growth voices chose the same day to say they are now at OpenAI, and that Wu’s brief is Core Products under Sottiaux.
+
+Cat Wu's post is the text of her move: product management for Core Products at OpenAI, working with Sottiaux. A second Anthropic departure is in the same news cycle, with its own post. Her account stops where her thread stops. The other person's thread is a separate bio.

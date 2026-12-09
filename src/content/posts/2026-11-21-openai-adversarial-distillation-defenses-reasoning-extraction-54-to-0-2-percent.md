@@ -2,7 +2,7 @@
 title: OpenAI says rivals tried to copy its models' hidden reasoning, and its new defences cut one attack's success from 54% to 0.2%
 description: OpenAI says layered safeguards in GPT-6.2 Astra cut one reasoning-extraction attack’s success rate from 54.0% to 0.2%, and that it shares indicators of adversarial distillation with other labs.
 date: '2026-11-21T14:00:00.000Z'
-updated: '2026-11-21T14:00:00.000Z'
+updated: "2026-12-09T18:30:00.000Z"
 category: policy-regulation
 tags:
   - openai
@@ -15,6 +15,7 @@ draft: false
 image:
   src: /images/stories/openai-adversarial-distillation-defenses-reasoning-extraction-54-to-0-2-percent.webp
   alt: Single glowing key on a dark keyboard with soft bokeh, no people, logos or readable text
+  caption: "The single glowing key on a dark keyboard is an illustration, not a photograph of the distillation campaign or the new defences."
   credit: "Image: AI Headline Hub"
   source_url: https://github.com/joshuaofisrael/ai-news/blob/main/src/assets/photos/stories/openai-adversarial-distillation-defenses-reasoning-extraction-54-to-0-2-percent.jpg
   licence: AI Headline Hub
@@ -57,3 +58,5 @@ Per campaign, OpenAI looks for coordinated account patterns, enforces against wh
 ## Why it matters
 
 Frontier labs spend billions on training. If rivals can copy the results cheaply through the API, that money buys less of a lead, and copied models may not carry the original safety work. The numbers are OpenAI's own internal tests and have not been checked independently, so the next thing to watch is whether other labs publish similar results or report the same campaigns.
+
+OpenAI's posts describe a distillation campaign aimed at hidden reasoning, and they give the company's before and after: one attack's success falling from 54 percent to 0.2 percent after the new defences. Both numbers are OpenAI's, from OpenAI's measurement of that campaign. They are not an industry-wide rate.

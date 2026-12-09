@@ -2,7 +2,7 @@
 title: 200,000 people quietly installed Meta’s Muse agent in Chrome before Meta even announced it
 description: "Meta's Alexandr Wang announced a Muse Chrome extension that runs the agent from a sidebar using your logged-in sites. The store listing shows 200,000 users."
 date: '2026-11-20T14:10:00.000Z'
-updated: '2026-11-20T14:10:00.000Z'
+updated: "2026-12-09T18:30:00.000Z"
 category: tools-products
 tags:
   - meta
@@ -15,6 +15,7 @@ draft: false
 image:
   src: /images/stories/meta-muse-chrome-extension-200000-users-sidebar-agent-email.webp
   alt: Empty startup office at night with rain on the windows and glowing monitors, no people, logos or readable text
+  caption: "An empty startup office at night, with rain on the windows and glowing monitors,."
   credit: "Image: AI Headline Hub"
   source_url: https://github.com/joshuaofisrael/ai-news/blob/main/src/assets/photos/stories/meta-muse-chrome-extension-200000-users-sidebar-agent-email.jpg
   licence: AI Headline Hub
@@ -55,3 +56,5 @@ Wang added a second update about 20 minutes later: "email is now rolling out to 
 ## Why it matters
 
 Browser agents are the new battleground. Running inside a user's own logged-in browser gets around much of the friction that stops agents from booking or buying things, but it also raises the stakes when they get something wrong. Muse has been growing quickly; our earlier story covers [Muse Spaces and custom mini-apps](/2026/11/08/meta-muse-spaces-custom-mini-apps/).
+
+Wang's Thursday post calls the Chrome extension a late announcement. About 200,000 people had already installed the Muse sidebar. The post also extends the agent to email. The install count does not say which logged-in accounts the sidebar can touch, and a 4.6 rating elsewhere does not measure that either.

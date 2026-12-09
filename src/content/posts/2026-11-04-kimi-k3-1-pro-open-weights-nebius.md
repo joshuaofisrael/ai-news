@@ -2,7 +2,7 @@
 title: "Moonshot AI releases Kimi K3.1 Pro open weights"
 description: "Moonshot AI has published the weights of Kimi K3.1 Pro, a 2.8-trillion-parameter multimodal model with a one-million-token context window."
 date: 2026-11-04T19:22:00.000Z
-updated: "2026-11-04T19:22:00.000Z"
+updated: "2026-12-09T18:30:00.000Z"
 category: models-research
 tags:
   - moonshot-ai
@@ -13,6 +13,7 @@ draft: false
 image:
   src: /images/stories/kimi-k3-1-pro-open-weights-nebius.webp
   alt: Rows of server racks with blue and amber lights in a dim data centre aisle, with a laptop on a cart showing blurred code, no people or readable text.
+  caption: "Rows of server racks with blue and amber lights in a dim data centre aisle, and a laptop showing blurred code, are illustrative and not a photo of the event."
   credit: "Image: AI Headline Hub"
   source_url: https://github.com/joshuaofisrael/ai-news/blob/main/src/assets/photos/stories/kimi-k3-1-pro-open-weights-nebius.jpg
   licence: AI Headline Hub
@@ -49,3 +50,5 @@ Cloud provider Nebius made the model available on its Token Factory platform fro
 The model card's own table broadly supports Nebius's wording: it lists Kimi K3.1 Pro at 65.7 on Terminal-Bench 4.0, against 66.4 for Claude Opus 5.5. These are Moonshot's own results, run with the Claude Code harness, and the comparison scores come from published reports and leaderboards rather than a single independent test. The same table shows Kimi behind Opus 5.5 on several other benchmarks, including Terminal-Bench-Science and ProgramBench, so "close to Opus" holds for this benchmark rather than across the board.
 
 Independent evaluations should show more clearly where the model stands once developers have had time to run it.
+
+Moonshot's 4 November post says the Kimi K3.1 Pro weights are being released. The Terminal-Bench number in the model card is one benchmark, reported by Moonshot. Other rows in that card can sit far from that headline. Developers with the weights can run their own tasks once the download is actually up.

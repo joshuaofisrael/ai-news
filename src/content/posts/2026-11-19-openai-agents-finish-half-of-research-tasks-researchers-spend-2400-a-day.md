@@ -2,7 +2,7 @@
 title: OpenAI's agents now finish almost half of its 2 to 4 hour research tasks alone, and the median researcher uses $2,400 of AI a day
 description: OpenAI's new research acceleration report says agent success on 2 to 4 hour research tasks rose from 23% to 46% since March, while median daily agent use per researcher hit $2,400 at list prices.
 date: '2026-11-19T17:10:00.000Z'
-updated: '2026-11-19T17:10:00.000Z'
+updated: "2026-12-09T18:30:00.000Z"
 category: models-research
 tags:
   - openai
@@ -14,6 +14,7 @@ draft: false
 image:
   src: /images/stories/openai-agents-finish-half-of-research-tasks-researchers-spend-2400-a-day.webp
   alt: Researchers seen from behind at a whiteboard covered in abstract diagrams, no readable text
+  caption: "Researchers seen from behind at a whiteboard of abstract diagrams are illustrative and not a photo of the event."
   credit: "Image: AI Headline Hub"
   source_url: https://github.com/joshuaofisrael/ai-news/blob/main/src/assets/photos/stories/openai-agents-finish-half-of-research-tasks-researchers-spend-2400-a-day.jpg
   licence: AI Headline Hub
@@ -56,3 +57,5 @@ The company says AI labs should be required to track and publicly report indicat
 ## Our read
 
 Analysis: these are internal measurements from the lab that benefits from the story, and success rates are estimates. The useful part is the breakdown: agents look strong at watching runs and weaker at writing serving code, so humans still own the hardest steps.
+
+OpenAI's Wednesday post says agent use is still climbing and that agents now finish almost half of research tasks that take a person two to four hours. The 46 percent is OpenAI's estimate, and the company calls the spread jagged. The $2,400 a day figure is a median spend the same post attaches to researchers. Task mix is what keeps that 46 percent from looking smoother than OpenAI drew it.

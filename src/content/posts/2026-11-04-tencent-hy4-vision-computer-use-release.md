@@ -2,7 +2,7 @@
 title: "Tencent releases Hy4 with vision and computer use"
 description: "Tencent has released Hy4, a 770-billion-parameter model that adds vision and computer use, with open weights and a system card promised soon."
 date: 2026-11-04T13:25:00.000Z
-updated: "2026-11-04T13:25:00.000Z"
+updated: "2026-12-09T18:30:00.000Z"
 category: models-research
 tags:
   - tencent
@@ -13,6 +13,7 @@ draft: false
 image:
   src: /images/stories/tencent-hy4-vision-computer-use-release.webp
   alt: A monitor on a desk showing a blurred 3D wireframe shape being edited, with a second screen of coloured code blocks, no people or readable text.
+  caption: "A monitor showing a blurred wireframe being edited, with a second screen of coloured code blocks,."
   credit: "Image: AI Headline Hub"
   source_url: https://github.com/joshuaofisrael/ai-news/blob/main/src/assets/photos/stories/tencent-hy4-vision-computer-use-release.jpg
   licence: AI Headline Hub
@@ -54,3 +55,5 @@ Tencent says Hy4 ranks among the leading open-source models and cites internal t
 On safety, Tencent says the release was built with cybersecurity and biosecurity in mind. [CNA reported](https://www.channelnewsasia.com/business/tencent-rolls-out-ai-model-trained-limited-cybersecurity-data-amid-hacking-fears-6523736) that the model was trained with limited offensive cybersecurity data amid concerns about AI-assisted hacking.
 
 The launch adds another large Chinese model to a crowded open-model field. Whether Hy4 lives up to Tencent's claims will be easier to judge once the promised weights and system card are public.
+
+Tencent's 4 November post introduces Hy4 with vision and calls it an open model. The price and the access notes are readable now. The weights and the system card are described as still to come. Anyone who wants to run it locally is waiting on that second drop.

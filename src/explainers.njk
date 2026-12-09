@@ -6,7 +6,7 @@ permalink: /explainers/
 schemaKind: CollectionPage
 tags:
   - page
-updated: 2026-11-21T16:00:00.000Z
+updated: 2026-12-09
 dek: Definitions written for this desk, with a named source linked for each factual claim.
 breadcrumbs:
   - name: Home
@@ -14,7 +14,12 @@ breadcrumbs:
   - name: Explainers
     url: /explainers/
 ---
-<p>Explainers stay up after the news moves on. They are not news stories. Opinion on these pages is labeled. Images elsewhere on the site are illustrative; these pages describe terms, and they link the documents they use.</p>
+{% figureHtml "/images/stories/what-is-a-token-in-llms.webp", "Person seen from behind using a chatbot on a laptop at night.", "A person at a laptop, from the token story. Explainers are definitions and reading guides, not launch posts." %}
+<div class="prose">
+  <p>Explainers stay up after the news moves on. They are not news stories. Opinion on these pages is labeled as the desk's reading. Each factual claim that a reader might rely on points at a paper, a help page, or another document with a name and a date. If the document tested particular models, the page names those models and does not smear the result onto a later product.</p>
+  <p>Three long guides answer questions people actually type. <a href="/explainers/what-a-context-window-counts/">What a context window counts</a> is about the token budget and about a 2023 study that found some models used the middle of a long prompt worse than the ends. <a href="/explainers/how-retrieval-augmented-generation-works/">How retrieval augmented generation works</a> starts from the 2020 paper, then says where a document search still produces a confident wrong answer. <a href="/explainers/how-to-read-an-ai-benchmark/">How to read an AI benchmark</a> uses the original MMLU and SWE-bench papers so a single average cannot pretend to be the whole model.</p>
+  <p>Older explainers define a large language model, an AI agent, AGI, and an open-weight model. News posts that use those words link here. If you want the dated claims, go to the <a href="/topics/">topic hubs</a> or the <a href="/archive/">archive</a>. The <a href="/about/">about page</a> says who these guides are for and how a correction differs from an ordinary update.</p>
+</div>
 <ul class="story-list">
   {% for guide in explainerPages %}
     <li>

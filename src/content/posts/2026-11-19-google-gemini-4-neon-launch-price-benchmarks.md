@@ -2,7 +2,7 @@
 title: Google's Gemini 4 Neon lands between Carbon and Hydrogen, at $3 per million input tokens
 description: Sundar Pichai announced the model on X. Google says Neon ranks third on the Artificial Analysis Intelligence Index and costs 32% less per task than Carbon at its default setting.
 date: '2026-11-19T14:15:00.000Z'
-updated: '2026-11-19T14:15:00.000Z'
+updated: "2026-12-09T18:30:00.000Z"
 category: models-research
 tags:
   - google
@@ -15,6 +15,7 @@ draft: false
 image:
   src: /images/stories/google-gemini-4-neon-launch-price-benchmarks.webp
   alt: Empty office at night with glowing monitors and rain on the windows, no people, logos or readable text
+  caption: "The empty office at night, with glowing monitors and rain on the windows, is an illustration, not a photograph of the Gemini 4 Neon launch."
   credit: "Image: AI Headline Hub"
   source_url: https://github.com/joshuaofisrael/ai-news/blob/main/src/assets/photos/stories/google-gemini-4-neon-launch-price-benchmarks.jpg
   licence: AI Headline Hub
@@ -60,3 +61,5 @@ According to Google, Neon is rolling out in the paid tier of the Gemini API in G
 ## Our read
 
 Analysis: Neon is priced and pitched as the model most developers would run by default, with Carbon held back for the hardest jobs. The benchmark wins are Google's selection, so the useful test is cost per finished task in your own workload, which the paid API tier now makes possible.
+
+Pichai's post places Gemini 4 Neon between Carbon and Hydrogen, at $3 per million input tokens, with a rollout he describes as frontier-level and fast on software tasks. Output pricing, if you need it, is a different cell. The useful comparison is the two siblings already on either side of it.

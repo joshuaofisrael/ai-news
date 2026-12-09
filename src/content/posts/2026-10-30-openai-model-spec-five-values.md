@@ -2,7 +2,7 @@
 title: "OpenAI rebuilds its Model Spec around five values"
 description: "OpenAI's updated Model Spec groups its rules under five values, adds guidance on context and agency, drops most style rules, and calls the model GPT."
 date: 2026-10-30T08:10:00.000Z
-updated: "2026-10-30T08:10:00.000Z"
+updated: "2026-12-09T18:30:00.000Z"
 category: policy-regulation
 tags:
   - openai
@@ -14,6 +14,7 @@ draft: false
 image:
   src: /images/stories/openai-model-spec-five-values.webp
   alt: Five smooth stones lined up across the blank pages of an open leather notebook on a sunlit wooden desk, with no people, logos, or readable text.
+  caption: "The five smooth stones on the blank pages of an open notebook are an illustration, not a photograph of the Model Spec."
   credit: "Image: AI Headline Hub"
   source_url: https://github.com/joshuaofisrael/ai-news/blob/main/src/assets/photos/stories/openai-model-spec-five-values.jpg
   licence: AI Headline Hub
@@ -60,3 +61,5 @@ A written spec does not change a model on its own. OpenAI says it has been explo
 ## Why it matters (analysis)
 
 The Model Spec is one of the few places a large AI developer writes down, in public, the trade-offs it wants its products to make. That gives users and researchers something concrete to compare behaviour against. The gap OpenAI itself names, between the document and how current models act, is the part to watch. This week OpenAI also described [how it monitors its models for misaligned behaviour](/2026/10/30/openai-misalignment-monitoring-layers/). More under [OpenAI](/topics/openai/) and [AI safety](/topics/ai-safety/).
+
+The rebuilt Model Spec groups behaviour under five values: faithfulness to human intent, harm minimisation, honesty, and the other two the spec names. OpenAI also says training the models to match the page is a separate step, and that current behaviour still misses the target. The page is the target. The models are whatever the latest eval says they do.

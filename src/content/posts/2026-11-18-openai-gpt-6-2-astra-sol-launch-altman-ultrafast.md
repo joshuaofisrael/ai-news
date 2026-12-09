@@ -2,7 +2,7 @@
 title: OpenAI ships GPT-6.2 Astra and Sol, and Sam Altman singles out Sol's Ultrafast mode
 description: The two models are live in ChatGPT Work, Codex and the API. Astra's API price drops 20%, Sol keeps GPT-6.1 Sol's rates, and Ultrafast reaches Pro 200 subscribers for the first time, starting with Sol.
 date: '2026-11-18T13:50:00.000Z'
-updated: '2026-11-18T13:50:00.000Z'
+updated: "2026-12-09T18:30:00.000Z"
 category: models-research
 tags:
   - openai
@@ -15,6 +15,7 @@ draft: false
 image:
   src: /images/stories/openai-gpt-6-2-astra-sol-launch-altman-ultrafast.webp
   alt: Person seen from behind using a chat assistant on a laptop at night, no faces, logos or readable text
+  caption: "The person seen from behind using a laptop chat at night is an illustration, not a photograph of the GPT-6.2 launch."
   credit: "Image: AI Headline Hub"
   source_url: https://github.com/joshuaofisrael/ai-news/blob/main/src/assets/photos/stories/openai-gpt-6-2-astra-sol-launch-altman-ultrafast.jpg
   licence: AI Headline Hub
@@ -63,3 +64,5 @@ OpenAI says Astra scores 5.2 points higher than GPT-6 Astra on Agents' Last Exam
 ## Our read
 
 Analysis: the headline here is price as much as capability. Holding Sol's price while claiming better results, and cutting Astra's, puts pressure on rivals' everyday-model pricing. Independent benchmark results will show whether the efficiency claims hold outside OpenAI's own tests.
+
+Altman's note highlights token efficiency and Ultrafast mode on 6.2 Sol. Astra and Sol are described as two models with two jobs, on plans OpenAI lists, at prices OpenAI lists. Benchmark lines in the launch belong to whichever scoreboard the post names. Price, plan, and scoreboard each need their own noun.

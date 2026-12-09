@@ -2,7 +2,7 @@
 title: llama.cpp and ggml reach version 1.0.0, pruning deprecated APIs
 description: The open source local inference projects shipped 1.0.0 releases on 13 November, removing deprecated public APIs, adding FP8 support and hardening llama-server.
 date: '2026-11-14T13:45:00.000Z'
-updated: '2026-11-14T13:45:00.000Z'
+updated: "2026-12-09T18:30:00.000Z"
 category: tools-products
 tags:
   - llama-cpp
@@ -14,6 +14,7 @@ draft: false
 image:
   src: /images/stories/llama-cpp-ggml-v1-0-0-release.webp
   alt: Developer seen from behind at several monitors at night, no logos or readable text
+  caption: "A developer seen from behind at several monitors at night."
   credit: "Image: AI Headline Hub"
   source_url: https://github.com/joshuaofisrael/ai-news/blob/main/src/assets/photos/stories/llama-cpp-ggml-v1-0-0-release.jpg
   licence: AI Headline Hub
@@ -50,3 +51,5 @@ The [ggml 1.0.0 notes](https://github.com/ggml-org/ggml/releases/tag/v1.0.0) say
 The [AI Compass digest](https://ashutoshai.com/ai-compass/2026/11/13/) reports that from 1.0.0 both projects follow strict semantic versioning for their public C headers, so breaking API or ABI changes will require a major version bump. We could not load the project's Hugging Face blog post about the release, so that versioning detail comes from AI Compass's summary rather than a page we read directly.
 
 Analysis: for apps that wrap libllama, a stable header contract is the headline. Removing the deprecated API means some older integrations will need code changes to move to 1.0.0.
+
+The 1.0.0 tags on llama.cpp and ggml, as AI Compass reported the projects' notes, drop APIs the projects had marked deprecated. A version number only binds what the release notes say it binds. If your build calls one of those deprecated entry points, this is the release that removes it.

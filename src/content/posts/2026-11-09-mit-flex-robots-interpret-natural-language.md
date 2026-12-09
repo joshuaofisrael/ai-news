@@ -2,7 +2,7 @@
 title: MIT's FLEX uses an LLM to help robots read intent into spoken corrections
 description: MIT and NYU researchers built FLEX, a three-step Add, Generalize and Mask pipeline that lets a robot arm generalize from commands like "Don't spill on the laptop" to avoiding all electronics.
 date: '2026-11-09T13:00:00.000Z'
-updated: '2026-11-09T13:00:00.000Z'
+updated: "2026-12-09T18:30:00.000Z"
 category: models-research
 tags:
   - mit
@@ -16,6 +16,7 @@ draft: false
 image:
   src: /images/stories/mit-flex-robots-interpret-natural-language.webp
   alt: White robotic arm working at a bright laboratory bench
+  caption: "The white robotic arm at a bright laboratory bench is an illustration, not a photograph of the FLEX trials."
   credit: "Image: AI Headline Hub"
   source_url: https://github.com/joshuaofisrael/ai-news/blob/main/src/assets/photos/stories/mit-flex-robots-interpret-natural-language.jpg
   licence: AI Headline Hub
@@ -55,3 +56,5 @@ The team tested FLEX on a simulated robot arm doing three jobs: serving coffee, 
 The study was led by Andreea Bobu, an assistant professor of aeronautics and astronautics who heads MIT's CLEAR Lab. Co-authors include Audrey Lee and NYU's Ilia Sucholutsky. "What excites me about FLEX is that it can pick that up from a sentence or two instead of asking you to spell out every rule," Bobu said.
 
 The paper is titled "Flexible Language-Guided Representation Editing for Adaptive Robot Behavior." The work was partly supported by the MIT Generative AI Impact Consortium and the MIT Schwarzman College of Computing.
+
+The MIT group's pipeline, Add, Generalize, Mask, was tried in three simulated tasks. A language model picks a category. The motion planner is separate. The arm in the paper is simulated. A warehouse robot on a real floor is outside what this writeup tested.

@@ -2,7 +2,7 @@
 title: OpenAI says its models found a year's worth of gains in AMD's flagship GPU design in under five months
 description: OpenAI says its models found up to 14% PPA gains on AMD's flagship GPU IP and cut Jalapeño's vector unit area by about 13%, with some changes already sent to manufacturing.
 date: '2026-11-19T17:00:00.000Z'
-updated: '2026-11-19T17:00:00.000Z'
+updated: "2026-12-09T18:30:00.000Z"
 category: models-research
 tags:
   - openai
@@ -15,6 +15,7 @@ draft: false
 image:
   src: /images/stories/openai-models-amd-gpu-14-percent-ppa-jalapeno-chip-design.webp
   alt: Macro photo of a processor chip on a circuit board, no logos or readable text
+  caption: "This close view of a processor on a circuit board is illustrative, and it is not a photograph of AMD's GPU work or of Jalapeño."
   credit: "Image: AI Headline Hub"
   source_url: https://github.com/joshuaofisrael/ai-news/blob/main/src/assets/photos/stories/openai-models-amd-gpu-14-percent-ppa-jalapeno-chip-design.jpg
   licence: AI Headline Hub
@@ -57,3 +58,5 @@ OpenAI says it is working with Synopsys to train a new model, GPT-Synopsys, to u
 ## Our read
 
 Analysis: the claim that matters is the AMD one, because it is measured against a rival's production design rather than OpenAI's own chip. Until AMD publishes its own numbers, treat "up to 14%" as the best case OpenAI chose to report.
+
+OpenAI's posts describe a 14 percent PPA gain on an AMD GPU from models used in the design loop, and they describe Jalapeño as OpenAI's own chip effort. The baseline is AMD's silicon and OpenAI's measurement. A model-versus-model table in the same material is a different comparison from the 14 percent on the AMD part.

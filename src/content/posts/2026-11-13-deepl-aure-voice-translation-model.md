@@ -2,7 +2,7 @@
 title: DeepL's Aure voice model carries tone and pace into live translation in eight languages
 description: DeepL says Aure, now inside DeepL Voice and its Voice API, adapts translated speech as a speaker's emotion, emphasis and pace change, with no setup needed.
 date: '2026-11-13T13:40:00.000Z'
-updated: '2026-11-13T13:40:00.000Z'
+updated: "2026-12-09T18:30:00.000Z"
 category: tools-products
 tags:
   - deepl
@@ -14,6 +14,7 @@ draft: false
 image:
   src: /images/stories/deepl-aure-voice-translation-model.webp
   alt: Studio microphone and headphones with a glowing waveform on a monitor, no logos or readable text
+  caption: "A studio microphone and headphones with a glowing waveform on a monitor are illustrative and not a photo of the event."
   credit: "Image: AI Headline Hub"
   source_url: https://github.com/joshuaofisrael/ai-news/blob/main/src/assets/photos/stories/deepl-aure-voice-translation-model.jpg
   licence: AI Headline Hub
@@ -50,3 +51,5 @@ DeepL says the hard parts were filtering out background noise, echo and distorti
 The company also says DeepL Voice does not permanently store meeting transcripts or translations and deletes that data from memory when a session ends, which is why Aure has to adapt to each speaker in real time. Chief executive Jarek Kutylowski called the release "a major step toward a world where language changes, but the person behind it doesn't."
 
 DeepL did not publish quality benchmarks or pricing changes with the launch.
+
+DeepL's 11 November announcement changes DeepL Voice. Earlier voice mode locked onto who was speaking at the start of a call. Aure is described as following tone and pace as the call continues, in eight languages. Quality on your audio is not a number in that announcement.

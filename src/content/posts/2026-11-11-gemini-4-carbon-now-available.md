@@ -2,7 +2,7 @@
 title: Google makes Gemini 4 Carbon available to developers, enterprises and AI Ultra users
 description: Gemini 4 Carbon, Google's cyber-focused frontier model, is now in the Gemini API, Gemini for business, Antigravity, the Gemini app and AI Mode, at Argon's introductory price until 30 November.
 date: '2026-11-11T14:40:00.000Z'
-updated: '2026-11-11T14:40:00.000Z'
+updated: "2026-12-09T18:30:00.000Z"
 category: models-research
 tags:
   - google
@@ -14,6 +14,7 @@ draft: false
 image:
   src: /images/stories/gemini-4-carbon-now-available.webp
   alt: Gloved hands fitting liquid cooling tubes to GPU server boards, no logos or text
+  caption: "The gloved hands fitting liquid cooling tubes to server boards are an illustration, not a photograph of Gemini 4 Carbon becoming available."
   credit: "Image: AI Headline Hub"
   source_url: https://github.com/joshuaofisrael/ai-news/blob/main/src/assets/photos/stories/gemini-4-carbon-now-available.jpg
   licence: AI Headline Hub
@@ -44,3 +45,5 @@ On pricing, Carbon is on the Gemini API paid tier in Google AI Studio and in Gem
 The post highlights cybersecurity results from early testers, including Project Fortify and work by Google's Cloud Vulnerability Research team and Wiz's Scan for Good program. It also reports safety figures, including a 0% prompt-injection attack success rate on Gray Swan's IPI benchmark during the earlier Carbon announcement, while noting that robustness against more sophisticated attacks remains an area for improvement.
 
 Scientists already in, or applying to, Google's programme that offers Antigravity access will also be able to use Carbon, the post says, subject to eligibility, capacity and selection. A separate Gemini 4 Carbon Safety and Security report is linked from the announcement.
+
+Koray Kavukcuoglu's note is the availability post: Gemini 4 Carbon for developers, enterprises, scientists, and consumers. A Cursor figure and a price clock show up beside it in the coverage. They answer different questions, so a sentence that welds the blog, the editor's number, and the rate card into one "Carbon score" has mixed three sources.

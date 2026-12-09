@@ -2,7 +2,7 @@
 title: "Canada plans up to C$1.6 billion stake in Cohere"
 description: "Canada's government says it will take an equity stake of up to about C$1.6 billion in Cohere, paid in stages and tied to jobs and computing commitments."
 date: 2026-10-30T08:20:00.000Z
-updated: "2026-10-30T08:20:00.000Z"
+updated: "2026-12-09T18:30:00.000Z"
 category: funding
 tags:
   - cohere
@@ -14,6 +14,7 @@ draft: false
 image:
   src: /images/stories/canada-cohere-equity-stake.webp
   alt: A long data-centre hall of server racks beside tall windows looking out on snow-covered trees at dusk, with no people, flags, logos, or readable labels.
+  caption: "The long data-centre hall beside windows and snow-covered trees is an illustration, not a photograph of the Cohere investment announcement."
   credit: "Image: AI Headline Hub"
   source_url: https://github.com/joshuaofisrael/ai-news/blob/main/src/assets/photos/stories/canada-cohere-equity-stake.jpg
   licence: AI Headline Hub
@@ -54,3 +55,5 @@ The release also points to Cohere's recent merger with Germany's Aleph Alpha, an
 ## Why it matters (analysis)
 
 Governments have mostly backed AI through grants, compute programmes, or contracts. Taking an equity stake in a single model developer is a more direct bet, and it means taxpayers share in both gains and losses. The staged structure gives Ottawa some leverage, but the public release leaves out the terms that would let outsiders judge the price. Cohere was in this site's coverage earlier in the week for [a sandbox test it reported on another company's model](/2026/10/27/cohere-qwen-sandbox-report/). More under [AI policy](/topics/ai-policy/) and [AI infrastructure](/topics/ai-infrastructure/).
+
+Ottawa's figure is an upper bound, about C$1.6 billion, for a possible equity stake. The same announcement lists what Cohere agrees to do. The price of the shares is not in that package. Quote the ceiling and the duties from the government text, and leave a blank where a share price would go.

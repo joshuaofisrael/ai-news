@@ -2,7 +2,7 @@
 title: "Oracle pitches Deep Trust security for database AI agents"
 description: "Oracle unveiled a four-layer Deep Trust stack to stop AI agents seeing data they should not. Some tools are free or discounted until February 2027."
 date: 2026-10-26T18:00:00.000Z
-updated: "2026-10-27T14:15:00.000Z"
+updated: "2026-12-09T18:30:00.000Z"
 category: tools-products
 tags:
   - enterprise
@@ -14,6 +14,7 @@ draft: false
 image:
   src: /images/stories/oracle-deep-trust-ai-architecture.webp
   alt: A heavy steel vault door standing ajar inside a server room, with no people, logos, or readable text.
+  caption: "A heavy steel vault door standing ajar inside a server room."
   credit: "Image: AI Headline Hub"
   source_url: https://github.com/joshuaofisrael/ai-news/blob/main/src/assets/photos/stories/oracle-deep-trust-ai-architecture.jpg
   licence: AI Headline Hub
@@ -48,3 +49,5 @@ Oracle says some of the security and patching tools will be free or discounted u
 Most agent security work focuses on prompts and models. Oracle's bet is that enforcement belongs in the database, where permissions already exist. That approach suits companies already running Oracle, and the free and discounted period is clearly designed to encourage adoption. The announcement does not include independent tests. Buyers will want to see how token-based checks perform under real agent workloads. For context on agent risk, see our [AI safety](/topics/ai-safety/) coverage and the [UK test of Mythos's cyber abilities](/2026/10/25/aisi-mythos-cyber-test/).
 
 Related reporting: [Google Cloud's agent compute engine](/2026/10/23/google-cloud-agent-compute-engine/) · [OpenAI's Decisions API](/2026/10/23/openai-decisions-api-generally-available/)
+
+Deep Trust was the name Oracle used at AI World in Las Vegas on 26 October. The stack has four layers. The one that matters if you run a database agent is the check on SQL the agent is about to send. Use Oracle's layer names if you are briefing someone who has to turn a control on.

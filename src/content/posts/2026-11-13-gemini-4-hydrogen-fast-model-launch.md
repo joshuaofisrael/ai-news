@@ -2,7 +2,7 @@
 title: Google launches Gemini 4 Hydrogen, a faster everyday model that it says beats Argon on one index
 description: Google's new Gemini 4 Hydrogen costs $1.50 per million input tokens, has four thinking levels and is rolling out across AI Studio, the Gemini app and Search.
 date: '2026-11-13T13:50:00.000Z'
-updated: '2026-11-13T13:50:00.000Z'
+updated: "2026-12-09T18:30:00.000Z"
 category: models-research
 tags:
   - google
@@ -14,6 +14,7 @@ draft: false
 image:
   src: /images/stories/gemini-4-hydrogen-fast-model-launch.webp
   alt: Abstract glowing network of light nodes in dark space, no logos or readable text
+  caption: "The glowing network of light nodes in dark space is an illustration, not a photograph of the Gemini 4 Hydrogen launch."
   credit: "Image: AI Headline Hub"
   source_url: https://github.com/joshuaofisrael/ai-news/blob/main/src/assets/photos/stories/gemini-4-hydrogen-fast-model-launch.jpg
   licence: AI Headline Hub
@@ -58,3 +59,5 @@ Google also introduced Orchestrator in Antigravity, which switches between Carbo
 ## What it means for developers
 
 For teams already on 3.8 Flash, the practical change is a new model ID with a higher ceiling and a choice of thinking depth per request. Google says partners saw Hydrogen run 2 to 2.8 times faster than 3.8 Flash in early tests while using 12% to 23% fewer tokens, figures that come from Google's own write-up rather than published third-party evaluations.
+
+Pichai's post says Hydrogen, against Gemini 3.8 Flash, finishes tasks 2.5 times faster and offers four thinking levels. Google's benchmark lines in the same launch move with the level you select. A quote of "the Hydrogen score" without the level is a quote of a setting you have not named.

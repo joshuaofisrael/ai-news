@@ -2,7 +2,7 @@
 title: Google launches Gemini Decisions API, scoring up to 1,000 questions in one call
 description: Google's new Gemini Decision 1 model answers yes/no, choice and rubric questions in one pass, at $0.10 per million input tokens and no output charge.
 date: '2026-11-12T13:10:00.000Z'
-updated: '2026-11-12T13:10:00.000Z'
+updated: "2026-12-09T18:30:00.000Z"
 category: tools-products
 tags:
   - google
@@ -14,6 +14,7 @@ draft: false
 image:
   src: /images/stories/gemini-decisions-api-gemini-decision-1.webp
   alt: Developer seen from behind at several monitors at night, no logos or readable text
+  caption: "The developer seen from behind at several monitors at night is an illustration, not a photograph of a Decisions API call."
   credit: "Image: AI Headline Hub"
   source_url: https://github.com/joshuaofisrael/ai-news/blob/main/src/assets/photos/stories/gemini-decisions-api-gemini-decision-1.jpg
   licence: AI Headline Hub
@@ -50,3 +51,5 @@ On price, Google lists $0.10 per million input tokens with nothing billed for ou
 Independent results are more mixed. [VentureBeat reported](https://venturebeat.com/technology/googles-gemini-decision-1-model-scores-up-to-1-000-questions-in-one-api-call) that Google enters a field that already includes OpenAI's Decisions API on GPT-6 Luna and TypeSafe's Jev, and that the Artificial Analysis Decision Index v2.1 placed Gemini Decision 1 ninth of 18 models at launch. The same report noted that Gemini Decision 1 had the lowest calibration error in Google's comparison.
 
 Google says its own products already use the endpoint. Gemini Notebook routes incoming queries with it, which the company says cuts latency for everyday queries by up to 40%, and the Stitch design tool and Google Search also use it. Integrations are rolling out on OpenRouter, LangChain, Vercel, LiteLLM and other frameworks, with support for Gemini in Google Cloud described as coming soon.
+
+Pichai's post and the product note describe an endpoint that scores up to 1,000 questions in one call and returns judgments rather than paragraphs. The calibration claim, where Google makes one, is a separate sentence from the batch limit. A fast score can still be a wrong score.

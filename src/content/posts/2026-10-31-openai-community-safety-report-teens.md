@@ -2,7 +2,7 @@
 title: "OpenAI promises a safety report and tighter teen limits"
 description: "OpenAI will publish a twice-yearly Community Safety Report from early 2027 and is adding new limits on violence and weapons content in ChatGPT."
 date: 2026-10-31T08:40:00.000Z
-updated: "2026-10-31T08:40:00.000Z"
+updated: "2026-12-09T18:30:00.000Z"
 category: policy-regulation
 tags:
   - openai
@@ -14,6 +14,7 @@ draft: false
 image:
   src: /images/stories/openai-community-safety-report-teens.webp
   alt: A smartphone showing a blurred chat screen on a wooden kitchen table beside a mug and a school backpack in morning light, with no people, logos, or readable text.
+  caption: "The blurred phone, mug, and school backpack on a kitchen table are an illustration, not a photograph of a teenager using ChatGPT."
   credit: "Image: AI Headline Hub"
   source_url: https://github.com/joshuaofisrael/ai-news/blob/main/src/assets/photos/stories/openai-community-safety-report-teens.jpg
   licence: AI Headline Hub
@@ -47,3 +48,5 @@ For users it predicts are under 18, OpenAI says it will restrict practical infor
 ## Why it matters (analysis)
 
 The report is a promise for now; none of its data has been published yet, so its usefulness will depend on how much detail OpenAI actually shares in 2027. The policy changes take effect over the coming weeks, and OpenAI describes them as an ongoing effort it will keep adjusting. More on [policy and regulation](/category/policy-regulation/).
+
+OpenAI's note promises a Community Safety Report twice a year. The first edition is still ahead. The teen limits on violence and weapons content are described as starting sooner than that report. If you are a parent or a teacher, the rule change is the part with a nearer date. The report is a document you cannot read yet.

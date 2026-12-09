@@ -2,7 +2,7 @@
 title: 'Google just handed developers its world model: Genie 4 can now build playable 720p worlds with sound through the Gemini API'
 description: Genie 4 is now available to developers through the Gemini API and Google AI Studio, a day after launch. It generates explorable 720p worlds at 24fps with native audio from a text prompt, an image or both.
 date: '2026-11-20T13:40:00.000Z'
-updated: '2026-11-20T13:40:00.000Z'
+updated: "2026-12-09T18:30:00.000Z"
 category: tools-products
 tags:
   - google
@@ -15,6 +15,7 @@ draft: false
 image:
   src: /images/stories/genie-4-gemini-api-developers-build-playable-worlds-720p-native-audio.webp
   alt: Silhouette of a person wearing a VR headset by a window, face not visible, no logos or readable text
+  caption: "A silhouette of a person in a VR headset by a window, face not visible,."
   credit: "Image: AI Headline Hub"
   source_url: https://github.com/joshuaofisrael/ai-news/blob/main/src/assets/photos/stories/genie-4-gemini-api-developers-build-playable-worlds-720p-native-audio.jpg
   licence: AI Headline Hub
@@ -55,3 +56,5 @@ If you are new to the idea, our [explainer on world models](/2026/11/02/what-is-
 ## What we don't know yet
 
 Google's post points to a separate pricing page and does not quote prices in the announcement. It also gives no limit on session length. Developers trying it should check costs before building anything that runs for long sessions.
+
+Before Thursday, Genie 4 sat inside Project Genie for eligible AI Ultra subscribers. The Gemini API post opens it to developers at 720p with native audio. Google's blog is where the resolution, the frame rate, the sound, and the stated uses are written down. What a session costs is not settled in that post.

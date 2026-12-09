@@ -2,7 +2,7 @@
 title: "Anthropic details Claude agent memory and offline dreaming"
 description: "Anthropic said Claude agent memory uses transcripts, notes, structured forms and a small injected context layer, with offline dreaming to reorganize learning."
 date: 2026-11-07T11:40:00.000Z
-updated: "2026-11-07T11:40:00.000Z"
+updated: "2026-12-09T18:30:00.000Z"
 category: models-research
 tags:
   - anthropic
@@ -14,6 +14,7 @@ draft: false
 image:
   src: /images/stories/anthropic-agent-memory-dreaming.webp
   alt: "Laptop showing nested note cards on a desk at night"
+  caption: "A laptop with nested note cards on a desk at night."
   credit: "Image: AI Headline Hub"
   source_url: https://github.com/joshuaofisrael/ai-news/blob/main/src/assets/photos/stories/anthropic-agent-memory-dreaming.jpg
   licence: AI Headline Hub
@@ -42,3 +43,5 @@ The linked research page, [The components of agent memory](https://www.anthropic
 The post is an engineering explanation, not a new model release and not a claim of human-like sleep. Anthropic is describing software memory machinery for Claude agents. Readers should treat performance claims and design choices as the lab's self-description until independent teams reproduce the setup.
 
 For the public record, start with the [6 November X announcement](https://x.com/AnthropicAI/status/2118814753154064501) and the [engineering writeup](https://www.anthropic.com/research/components-of-agent-memory).
+
+Anthropic's engineering note describes memory as layers the agent loads when a session starts, plus an offline process it calls dreaming. The post is a map of what gets stored and when it is read back. It does not claim the model sleeps, and it does not publish a retention period you could drop into a privacy review without reading further.

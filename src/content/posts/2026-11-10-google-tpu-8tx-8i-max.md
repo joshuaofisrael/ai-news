@@ -2,7 +2,7 @@
 title: Google adds TPU 8tx and TPU 8i Max, its third and fourth AI chip systems this year
 description: Google's TPU 8tx targets confidential inference for regulated users, while the dual chip TPU 8i Max is built for very long context AI workloads.
 date: '2026-11-10T13:40:00.000Z'
-updated: '2026-11-10T13:40:00.000Z'
+updated: "2026-12-09T18:30:00.000Z"
 category: industry-business
 tags:
   - google
@@ -14,6 +14,7 @@ draft: false
 image:
   src: /images/stories/google-tpu-8tx-8i-max.webp
   alt: Macro view of an unbranded processor chip on a green circuit board
+  caption: "The unbranded processor on a green circuit board is an illustration, not a photograph of TPU 8tx or TPU 8i Max."
   credit: "Image: AI Headline Hub"
   source_url: https://github.com/joshuaofisrael/ai-news/blob/main/src/assets/photos/stories/google-tpu-8tx-8i-max.jpg
   licence: AI Headline Hub
@@ -48,3 +49,5 @@ TPU 8i Max tackles what Google calls the memory wall, the point at which memory 
 Google now positions its eighth generation as four specialised parts: TPU 8t for large scale training, TPU 8i for low latency reasoning, TPU 8tx for confidential computing and TPU 8i Max for long context work and rack density. The company also said it is widening software support, including PyTorch and open source tooling, to make TPUs easier to adopt.
 
 For cloud buyers, the split means security and memory capacity are now separate hardware choices rather than settings on a single accelerator, a sign of how quickly inference demand is reshaping chip design.
+
+Google's post gives the two chips different jobs. TPU 8tx is about protecting data while it is being used. TPU 8i Max is two dies in one package for more compute. A buyer comparing them on a single "TPU 8" slide has already lost the distinction the post was written to make.

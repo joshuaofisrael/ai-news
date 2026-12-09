@@ -2,7 +2,7 @@
 title: "Thinking Machines Lab launches Inkling 2 Small on Tinker"
 description: "Thinking Machines Lab launched Inkling 2 Small on 5 Nov 2026: a 594B MoE model (17B active) scoring 31 on the Artificial Analysis Intelligence Index, on Tinker now with Apache 2.0 weights planned next week."
 date: 2026-11-06T13:20:00.000Z
-updated: "2026-11-06T13:20:00.000Z"
+updated: "2026-12-09T18:30:00.000Z"
 category: models-research
 tags:
   - thinking-machines
@@ -14,6 +14,7 @@ draft: false
 image:
   src: /images/stories/thinking-machines-inkling-2-small.webp
   alt: Empty AI safety lab desk at night with triple monitors showing abstract heatmaps, no faces logos or readable text.
+  caption: "An empty lab desk at night, with triple monitors showing abstract heatmaps,."
   credit: "Image: AI Headline Hub"
   source_url: https://github.com/joshuaofisrael/ai-news/blob/main/src/assets/photos/stories/thinking-machines-inkling-2-small.jpg
   licence: AI Headline Hub
@@ -50,3 +51,5 @@ The post attributes capability gains to more efficient pre-training and a large 
 ## Caveats
 
 Availability, licensing timing, parameter counts and benchmark claims come from Thinking Machines’ X posts and company blog dated 5–6 November 2026. Treat the planned Apache 2.0 weight release as contingent on the safety testing the company says is still underway.
+
+The number that will travel is 31, the index score Thinking Machines reports for Inkling 2 Small. The company blog also gives parameter counts and says the model is on Tinker. The licence terms sit on a different page from that score, and they can change after the score is already being repeated.

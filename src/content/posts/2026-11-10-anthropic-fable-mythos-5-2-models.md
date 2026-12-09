@@ -2,7 +2,7 @@
 title: Anthropic launches Claude Fable 5.2 and Mythos 5.2, one model with two routes to users
 description: Anthropic's new Fable 5.2 is open to all users while Mythos 5.2, the same model with fewer safeguards, stays limited to vetted cyber and life sciences groups.
 date: '2026-11-10T14:10:00.000Z'
-updated: '2026-11-10T14:10:00.000Z'
+updated: "2026-12-09T18:30:00.000Z"
 category: models-research
 tags:
   - anthropic
@@ -14,6 +14,7 @@ draft: false
 image:
   src: /images/stories/anthropic-fable-mythos-5-2-models.webp
   alt: Abstract glowing neural network nodes floating in dark space
+  caption: "The glowing network nodes in dark space are an illustration, not a photograph of the Fable 5.2 or Mythos 5.2 release."
   credit: "Image: AI Headline Hub"
   source_url: https://github.com/joshuaofisrael/ai-news/blob/main/src/assets/photos/stories/anthropic-fable-mythos-5-2-models.jpg
   licence: AI Headline Hub
@@ -52,3 +53,5 @@ On safety, Anthropic says it judges the risk of high stakes misaligned behaviour
 ## Why it matters
 
 Splitting one model into a broadly available version and a gated version lets Anthropic sell its most capable system to security and biomedical teams without opening those capabilities to every account. Developers can call the model as `claude-fable-5-2` on the Claude Platform from today.
+
+Anthropic's launch note says Fable 5.2 and Mythos 5.2 share weights. What changes is the door: who is allowed through, and at what speed and price. A benchmark quoted for one route belongs to that route's terms. Safeguards are discussed in the same post as a separate setting.

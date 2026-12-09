@@ -2,7 +2,7 @@
 title: Anthropic publishes its playbook for building AI safety evaluations
 description: A 13 November research post sets out how Anthropic designs, sandboxes, grades and reports safety evals, from multi-turn simulated users to checking LLM graders against human experts.
 date: '2026-11-15T13:30:00.000Z'
-updated: '2026-11-15T13:30:00.000Z'
+updated: "2026-12-09T18:30:00.000Z"
 category: models-research
 tags:
   - anthropic
@@ -14,6 +14,7 @@ draft: false
 image:
   src: /images/stories/anthropic-safety-evaluation-design-recommendations.webp
   alt: Digital head made of blue particles in profile, no logos or readable text
+  caption: "The profile of a digital head made of blue particles is an illustration, not a photograph of Anthropic's safety evaluation work."
   credit: "Image: AI Headline Hub"
   source_url: https://github.com/joshuaofisrael/ai-news/blob/main/src/assets/photos/stories/anthropic-safety-evaluation-design-recommendations.jpg
   licence: AI Headline Hub
@@ -54,3 +55,5 @@ The independent [AI Compass digest](https://ashutoshai.com/ai-compass/2026/11/13
 ## Our read
 
 Analysis: much of this is methodology rather than news, but publishing it gives outside researchers a yardstick for reading Anthropic's own system cards, including how much of a gap between two models' scores could simply be noise.
+
+Anthropic's playbook, dated in the story, tells eval designers to run risky tests offline, to measure the behaviour they claim to measure, to use multi-turn simulations, and to check the grader. It is a method for the next safety number someone publishes. It is not itself a score for Claude.

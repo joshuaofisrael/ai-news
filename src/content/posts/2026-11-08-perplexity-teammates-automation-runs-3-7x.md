@@ -2,7 +2,7 @@
 title: Perplexity CEO says Teammates automation runs grew 3.7x on day two
 description: Aravind Srinivas said on 7 November 2026 that automation runs on Perplexity Teammates, the personal work agents launched on 5 November, grew 3.7 times from launch day to day two.
 date: '2026-11-08T13:30:00.000Z'
-updated: '2026-11-20T16:30:00.000Z'
+updated: "2026-12-09T18:30:00.000Z"
 category: tools-products
 tags:
   - perplexity
@@ -14,6 +14,7 @@ draft: false
 image:
   src: /images/stories/perplexity-teammates-automation-runs-3-7x.webp
   alt: Laptop on a desk showing a task dashboard beside a notebook and coffee cup
+  caption: "A laptop on a desk showing a task dashboard beside a notebook and a coffee cup."
   credit: "Image: AI Headline Hub"
   source_url: https://github.com/joshuaofisrael/ai-news/blob/main/src/assets/photos/stories/perplexity-teammates-automation-runs-3-7x.jpg
   licence: AI Headline Hub
@@ -53,3 +54,5 @@ The 3.7x figure is Perplexity's own usage metric, shared by its CEO. It compares
 What it does show is where Perplexity is steering: from answering questions towards agents that carry out ongoing work. The primary record is Srinivas's [usage post](https://x.com/AravSrinivas/status/2119211310424654034) and his [launch announcement](https://x.com/AravSrinivas/status/2118388400730591469).
 
 A later post from Srinivas, reported here on [15 November](/2026/11/15/perplexity-teammate-11x-agent-hours-srinivas/), uses a different yardstick. He said Teammate agent hours per week were 11 times a September baseline, up from 7 times the week before, and he was describing Perplexity's own staff. That story treats both figures as his claims, not as a published dataset. Perplexity calls the product an agent. [What is an AI agent?](/explainers/what-is-an-ai-agent/) is how labs use that word, and both Teammates files are on the [AI agent hub](/topics/ai-agents/).
+
+Srinivas posted on 7 November that Teammates automation runs were 3.7 times higher on day two. A later post of his uses agent hours per week, a different unit. The 3.7 times figure has no public base count attached. It is a ratio on a Friday-to-Saturday window he chose.

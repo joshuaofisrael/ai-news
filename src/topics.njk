@@ -6,7 +6,7 @@ permalink: /topics/
 schemaKind: CollectionPage
 tags:
   - page
-updated: 2026-11-21T16:00:00.000Z
+updated: 2026-12-09
 dek: Nine hubs that group the desk’s AI reporting and link the source on each story.
 breadcrumbs:
   - name: Home
@@ -14,7 +14,12 @@ breadcrumbs:
   - name: Topics
     url: /topics/
 ---
-<p>These pages group stories that share a company or a theme. They are indexes. The reporting, and the primary source for each claim, lives on the story.</p>
+{% figureHtml "/images/stories/genie-4-world-model.webp", "An empty sound stage with a blank dark screen, a camera on a tripod, and headphones on a stool, and no people, logos, or readable text.", "An empty sound stage, reused from the Genie story as a picture for this index. Each hub below has its own introduction." %}
+<div class="prose">
+  <p>These pages group stories that share a company or a theme. They are indexes with a point of view, not a dump of headlines. Each hub says what kind of document you are about to open. A product post, a safety write-up, a filing, and a speech can share a company name and still not prove each other. The intro is where that split is written down. The reporting, and the primary source for each claim, still lives on the story.</p>
+  <p>Use a hub when you arrive with a name. OpenAI, Anthropic, Google and DeepMind, agents, safety, policy, work, infrastructure, and open models each have one. Use a section when you arrive with a kind of news: models, business, policy, products, or funding. Use an explainer when the thing you need is a definition or a way to read a chart. The long guides on <a href="/explainers/what-a-context-window-counts/">context windows</a>, <a href="/explainers/how-retrieval-augmented-generation-works/">retrieval</a>, and <a href="/explainers/how-to-read-an-ai-benchmark/">benchmarks</a> are linked from the hubs they belong to.</p>
+  <p>Hub copy is updated when the shelf changes. It does not add a fact that no linked story supports. If a sentence in an intro and a sentence in a story disagree, the story and its sources win, and the intro should be fixed. Write through the <a href="/contact/">contact page</a> if you catch one.</p>
+</div>
 <ul class="story-list">
   {% for hub in topicHubs %}
     {% set stories = collections.posts | byAnyTag(hub.matchTags, hub.extraSlugs) %}

@@ -2,7 +2,7 @@
 title: "OpenAI says it signed a safety agreement with NASK"
 description: "OpenAI says it signed an agreement with Poland’s NASK to study AI safety, security, and how to evaluate more capable systems. The post is OpenAI’s account."
 date: 2026-10-23T10:00:00.000Z
-updated: "2026-10-25T20:30:00.000Z"
+updated: "2026-12-09T18:30:00.000Z"
 category: policy-regulation
 tags:
   - openai
@@ -13,6 +13,7 @@ draft: false
 image:
   src: /images/stories/openai-nask.webp
   alt: A quiet research-library aisle with bound journals, a dark computer terminal, and no people.
+  caption: "The quiet research-library aisle with bound journals and a dark terminal is an illustration, not a photograph of the NASK agreement."
   credit: "Image: AI Headline Hub"
   source_url: https://github.com/joshuaofisrael/ai-news/blob/main/src/assets/photos/stories/openai-nask.jpg
   licence: AI Headline Hub
@@ -48,3 +49,6 @@ The new agreement, OpenAI says, follows access that CERT Polska, which operates 
 This article is not a vulnerability write-up. OpenAI’s post does not name the flaw identifiers, the versions, or the exploit steps, and those details are not repeated here. The safety agreement announced on October 23 is a research collaboration, as OpenAI describes it, not a claim that either organization has certified any model as safe.
 
 Related reporting: [OpenAI’s rule that model hosts match its safeguards](/2026/10/21/openai-partner-safeguards-and-usage-policies/) and [HM Treasury’s AI security funding note](/2026/10/25/uk-ai-security-package/).
+
+## Warsaw, then July
+The October post is OpenAI describing an agreement with NASK, Poland's research institute, signed on 23 October 2026. The same post points back to a July arrangement. If you are tracking what Poland's side committed to, the October note is OpenAI's telling of both dates, and the July piece is the earlier one it cites.

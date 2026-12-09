@@ -9,7 +9,8 @@
 {% set img = (image if image else site.defaultImage) | storyImage %}
 {% set socialImage = img.src | absUrl %}
 {% set socialAlt = img.alt or imageAlt or site.defaultImageAlt %}
-{% set canonicalUrl = page.url | absUrl %}
+{% set canonicalPath = redirectTo or page.url %}
+{% set canonicalUrl = canonicalPath | absUrl %}
 {% set cat = categories | categoryBySlug(category) %}
 <title>{{ documentTitle }}</title>
 <meta name="description" content="{{ description }}">
@@ -17,6 +18,9 @@
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="color-scheme" content="light">
 <meta name="theme-color" content="{{ site.themeColor }}">
+{% if redirectTo %}
+<meta http-equiv="refresh" content="0; url={{ redirectTo | relUrl(page.url) }}">
+{% endif %}
 <link rel="canonical" href="{{ canonicalUrl }}">
 <link rel="alternate" type="application/rss+xml" title="{{ site.name }} RSS" href="/feed.xml">
 <link rel="alternate" type="application/atom+xml" title="{{ site.name }} Atom" href="/atom.xml">
@@ -57,7 +61,7 @@
   kind: schemaKind or "WebPage",
   title: title,
   description: description,
-  pageUrl: page.url,
+  pageUrl: redirectTo or page.url,
   datePublished: page.date,
   dateModified: updated or page.date,
   section: category,

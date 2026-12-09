@@ -2,7 +2,7 @@
 title: OpenAI lets outside safety assessors inside, but critics say it is far from 'employee-like access'
 description: Staff from four safety groups will work as embedded assessors. Researchers say their access is narrow, with no internal Slack and limits on which OpenAI employees they can talk to.
 date: '2026-11-19T14:10:00.000Z'
-updated: '2026-11-19T14:10:00.000Z'
+updated: "2026-12-09T18:30:00.000Z"
 category: policy-regulation
 tags:
   - openai
@@ -15,6 +15,7 @@ draft: false
 image:
   src: /images/stories/openai-embedded-safety-assessors-critics-access.webp
   alt: Engineer seen from behind inspecting server racks with a flashlight, no faces, logos or readable text
+  caption: "The engineer seen from behind inspecting server racks with a flashlight is an illustration, not a photograph of an embedded safety assessor at OpenAI."
   credit: "Image: AI Headline Hub"
   source_url: https://github.com/joshuaofisrael/ai-news/blob/main/src/assets/photos/stories/openai-embedded-safety-assessors-critics-access.jpg
   licence: AI Headline Hub
@@ -53,3 +54,5 @@ In a statement to NPR, OpenAI said there are no standards yet for embedded evalu
 ## Our read
 
 Analysis: the programme's value will show in what the assessors are allowed to publish. The first redacted reports will be the real test of how much they could see. Anthropic has published its own [guidance on designing safety evaluations](/2026/11/15/anthropic-safety-evaluation-design-recommendations/), so both labs' approaches can be compared.
+
+OpenAI's Monday announcement, as NPR's piece reports it, embeds outside assessors with access the company describes. Critics in that report say the access falls short of "employee-like." OpenAI's reply is in the same story. "Embedded" here means the terms NPR and OpenAI actually list, not a badge you can infer.

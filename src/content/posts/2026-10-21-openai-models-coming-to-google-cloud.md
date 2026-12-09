@@ -2,7 +2,7 @@
 title: "OpenAI frontier models and Codex come to Google Cloud"
 description: "OpenAI and Google Cloud will put frontier models and Codex in Model Garden, sold on the Marketplace. Microsoft remains OpenAI’s primary cloud partner."
 date: 2026-10-21T12:00:00.000Z
-updated: "2026-10-27T14:15:00.000Z"
+updated: "2026-12-09T18:30:00.000Z"
 category: industry-business
 tags:
   - openai
@@ -12,6 +12,7 @@ tags:
 image:
   src: /images/stories/openai-google-cloud.webp
   alt: Two rows of server racks in a glass room, connected by a band of blue light.
+  caption: "The two rows of server racks joined by a band of blue light are an illustration, not a photograph of the Google Cloud partnership."
   credit: "Image: AI Headline Hub"
   source_url: https://github.com/joshuaofisrael/ai-news/blob/main/src/assets/photos/stories/openai-google-cloud.jpg
   licence: AI Headline Hub
@@ -46,3 +47,5 @@ The same post draws a boundary around the deal. Microsoft remains OpenAI’s pri
 The same day, OpenAI published a separate note on [partner safeguards and updated usage policies](/2026/10/21/openai-partner-safeguards-and-usage-policies/). That note is about how safety rules travel when other companies host or resell the models. Neither that note nor the Google Cloud posts list Model Garden prices or the model names that will be sold there.
 
 Related reporting: [OpenAI’s Decisions API, now generally available](/2026/10/23/openai-decisions-api-generally-available/) and the [Google and DeepMind hub](/topics/google-deepmind/). The safeguards note published the same day is linked above.
+
+Google Cloud's post is an invitation to a listing, not a switch that flipped on 21 October. Codex and the frontier models are described as coming to the cloud, with the companies naming the partnership and the direction. Customers still have to wait for the actual catalog entry before they can call the models from a Google project.

@@ -2,7 +2,7 @@
 title: Apple launches a study app to test how people use AI for health questions
 description: Apple and OpenEvidence are inviting US iPhone users to a study of up to 200,000 people over more than a year. Answers draw on clinical sources, and Apple says the data will be anonymised and not used to train AI models.
 date: '2026-11-16T13:50:00.000Z'
-updated: '2026-11-16T13:50:00.000Z'
+updated: "2026-12-09T18:30:00.000Z"
 category: tools-products
 tags:
   - apple
@@ -14,6 +14,7 @@ draft: false
 image:
   src: /images/stories/apple-openevidence-health-ai-study-app.webp
   alt: Gloved hands reviewing a highlighted scan on a tablet, no faces, logos or readable text
+  caption: "Gloved hands reviewing a highlighted scan on a tablet are illustrative and not a photo of the event."
   credit: "Image: AI Headline Hub"
   source_url: https://github.com/joshuaofisrael/ai-news/blob/main/src/assets/photos/stories/apple-openevidence-health-ai-study-app.jpg
   licence: AI Headline Hub
@@ -46,3 +47,5 @@ Apple told TechCrunch the data will be anonymised before it is sent to a secure 
 ## Our read
 
 Analysis: OpenAI and Anthropic already offer health features inside their chatbots. Apple is taking a slower route, running a formal study first. TechCrunch notes it is not yet clear whether the work will lead to AI answers in the Health app or Siri.
+
+TechCrunch's account of Apple's study app sets the gate: US, over 21, iPhone 15 or later, iOS 26, Apple Intelligence on, up to 200,000 people for more than a year. Answers are tied to NEJM, JAMA, and Nature. Apple told TechCrunch the data is anonymised before a third party cloud and is not used to train models. OpenEvidence said it deletes queries and responses after 24 hours. Those are three different speakers.

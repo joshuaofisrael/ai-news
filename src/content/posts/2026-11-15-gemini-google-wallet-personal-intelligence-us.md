@@ -2,7 +2,7 @@
 title: Gemini can now read Google Wallet spending data for US users
 description: Google has added Wallet to Gemini's Personal Intelligence connections in the US, with optional bank and card links through Plaid. Gemini can chart spending and flag subscriptions but cannot move money.
 date: '2026-11-15T13:45:00.000Z'
-updated: '2026-11-15T13:45:00.000Z'
+updated: "2026-12-09T18:30:00.000Z"
 category: tools-products
 tags:
   - google
@@ -14,6 +14,7 @@ draft: false
 image:
   src: /images/stories/gemini-google-wallet-personal-intelligence-us.webp
   alt: Couple seen from behind reviewing bills at a dining table at night, no logos or readable text
+  caption: "A couple seen from behind reviewing bills at a dining table at night."
   credit: "Image: AI Headline Hub"
   source_url: https://github.com/joshuaofisrael/ai-news/blob/main/src/assets/photos/stories/gemini-google-wallet-personal-intelligence-us.jpg
   licence: AI Headline Hub
@@ -50,3 +51,5 @@ Google is also adding Memory Summary to Personal Intelligence, a readable list o
 ## Our read
 
 Analysis: budgeting apps already do much of this, so the change is less about new capabilities than about asking in plain language inside an assistant people already use. It also gives Google's assistant a direct view of transaction data, which makes the off switch and the read-only limit the details worth checking before connecting a bank.
+
+The Wallet connection Gemini gained is for US users, on the date in Google's post. Personal intelligence can read spending the user agrees to share. The post does not say Gemini can move the money. Turning the feature on is a read of the wallet, limited to the country named.

@@ -2,7 +2,7 @@
 title: "DeepMind essay says AI coordination, not skill, drives change"
 description: "A Google DeepMind essay argues that AI agents' ability to coordinate, more than raw competence, decides when AI reshapes the economy."
 date: 2026-10-31T08:45:00.000Z
-updated: "2026-10-31T08:45:00.000Z"
+updated: "2026-12-09T18:30:00.000Z"
 category: industry-business
 tags:
   - google-deepmind
@@ -14,6 +14,7 @@ draft: false
 image:
   src: /images/stories/deepmind-economics-of-intelligence.webp
   alt: An empty open-plan office at dusk with rows of monitors showing abstract coloured network patterns and city lights beyond tall windows, with no people, logos, or readable text.
+  caption: "An empty open plan office at dusk, with monitors of abstract network patterns and city lights beyond the windows,."
   credit: "Image: AI Headline Hub"
   source_url: https://github.com/joshuaofisrael/ai-news/blob/main/src/assets/photos/stories/deepmind-economics-of-intelligence.jpg
   licence: AI Headline Hub
@@ -41,3 +42,5 @@ Mapping AI along both dimensions, the essay names four regimes: minimal AGI, sup
 ## Why it matters (analysis)
 
 The essay offers one explanation for a common puzzle: AI tools keep getting more capable, yet the wider economy looks much the same. It is a theoretical model, and its scenarios are the outcomes of the model's assumptions rather than forecasts. The essay appears on the DeepMind Institute, a site for essays by DeepMind researchers, and should be read as the authors' work rather than as a Google product plan. Its practical suggestion is that anyone tracking AI's economic impact should watch how well agents cooperate, not only how they score on individual tests. More on [industry and business](/category/industry-business/).
+
+The 31 October essay argues that coordination among agents, more than raw skill, is what shifts the economy. The authors lay out four regimes. It is an argument with names and a date on a DeepMind page. It does not ship a model, and it does not estimate your firm's revenue.

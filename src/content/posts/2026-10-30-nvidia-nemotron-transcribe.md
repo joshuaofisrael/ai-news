@@ -2,7 +2,7 @@
 title: "NVIDIA opens a speech model that names who spoke"
 description: "NVIDIA's Nemotron 3.5 Transcribe is an open-weight model for recorded audio in 40 languages, released with a larger Granary v2 speech dataset."
 date: 2026-10-30T08:30:00.000Z
-updated: "2026-10-30T08:30:00.000Z"
+updated: "2026-12-09T18:30:00.000Z"
 category: models-research
 tags:
   - nvidia
@@ -14,6 +14,7 @@ draft: false
 image:
   src: /images/stories/nvidia-nemotron-transcribe.webp
   alt: A studio microphone beside a laptop showing two coloured audio waveforms on a wooden desk, with no people, logos, or readable text.
+  caption: "The studio microphone and the two coloured waveforms on a laptop are an illustration, not a photograph of Nemotron 3.5 Transcribe in use."
   credit: "Image: AI Headline Hub"
   source_url: https://github.com/joshuaofisrael/ai-news/blob/main/src/assets/photos/stories/nvidia-nemotron-transcribe.jpg
   licence: AI Headline Hub
@@ -53,3 +54,5 @@ The launch post includes one adaptation example. NVIDIA says that fine-tuning th
 ## Why it matters (analysis)
 
 Most open speech models do one job: write down the words. A model that also separates speakers and translates, with weights anyone can download, could suit meeting notes, interviews, or archives where audio cannot leave a company's own servers. The limits matter too: recorded audio only, an hour at a time, and speaker labels in 13 of the 40 languages. More on [open models](/topics/open-models/) and [what an open-weight model is](/explainers/what-is-an-open-weight-model/).
+
+Nemotron 3.5 Transcribe, in NVIDIA's posts, is an open-weight model for recordings, and it is built to say who spoke. The scores in those posts are NVIDIA's. Granary v2 is the dataset released alongside. A live microphone in a meeting is a different product from the recordings this model card describes.

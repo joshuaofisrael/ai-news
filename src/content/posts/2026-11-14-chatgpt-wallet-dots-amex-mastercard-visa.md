@@ -2,7 +2,7 @@
 title: OpenAI launches ChatGPT Wallet so dots can pay for purchases without seeing card numbers
 description: ChatGPT Wallet, built with American Express, Mastercard and Visa, uses network payment tokens and a security check on every purchase. It starts with US Pro subscribers using dots.
 date: '2026-11-14T13:55:00.000Z'
-updated: '2026-11-14T13:55:00.000Z'
+updated: "2026-12-09T18:30:00.000Z"
 category: tools-products
 tags:
   - openai
@@ -14,6 +14,7 @@ draft: false
 image:
   src: /images/stories/chatgpt-wallet-dots-amex-mastercard-visa.webp
   alt: Person seen from behind on a park bench holding up a phone, no logos or readable text
+  caption: "The person seen from behind on a park bench holding a phone is an illustration, not a photograph of a ChatGPT Wallet purchase."
   credit: "Image: AI Headline Hub"
   source_url: https://github.com/joshuaofisrael/ai-news/blob/main/src/assets/photos/stories/chatgpt-wallet-dots-amex-mastercard-visa.jpg
   licence: AI Headline Hub
@@ -60,3 +61,5 @@ Alongside the launch, OpenAI published a Commerce Partner Playbook. It asks site
 ## Our read
 
 Analysis: the design leans on the card networks' existing token systems rather than a new payment rail, which should make it easier for merchants to accept. The open question is how often risk systems will still flag agent checkouts; OpenAI itself says some sites may block these purchases for now.
+
+The wallet flow OpenAI describes has a fixed order. Dots pay without the card number being shown to them. American Express, Mastercard, and Visa are named. The merchant still receives what a merchant normally receives. What the user sees and what the merchant's books show are two different views of one charge.

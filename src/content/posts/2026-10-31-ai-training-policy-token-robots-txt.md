@@ -2,7 +2,7 @@
 title: "AI firms back one robots.txt opt-out for AI training"
 description: "OpenAI, Google, Microsoft and Anthropic say they will honour a shared robots.txt policy token so sites can set AI-training preferences once."
 date: 2026-10-31T08:30:00.000Z
-updated: "2026-10-31T08:30:00.000Z"
+updated: "2026-12-09T18:30:00.000Z"
 category: policy-regulation
 tags:
   - publishers
@@ -15,6 +15,7 @@ draft: false
 image:
   src: /images/stories/ai-training-policy-token-robots-txt.webp
   alt: A rack-mounted server in a dim data centre with blue status lights and a blank paper note taped to its front, with no people, logos, or readable text.
+  caption: "The rack-mounted server with blue lights and a blank paper note is an illustration, not a photograph of a robots.txt file or this opt-out."
   credit: "Image: AI Headline Hub"
   source_url: https://github.com/joshuaofisrael/ai-news/blob/main/src/assets/photos/stories/ai-training-policy-token-robots-txt.jpg
   licence: AI Headline Hub
@@ -55,3 +56,5 @@ Google notes that the proposal is a draft and that the IETF group is still worki
 ## Why it matters (analysis)
 
 For small publishers, one shared switch is simpler than tracking a growing list of crawler names. It is still voluntary: the token only binds providers that choose to honour it, and none of the announcements describe enforcement. Search visibility is a separate question: The Verge reports that Microsoft says sites will still appear in Bing results whatever their training preference. More on [policy and regulation](/category/policy-regulation/).
+
+The shared token is a line site owners can put in robots.txt. OpenAI, Google, Microsoft, and Anthropic have each said they will read it, on calendars that are not identical. A site that adds the line today is publishing a preference. Each company's start date is the moment that preference begins to bind that crawler.

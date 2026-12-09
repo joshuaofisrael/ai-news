@@ -2,7 +2,7 @@
 title: OpenAI opens a science blog with a physicist's account of using GPT-6 Astra on the Standard Model
 description: UC Santa Barbara physicist Nathaniel Craig says GPT-6 Astra helped turn his idea for a lattice definition of the Standard Model into a detailed proof that still needs expert scrutiny.
 date: '2026-11-16T14:00:00.000Z'
-updated: '2026-11-16T14:00:00.000Z'
+updated: "2026-12-09T18:30:00.000Z"
 category: models-research
 tags:
   - openai
@@ -14,6 +14,7 @@ draft: false
 image:
   src: /images/stories/openai-science-blog-gpt-6-astra-standard-model-lattice.webp
   alt: Open-plan research lab with whiteboards and laptops, no people, logos or readable text
+  caption: "The empty open-plan lab with whiteboards and laptops is an illustration, not a photograph of the physics work described in the post."
   credit: "Image: AI Headline Hub"
   source_url: https://github.com/joshuaofisrael/ai-news/blob/main/src/assets/photos/stories/openai-science-blog-gpt-6-astra-standard-model-lattice.jpg
   licence: AI Headline Hub
@@ -52,3 +53,5 @@ Craig calls the result a candidate definition and says it is more a starting poi
 ## Our read
 
 Analysis: the post is written by a researcher working with OpenAI and published by the company, so it is not an independent assessment. The useful test will be how other lattice physicists respond to the preprint over the coming months.
+
+The first post on OpenAI's science blog is Nathaniel Craig writing, on OpenAI's site, about using GPT-6 Astra on a lattice problem in the standard model. The caveats in his post stay attached to his name. A later headline that says "GPT-6 Astra solved physics" has dropped the author and the hedge.

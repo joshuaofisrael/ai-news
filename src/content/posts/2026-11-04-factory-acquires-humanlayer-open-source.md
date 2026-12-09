@@ -2,7 +2,7 @@
 title: "Factory acquires HumanLayer and will open-source it"
 description: "Coding agent company Factory is acquiring HumanLayer, whose founders Dex Horthy and Kyle Mistele join Factory. HumanLayer will be open-sourced."
 date: 2026-11-05T01:20:00.000Z
-updated: "2026-11-05T01:20:00.000Z"
+updated: "2026-12-09T18:30:00.000Z"
 category: industry-business
 tags:
   - factory
@@ -13,6 +13,7 @@ draft: false
 image:
   src: /images/stories/factory-acquires-humanlayer-open-source.webp
   alt: Two laptops side by side on a wooden desk in a bright office, both showing blurred code editors, with coffee mugs and a notebook, no people or readable text.
+  caption: "Two laptops side by side on a wooden desk, both showing blurred code editors, are illustrative and not a photo of the event."
   credit: "Image: AI Headline Hub"
   source_url: https://github.com/joshuaofisrael/ai-news/blob/main/src/assets/photos/stories/factory-acquires-humanlayer-open-source.jpg
   licence: AI Headline Hub
@@ -54,3 +55,5 @@ Over the next few weeks the HumanLayer team plans to bring its most-used feature
 Factory was founded in 2023 by Matan Grinberg and Eno Reyes and is based in San Francisco. Its Droids plan, build and test software inside a company's own infrastructure and approved models.
 
 The deal is another sign that coding-agent companies are competing on team features, not just on writing code. The next thing to watch is how quickly HumanLayer's collaboration tools appear in Factory, and how many HumanLayer users move over rather than self-host.
+
+Horthy's 4 November post says HumanLayer is joining Factory and points people at a transition. Customers get at least 30 days in the account this story has. The price Factory paid is not stated. The open-source promise is a plan you can test later by opening the repository they named.

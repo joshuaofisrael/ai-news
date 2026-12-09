@@ -2,7 +2,7 @@
 title: Databricks turns Genie into an always-on agent and makes Genie Ontology generally available
 description: Databricks' new Genie runs in the background, delegates to subagents and flags decisions in an inbox; Genie Ontology is now generally available.
 date: '2026-11-12T12:25:00.000Z'
-updated: '2026-11-12T12:25:00.000Z'
+updated: "2026-12-09T18:30:00.000Z"
 category: industry-business
 tags:
   - databricks
@@ -14,6 +14,7 @@ draft: false
 image:
   src: /images/stories/databricks-always-on-genie-ontology-ga.webp
   alt: Empty office at night with glowing monitors and rain on the windows, no logos or readable text
+  caption: "An empty office at night, with glowing monitors and rain on the windows,."
   credit: "Image: AI Headline Hub"
   source_url: https://github.com/joshuaofisrael/ai-news/blob/main/src/assets/photos/stories/databricks-always-on-genie-ontology-ga.jpg
   licence: AI Headline Hub
@@ -40,3 +41,5 @@ The agent draws on Genie Ontology, which Databricks describes as a layer that ca
 [TechTarget reported](https://www.techtarget.com/news/databricks-turns-genie-into-always-on-agent-for-complex-work/874354/) that Genie Ontology was first introduced in June and that analysts see rivals including Snowflake and the large cloud providers building similar context layers. Analysts quoted by the outlet said Databricks still needs stronger controls over what autonomous agents do in production, not only what data they can read.
 
 On pricing, Databricks says customers pay for usage rather than per seat, and administrators can set spending limits by team or user.
+
+Databricks' release marks Genie as generally available in its always-on form, and it marks Genie Ontology with a different status. The press lines and the docs do not move on the same day. If you are turning a workspace on, read which of the two names the docs call GA.

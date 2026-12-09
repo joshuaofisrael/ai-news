@@ -2,7 +2,7 @@
 title: "Google's Suncatcher satellite runs first AI prompt in orbit"
 description: "Google says its Project Suncatcher prototype ran a Gemma 4 model on a data-centre-class TPU in space and returned a haiku to the ground."
 date: 2026-10-31T08:35:00.000Z
-updated: "2026-10-31T08:35:00.000Z"
+updated: "2026-12-09T18:30:00.000Z"
 category: models-research
 tags:
   - google
@@ -14,6 +14,7 @@ draft: false
 image:
   src: /images/stories/google-suncatcher-tpu-orbit.webp
   alt: A small boxy satellite with solar panels orbiting above the curve of the Earth, with clouds below and black space above, with no logos or readable text.
+  caption: "A small boxy satellite with solar panels above the curve of the Earth."
   credit: "Image: AI Headline Hub"
   source_url: https://github.com/joshuaofisrael/ai-news/blob/main/src/assets/photos/stories/google-suncatcher-tpu-orbit.jpg
   licence: AI Headline Hub
@@ -43,3 +44,5 @@ According to Google, the next round of tests will look at how the TPUs hold up u
 ## Why it matters (analysis)
 
 A short poem is a small test, and Google's post does not give performance or reliability figures yet. The point of the milestone is that standard data-centre AI hardware switched on and answered a prompt after launch. Whether computing in orbit can compete with ground data centres will depend on the radiation and thermal results still to come, which Google says it will keep testing. Google calls Suncatcher a long-term "moonshot", so this is early research, not a product. More on [models and research](/category/models-research/).
+
+On 30 October 2026 Google said a TPU on the Suncatcher prototype handled a Gemma 4 prompt during a pass and returned the opening of a haiku. The same post looks ahead to a pair of satellites in 2027. The demonstration they chose to publish is that poem fragment, from orbit.

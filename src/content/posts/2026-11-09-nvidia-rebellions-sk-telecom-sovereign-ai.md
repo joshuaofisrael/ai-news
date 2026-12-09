@@ -2,7 +2,7 @@
 title: NVIDIA, Rebellions and SK Telecom team up on Korean sovereign AI inference racks
 description: Rebellions will connect its R200 NPUs to NVIDIA's platform through NVLink Fusion, and SK Telecom plans to deploy the systems in its AI data center, with R200 systems expected in 2028.
 date: '2026-11-09T12:00:00.000Z'
-updated: '2026-11-11T19:15:00.000Z'
+updated: "2026-12-09T18:30:00.000Z"
 category: industry-business
 tags:
   - nvidia
@@ -16,6 +16,7 @@ draft: false
 image:
   src: /images/stories/nvidia-rebellions-sk-telecom-sovereign-ai.webp
   alt: Long corridor of server racks glowing blue in a dark data center
+  caption: "The long corridor of server racks glowing blue is an illustration, not a photograph of the planned Korean inference racks."
   credit: "Image: AI Headline Hub"
   source_url: https://github.com/joshuaofisrael/ai-news/blob/main/src/assets/photos/stories/nvidia-rebellions-sk-telecom-sovereign-ai.jpg
   licence: AI Headline Hub
@@ -55,3 +56,5 @@ Bae Kyung-hoon, Korea's Deputy Prime Minister and Minister of Science and ICT, s
 According to the release, Rebellions' R200 systems are expected to be ready for deployment in 2028. The companies did not give deployment volumes or performance figures.
 
 NVIDIA has also described a separate open-source project: it is [contributing OpenShell to the CNCF as a Sandbox project](/2026/11/11/nvidia-openshell-cncf-sandbox/) to help govern autonomous agents.
+
+NVIDIA, Rebellions, and SK Telecom announced the collaboration on 8 November. The rack they describe, splitting inference between GPUs and NPUs, is aimed at 2028. The posts name who does which job. They do not give a volume of racks or a benchmark of the finished machine.

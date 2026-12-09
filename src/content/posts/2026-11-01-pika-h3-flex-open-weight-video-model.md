@@ -2,7 +2,7 @@
 title: "Pika H3 Flex: open weights for a video model with sound"
 description: "Pika has published open weights for Pika H3 Flex, a video-and-audio model built on MiniMax-H3 that it says generates clips in six sampling steps."
 date: 2026-11-01T11:00:00.000Z
-updated: "2026-11-01T11:00:00.000Z"
+updated: "2026-12-09T18:30:00.000Z"
 category: models-research
 tags:
   - pika
@@ -13,6 +13,7 @@ draft: false
 image:
   src: /images/stories/pika-h3-flex.webp
   alt: A monitor showing an abstract audio waveform and a strip of video-frame thumbnails in a dark data-center aisle lined with glowing server racks, with no people, logos, or readable text.
+  caption: "A monitor with an abstract audio waveform and a strip of video frame thumbnails, in a dark data center aisle,."
   credit: "Image: AI Headline Hub"
   source_url: https://github.com/joshuaofisrael/ai-news/blob/main/src/assets/photos/stories/pika-h3-flex.jpg
   licence: AI Headline Hub
@@ -47,3 +48,5 @@ The adapters are distributed under the MiniMax H3 Community License Agreement, b
 ## Why it matters (analysis)
 
 Most high-end video generators are only available through paid apps. An open-weight model with built-in sound lets studios and researchers test it privately, though the hardware bill keeps it with well-funded teams for now. For background, see [what an open-weight model is](/explainers/what-is-an-open-weight-model/), and more under [open models](/topics/open-models/).
+
+Pika's model card puts the weights on a machine you can run, and it draws a line where the paid API takes over. Hardware expectations and the licence are on that card. Timing and look, as described, are Pika's measurements. Local playback stops at the boundary the card draws.

@@ -2,7 +2,7 @@
 title: "Anthropic files to list on Nasdaq and opens its books"
 description: "Anthropic's S-1 reports $16.3bn of revenue and a $693m operating loss for the first half of 2026. The Long-Term Benefit Trust still controls the board."
 date: 2026-10-26T18:00:00.000Z
-updated: "2026-10-27T14:15:00.000Z"
+updated: "2026-12-09T18:30:00.000Z"
 category: funding
 tags:
   - anthropic
@@ -12,6 +12,7 @@ draft: false
 image:
   src: /images/stories/anthropic-files-s1-ipo.webp
   alt: A thick bound document resting on a dark wooden table in soft window light, with no readable text, people, or logos.
+  caption: "The thick bound document on a dark wooden table is an illustration, not a photograph of Anthropic's S-1."
   credit: "Image: AI Headline Hub"
   source_url: https://github.com/joshuaofisrael/ai-news/blob/main/src/assets/photos/stories/anthropic-files-s1-ipo.jpg
   licence: AI Headline Hub
@@ -52,3 +53,6 @@ The BBC and The Guardian reported that the listing could value Anthropic at more
 The headline net loss will draw attention, but the operating line tells a different story: revenue grew about fourteenfold year on year in the first half while the operating loss narrowed sharply. For readers following [Anthropic](/topics/anthropic/) and [AI investment](/topics/ai-policy/), the questions to watch are the price range, how much depends on cloud partners, and how public shareholders view a board the trust controls. The filing arrives as rivals keep spending heavily on compute; see our report on [OpenAI moving frontier training offline](/2026/10/25/openai-frontier-training-offline/).
 
 Related reporting: [SpaceX, Musk and GPU debt](/2026/10/26/spacex-musk-gpu-debt/) · [GSA’s 40% Claude token discount](/2026/10/28/gsa-claude-onegov-discount/)
+
+## The loss line in the S-1
+Anthropic's registration statement is the document for the proposed Nasdaq listing. When you quote a loss, match it to the period the filing names, and keep the share structure in the same paragraph. A news summary that lifts one loss figure and drops the voting rights is a different story from the one the S-1 tells.

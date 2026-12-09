@@ -2,7 +2,7 @@
 title: "OpenAI introduces GPT-6 Cyber for aligned security research"
 description: "OpenAI launched GPT-6 Cyber on 5 November 2026, saying the model pairs stronger cybersecurity capabilities with tighter scope alignment for approved Daybreak Red customers."
 date: 2026-11-06T12:30:00.000Z
-updated: "2026-11-06T12:30:00.000Z"
+updated: "2026-12-09T18:30:00.000Z"
 category: models-research
 tags:
   - openai
@@ -14,6 +14,7 @@ draft: false
 image:
   src: /images/stories/openai-gpt-6-cyber-security-research.webp
   alt: "Macro shot of an unmarked AI chip on a circuit board with soft studio lighting and no logos"
+  caption: "The unmarked chip under soft studio lighting is an illustration, not a photograph of GPT-6 Cyber or of the security research."
   credit: "Image: AI Headline Hub"
   source_url: https://github.com/joshuaofisrael/ai-news/blob/main/src/assets/photos/stories/openai-gpt-6-cyber-security-research.jpg
   licence: AI Headline Hub
@@ -52,3 +53,5 @@ The blog stresses monitoring for misuse, IP allowlisting for Daybreak Red by def
 ## How to read the launch
 
 This is a product and preparedness announcement from the vendor that built the model. Benchmark gains, customer quotes, and the Linux and Firefox campaigns are OpenAI's account of its own research. Independent security teams will still want to reproduce results under their own rules of engagement. For now, the public record is the [X announcement](https://x.com/OpenAI/status/2118390190246879554) and the [OpenAI blog](https://openai.com/index/introducing-gpt-6-cyber): a more capable Cyber model, tighter scope training, and gated access through Daybreak Red.
+
+OpenAI's launch posts describe GPT-6 Cyber as a model for approved security research, with the company's own numbers and a gate on who may use it. The percentages are OpenAI's measurements on OpenAI's tasks. Access is the other half of the announcement: most readers will not be able to call it.

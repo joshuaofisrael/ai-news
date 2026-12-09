@@ -2,7 +2,7 @@
 title: "Anwar: SoftBank's Son eyes up to $50bn for Malaysian AI"
 description: "Malaysia's prime minister says Masayoshi Son has picked sites in Sarawak and the peninsula for AI and data centers. SoftBank has not confirmed the plan."
 date: 2026-10-26T18:00:00.000Z
-updated: "2026-10-27T14:15:00.000Z"
+updated: "2026-12-09T18:30:00.000Z"
 category: industry-business
 tags:
   - data-centers
@@ -13,6 +13,7 @@ draft: false
 image:
   src: /images/stories/softbank-malaysia-ai-investment.webp
   alt: A tropical riverside city at sunset with green hills and modern low-rise buildings, with no people, flags, or readable signs.
+  caption: "A tropical riverside city at sunset, with green hills and modern low rise buildings,."
   credit: "Image: AI Headline Hub"
   source_url: https://github.com/joshuaofisrael/ai-news/blob/main/src/assets/photos/stories/softbank-malaysia-ai-investment.jpg
   licence: AI Headline Hub
@@ -48,3 +49,5 @@ Earlier this month, according to CNBC, SoftBank signed a framework agreement wit
 Until SoftBank confirms the figure, readers should treat it as a stated ambition rather than a commitment. Still, it fits a pattern of governments competing for [AI infrastructure](/topics/ai-infrastructure/) money, and Sarawak's energy resources are a likely draw. Compare Brazil's push in our report on [Lula and AI data centers](/2026/10/26/lula-brazil-ai-data-centers/), and the policy side in our [AI policy](/topics/ai-policy/) hub.
 
 Related reporting: [Treasury's outbound investment rule](/2026/10/24/treasury-outbound-investment-ai-rule/) · [Meta's $35bn stock sale for AI](/2026/10/26/meta-95-billion-equity-plan/)
+
+CNBC's account, which Anwar tied to a Bloomberg report, has SoftBank not responding when asked about the $50 billion figure and the sites in Kuching and on the peninsula. MIDA's RM385.7 billion is Malaysia's own tally of data-center investment from 2021 through the first half of 2026. Leave that tally in its own sentence.

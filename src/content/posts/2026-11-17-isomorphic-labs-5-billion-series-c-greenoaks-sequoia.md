@@ -2,7 +2,7 @@
 title: Isomorphic Labs raises $5 billion to push its AI-designed drugs towards clinical trials
 description: Greenoaks and Sequoia Capital co-led the Series C, with a16z and Alphabet also investing. Demis Hassabis says the money will fund biology models, disease research and the first programmes heading to the clinic.
 date: '2026-11-17T14:20:00.000Z'
-updated: '2026-11-17T14:20:00.000Z'
+updated: "2026-12-09T18:30:00.000Z"
 category: funding
 tags:
   - isomorphic-labs
@@ -14,6 +14,7 @@ draft: false
 image:
   src: /images/stories/isomorphic-labs-5-billion-series-c-greenoaks-sequoia.webp
   alt: Scientist seen from behind at a microscope beside an abstract protein structure on a monitor, no faces, logos or readable text
+  caption: "A scientist seen from behind at a microscope, beside an abstract protein structure on a monitor,."
   credit: "Image: AI Headline Hub"
   source_url: https://github.com/joshuaofisrael/ai-news/blob/main/src/assets/photos/stories/isomorphic-labs-5-billion-series-c-greenoaks-sequoia.jpg
   licence: AI Headline Hub
@@ -50,3 +51,5 @@ The proceeds will fund more advanced biology models, a partner network for resea
 ## Our read
 
 Analysis: the size of the round is striking for a company that has not yet put a drug into human trials. Every efficacy claim so far is the company's own description of preclinical work. The real test is whether its first candidates enter and progress through clinical trials, and the release gives no timeline for that.
+
+Isomorphic's Series C is $5 billion, with Greenoaks and Sequoia named among the investors, and the company says the money pushes AI-designed drugs toward trials. The round is public. A date for a first patient is not in the announcement. A trial clock would be a later story.

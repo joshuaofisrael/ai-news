@@ -2,7 +2,7 @@
 title: Uber is giving ChatGPT Work to more than 30,000 employees
 description: "Uber is expanding ChatGPT Work from a 1,000-person pilot to its global workforce of more than 30,000 people. OpenAI says GPT-6.1 Sol is the default model."
 date: 2026-10-23T10:20:00.000Z
-updated: "2026-10-25T20:30:00.000Z"
+updated: "2026-12-09T18:30:00.000Z"
 category: industry-business
 tags:
   - uber
@@ -13,6 +13,7 @@ draft: false
 image:
   src: /images/stories/uber-chatgpt-work.webp
   alt: An empty open-plan office at night, with monitors showing blurred documents and a city visible through the windows.
+  caption: "The empty open-plan office at night is an illustration, not a photograph of Uber's ChatGPT Work rollout."
   credit: "Image: AI Headline Hub"
   source_url: https://github.com/joshuaofisrael/ai-news/blob/main/src/assets/photos/stories/uber-chatgpt-work.jpg
   licence: AI Headline Hub
@@ -53,3 +54,6 @@ Sukumar told TechCrunch the company has not fixed a single pattern of use. “Ou
 TechCrunch also noted that ChatGPT Work was introduced in July as an enterprise agent. That history is in TechCrunch’s story; OpenAI’s October 22 post does not restate the July launch. Neither document says the tool can take actions outside the apps Uber approves, and neither says employees are required to use it.
 
 Related reporting: [Torsten Slok’s note on revenue per worker](/2026/10/25/slok-ai-payoff-outside-tech/) and [Anthropic’s Claude Duet preview](/2026/10/21/anthropic-opens-claude-duet-research-preview/).
+
+## From 1,000 to 30,000
+Uber and OpenAI date the wider rollout to 22 October 2026. The pilot they describe was 1,000 employees. The new figure is ChatGPT Work for more than 30,000. That is a headcount of people who get the tool. The posts do not include a measured change in how long trips, tickets, or documents take.

@@ -2,7 +2,7 @@
 title: "Anthropic's FlashProve aims to prove which AI model answered"
 description: "Anthropic has released FlashProve, an open-source prototype that uses zero-knowledge proofs to show a reply came from a committed model without revealing its weights."
 date: 2026-11-04T08:05:00.000Z
-updated: "2026-11-04T08:05:00.000Z"
+updated: "2026-12-09T18:30:00.000Z"
 category: models-research
 tags:
   - anthropic
@@ -13,6 +13,7 @@ draft: false
 image:
   src: /images/stories/anthropic-flashprove-provable-inference.webp
   alt: A heavy steel vault door standing ajar inside a server room, with no people, logos, or readable text.
+  caption: "The heavy steel vault door standing ajar in a server room is an illustration, not a photograph of a FlashProve check."
   credit: "Image: AI Headline Hub"
   source_url: https://github.com/joshuaofisrael/ai-news/blob/main/src/assets/photos/stories/anthropic-flashprove-provable-inference.jpg
   licence: AI Headline Hub
@@ -48,3 +49,5 @@ Anthropic tested FlashProve on Llama 4 Maverick, a publicly available 400-billio
 That overhead is the main caveat. FlashProve is described as a prototype, not a product, and its documentation says the guarantees cover a specific setup: an integer, greedy-decoding version of the model, so outputs produced with floating-point maths or random sampling may not match. The project's guide also says weight hiding is expected but has been tested rather than formally verified.
 
 Anthropic has not said it is using FlashProve on Claude. For now, the release gives researchers and auditors a working tool to test whether checkable AI answers can become practical.
+
+FlashProve, in Anthropic's write-ups, is a prototype aimed at one question: can you check which model produced an answer. A passing proof would show that check for the setup they describe. It would not, on these posts, show that the answer was wise, safe, or cheap.

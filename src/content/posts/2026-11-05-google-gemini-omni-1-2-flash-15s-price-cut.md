@@ -2,7 +2,7 @@
 title: "Google ships Gemini Omni 1.2 Flash with 15-second video and a 30% price cut"
 description: "Google and Google AI Studio announced Gemini Omni 1.2 Flash on 5 Nov 2026: native clips up to 15 seconds, multi-turn conversational edits, and 720p API pricing at $0.07 per second (30% below Omni 1.1)."
 date: 2026-11-05T19:20:00.000Z
-updated: "2026-11-05T19:20:00.000Z"
+updated: "2026-12-09T18:30:00.000Z"
 category: tools-products
 tags:
   - google
@@ -14,6 +14,7 @@ draft: false
 image:
   src: /images/stories/google-gemini-omni-1-2-flash-15s-price-cut.webp
   alt: Hands with a stylus on a drawing tablet showing abstract color swirls, no faces logos or readable text.
+  caption: "Hands with a stylus on a drawing tablet of abstract color swirls are illustrative and not a photo of the event."
   credit: "Image: AI Headline Hub"
   source_url: https://github.com/joshuaofisrael/ai-news/blob/main/src/assets/photos/stories/google-gemini-omni-1-2-flash-15s-price-cut.jpg
   licence: AI Headline Hub
@@ -53,3 +54,5 @@ Google’s [The Keyword post](https://blog.google/innovation-and-ai/technology/d
 ## Caveats
 
 Feature claims, pricing and availability windows come from Google’s X posts and company blogs dated 5 November 2026. Independent benchmarks of quality, latency or lip-sync were not reviewed for this piece. Treat the 30% price cut and 15-second ceiling as Google’s stated product terms on launch day.
+
+Google's 5 November posts cut the price and set a 15 second video length on Omni 1.2 Flash. Lip sync and jump cuts, where they appear, are Google's description of the model. The two numbers a buyer can check on the day of the post are the rate and that clip length.

@@ -2,7 +2,7 @@
 title: "ChatGPT is reportedly building a Search Console-style dashboard for businesses"
 description: "OpenAI appears to be testing a Business Hub tool that would show verified businesses how often ChatGPT mentions them and how many clicks they get. OpenAI has not announced it."
 date: 2026-11-07T15:50:00.000Z
-updated: "2026-11-07T15:50:00.000Z"
+updated: "2026-12-09T18:30:00.000Z"
 category: tools-products
 tags:
   - openai
@@ -14,6 +14,7 @@ draft: false
 image:
   src: /images/stories/chatgpt-business-hub-mentions-clicks-analytics.webp
   alt: "Office desk with a headset and a monitor showing abstract chat bubble graphics"
+  caption: "The office desk, headset, and monitor of abstract chat bubbles are an illustration, not a photograph of the Business Hub tool."
   credit: "Image: AI Headline Hub"
   source_url: https://github.com/joshuaofisrael/ai-news/blob/main/src/assets/photos/stories/chatgpt-business-hub-mentions-clicks-analytics.jpg
   licence: AI Headline Hub
@@ -59,3 +60,5 @@ For marketers, that would still be the first data from OpenAI itself on how bran
 OpenAI has not confirmed the tool, its name, when it will launch or which countries will get it. Details such as how an appearance is counted, pricing and data exports have not been reported. Treat the feature as a work in progress until OpenAI announces it.
 
 Primary source: Juozas Kaziukėnas's [post on X](https://x.com/juokaz/status/2118670844159197284).
+
+What circulated on 7 November was a screenshot of a banner, described by Juozas Kaziukėnas, plus two writeups of the same sighting. The banner talks about mentions and clicks. It does not show a finished analytics spec, and OpenAI had not posted the product. Treat the image as a sighting until a help page exists.

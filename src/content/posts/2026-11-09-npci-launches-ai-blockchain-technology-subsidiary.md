@@ -2,7 +2,7 @@
 title: NPCI forms NPCI Tech Solutions, a new subsidiary for AI and blockchain
 description: The operator of India's UPI has set up NPCI Tech Solutions Limited, led by former CTO Vishal Kanvaty, to build AI, blockchain and digital public infrastructure technology.
 date: '2026-11-09T12:30:00.000Z'
-updated: '2026-11-09T12:30:00.000Z'
+updated: "2026-12-09T18:30:00.000Z"
 category: industry-business
 tags:
   - npci
@@ -16,6 +16,7 @@ draft: false
 image:
   src: /images/stories/npci-launches-ai-blockchain-technology-subsidiary.webp
   alt: Colorful network patch cables plugged into a switch with green status lights
+  caption: "Colourful network patch cables plugged into a switch with green status lights are illustrative and not a photo of the event."
   credit: "Image: AI Headline Hub"
   source_url: https://github.com/joshuaofisrael/ai-news/blob/main/src/assets/photos/stories/npci-launches-ai-blockchain-technology-subsidiary.jpg
   licence: AI Headline Hub
@@ -51,3 +52,5 @@ NPCI chief executive Dilip Asbe said emerging technologies were opening up new p
 ## What was not disclosed
 
 NPCI did not disclose an investment budget, staffing plan or revenue targets for NTSL, and it did not name any products the subsidiary will launch first.
+
+NPCI dated the new company's formation on one day and the public report on another. The subsidiary has a brief inside the NPCI group, next to the payments stack. The announcement does not name a first product you can sign up for.

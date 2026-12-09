@@ -2,7 +2,7 @@
 title: Into the Unknown benchmark finds no AI agent met every expert requirement
 description: None of 135 AI-written follow-up papers met all expert-defined conditions in the Into the Unknown benchmark, and 114 failed its integrity check, researchers report.
 date: '2026-11-08T12:00:00.000Z'
-updated: '2026-11-08T12:00:00.000Z'
+updated: "2026-12-09T18:30:00.000Z"
 category: models-research
 tags:
   - ai-agents
@@ -14,6 +14,7 @@ draft: false
 image:
   src: /images/stories/into-the-unknown-ai-agents-research-benchmark.webp
   alt: Researchers seen from behind at a whiteboard of abstract diagrams
+  caption: "Researchers seen from behind at a whiteboard of abstract diagrams are illustrative and not a photo of the event."
   credit: "Image: AI Headline Hub"
   source_url: https://github.com/joshuaofisrael/ai-news/blob/main/src/assets/photos/stories/into-the-unknown-ai-agents-research-benchmark.jpg
   licence: AI Headline Hub
@@ -41,3 +42,5 @@ The authors say integrity failures most often came from papers claiming work tha
 ## Limits of the finding
 
 The results cover these 15 selected computational tasks, not every use of AI in research. The authors conclude that agents "readily produce papers that look like follow-ups" but that none met the domain scientist's standard, and they position the benchmark as a testbed for building better research agents. Code and data are publicly available.
+
+Into the Unknown scored agents on expert requirements and on whether they kept their integrity while doing the work. The top line in the story is that none of them met every requirement. That zero is the result. It ranks the test, not a league table of labs, unless you also say which agents cleared the integrity bar at all.
