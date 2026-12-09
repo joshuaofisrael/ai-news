@@ -2,7 +2,7 @@
 title: OpenAI launches ChatGPT Wallet so dots can pay for purchases without seeing card numbers
 description: ChatGPT Wallet, built with American Express, Mastercard and Visa, uses network payment tokens and a security check on every purchase. It starts with US Pro subscribers using dots.
 date: '2026-11-14T13:55:00.000Z'
-updated: "2026-12-09T16:00:00.000Z"
+updated: "2026-12-09T18:30:00.000Z"
 category: tools-products
 tags:
   - openai
@@ -62,12 +62,4 @@ Alongside the launch, OpenAI published a Commerce Partner Playbook. It asks site
 
 Analysis: the design leans on the card networks' existing token systems rather than a new payment rail, which should make it easier for merchants to accept. The open question is how often risk systems will still flag agent checkouts; OpenAI itself says some sites may block these purchases for now.
 
-## What stays hidden, and what stays with the merchant
-
-[OpenAI's announcement](https://openai.com/index/introducing-chatgpt-wallet/) describes a purchase in a fixed order. A user adds a card once. Before each purchase they review the items, the total, and the chosen card, then approve with a check such as Face ID or a fingerprint. The network issues a payment token, a substitute number, security code, and expiry, so the business and the dot never see the real card. Greg Brockman's post and the ChatGPT account are the public lines tying that flow to American Express, Mastercard, and Visa.
-
-Read the design as the card networks' existing token systems, which is the reading already in this piece. It isn't a new rail. OpenAI says users keep the card's existing rewards and protections for eligible disputes. Businesses keep pricing, fulfilment, returns, and customer service.
-
-Two limits are easy to drop when the story gets retold. Spending caps, purchase categories, time periods, and pre-approval inside them are what OpenAI says it expects to offer over time. They aren't in this launch. And the people who can use it now are dots users who are ChatGPT Pro subscribers in the US, 18 or older, with eligible US-issued cards. The [AI Compass digest](https://ashutoshai.com/ai-compass/2026/11/13/) reports those same limits and describes the tokens as single-use. A sentence that skips the plan, the country, or the age is wider than the announcement.
-
-The Commerce Partner Playbook is the merchant half. Sites are asked to check that firewalls and CDNs aren't blocking agents that sign requests with Web Bot Auth, and to work with risk and payment firms so legitimate agent purchases aren't declined. The names on the page are Forter, Riskified, Sardine, and Signifyd for risk screening, and Adyen, Checkout.com, and Stripe for payments. OpenAI says some sites may block these purchases for now. The token doesn't decide that. A dot is an agent in the sense sketched in [what is an AI agent](/explainers/what-is-an-ai-agent/). The product notes sit under [OpenAI](/topics/openai/).
+The wallet flow OpenAI describes has a fixed order. Dots pay without the card number being shown to them. American Express, Mastercard, and Visa are named. The merchant still receives what a merchant normally receives. What the user sees and what the merchant's books show are two different views of one charge.

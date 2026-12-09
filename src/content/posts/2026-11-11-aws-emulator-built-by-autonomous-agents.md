@@ -2,7 +2,7 @@
 title: AWS says autonomous AI agents wrote every line of its new local AWS Emulator
 description: AWS said on 11 November that AWS Emulator, a local emulator of AWS services, was written entirely by autonomous agents and released on GitHub under a CC0 licence.
 date: '2026-11-11T18:00:00.000Z'
-updated: "2026-12-09T16:00:00.000Z"
+updated: "2026-12-09T18:30:00.000Z"
 category: industry-business
 tags:
   - aws
@@ -37,8 +37,4 @@ Each proposed fix, he said, has to pass a merge gate that blocks changes that do
 
 AWS said it is releasing the source under a Creative Commons CC0 public-dedication licence so that people can inspect the agents' work, including a directory of issues the agents have fixed and a backlog of things that still do not work. Goldberg wrote that an earlier version of the system had the agents build their own Python interpreter to support AWS Lambda, and that the team has since told them to reuse existing libraries. The post is the first in a planned series on the multi-agent workflow, fidelity measurement, and quality and security checks. The availability, licence and internal process described above are as stated by AWS on 11 November.
 
-## What AWS says the agents did, and what you can still open
-
-Matthew Goldberg's [post](https://www.aboutamazon.com/news/aws/how-autonomous-ai-agents-built-aws-emulator) is AWS's account, unaudited here. He says AWS Emulator, a local stand-in for AWS services, was written entirely by autonomous agents and that the team hasn't written or reviewed any of the code. It started as a weekend experiment after Anthropic researchers showed agents building a C compiler. He says he gave Kiro a short prompt: write tests from the AWS Command Line Interface, iterate until they passed against real AWS, then build an in-memory implementation those tests would pass. Kiro returned a first Simple Queue Service in about 15 minutes, then "the rest of AWS over the weekend", with gaps the team started using on Monday.
-
-The product shape he describes is three agent teams. One maintains a fidelity suite against the real cloud. One replays tests to find divergence. One fixes issues. Tests are invented from public AWS API Models and checked against real AWS before submission. He says there are now tens of thousands of fidelity tests, and that the repo began as an empty web server that could take requests for 438 API Models and did nothing. A merge gate blocks changes that don't compile, reviews standards, checks security, and tests that fidelity hasn't regressed. He says thousands of issues are fixed every day as hundreds of agents work at once, then AWS Developer Tools build and retest before a release branch becomes a binary. GitHub comes at the end. The licence is CC0, with a directory of fixed issues and a backlog of what still fails. An earlier version had agents build their own Python interpreter for Lambda. The team has since told them to reuse existing libraries. The post is the first in a series on the workflow, fidelity, and quality checks. Availability, licence, and process are as AWS stated them on 11 November. The workers in that account are [AI agents](/topics/ai-agents/), in the sense of [what is an AI agent](/explainers/what-is-an-ai-agent/).
+Matthew Goldberg's post is AWS saying autonomous agents wrote the new local emulator, and it links the repository a reader can still open. The post is the company's account. The code in that repo is what you can inspect. The claim that agents wrote every line stays AWS's sentence about its own project.

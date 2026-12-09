@@ -2,7 +2,7 @@
 title: "NVIDIA opens a speech model that names who spoke"
 description: "NVIDIA's Nemotron 3.5 Transcribe is an open-weight model for recorded audio in 40 languages, released with a larger Granary v2 speech dataset."
 date: 2026-10-30T08:30:00.000Z
-updated: "2026-12-09T16:00:00.000Z"
+updated: "2026-12-09T18:30:00.000Z"
 category: models-research
 tags:
   - nvidia
@@ -55,10 +55,4 @@ The launch post includes one adaptation example. NVIDIA says that fine-tuning th
 
 Most open speech models do one job: write down the words. A model that also separates speakers and translates, with weights anyone can download, could suit meeting notes, interviews, or archives where audio cannot leave a company's own servers. The limits matter too: recorded audio only, an hour at a time, and speaker labels in 13 of the 40 languages. More on [open models](/topics/open-models/) and [what an open-weight model is](/explainers/what-is-an-open-weight-model/).
 
-## Which number belongs to the model
-
-NVIDIA's [launch post](https://huggingface.co/blog/nvidia/nemotron-transcribe-granary) and [research page](https://research.nvidia.com/labs/nemotron/NVIDIA-Nemotron-3.5-Transcribe/) describe an open-weight model for recordings, not live audio. Forty languages transcribed, 31 translated to or from English, speaker labels in 13, about an hour per file, up to eight speakers. This desk didn't run it. The shape is a Mamba and Transformer mixture-of-experts: about 30 billion parameters, roughly 4 billion active. The speed line, a forthcoming lower-precision version doing 100 hours in under three minutes on one RTX PRO 6000, measured on many 30-second clips at once, is NVIDIA's figure on its own hardware.
-
-Keep the error rates labeled. Open ASR English word error 5.33%, called first among open-weight models. Artificial Analysis word error 2.8%, tied for first among open models. Diarization error 18.26% across 21 languages on a David AI set. Lower is better, and other rooms, accents, and noise can differ. Those aren't this desk's measurements.
-
-[Granary v2](https://research.nvidia.com/labs/nemotron/Granary-v2/) is a dataset manifest, 463,062 hours across 48 languages from 16 corpora, up from 25 languages in the first Granary. NVIDIA says those figures describe the dataset release, not the full mix used to train Transcribe. The medical fine-tune, word error on held-out medical audio from 22.44% to 12.17%, a 45.8% relative drop, about 14 GPU-hours on a GB300, is a demonstration of training cost. NVIDIA doesn't present it as a clinical tool. The practical fit this piece already names is meeting notes, interviews, or archives where audio stays on a company's own servers, inside the limits: recordings only, an hour at a time, speaker labels in 13 of the 40 languages. Weights you can download are what [an open-weight model](/explainers/what-is-an-open-weight-model/) means here, and the shelf is [open models](/topics/open-models/).
+Nemotron 3.5 Transcribe, in NVIDIA's posts, is an open-weight model for recordings, and it is built to say who spoke. The scores in those posts are NVIDIA's. Granary v2 is the dataset released alongside. A live microphone in a meeting is a different product from the recordings this model card describes.

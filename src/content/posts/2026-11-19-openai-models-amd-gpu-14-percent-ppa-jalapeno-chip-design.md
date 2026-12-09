@@ -2,7 +2,7 @@
 title: OpenAI says its models found a year's worth of gains in AMD's flagship GPU design in under five months
 description: OpenAI says its models found up to 14% PPA gains on AMD's flagship GPU IP and cut Jalapeño's vector unit area by about 13%, with some changes already sent to manufacturing.
 date: '2026-11-19T17:00:00.000Z'
-updated: "2026-12-09T16:00:00.000Z"
+updated: "2026-12-09T18:30:00.000Z"
 category: models-research
 tags:
   - openai
@@ -59,10 +59,4 @@ OpenAI says it is working with Synopsys to train a new model, GPT-Synopsys, to u
 
 Analysis: the claim that matters is the AMD one, because it is measured against a rival's production design rather than OpenAI's own chip. Until AMD publishes its own numbers, treat "up to 14%" as the best case OpenAI chose to report.
 
-## Whose baseline, whose silicon
-
-OpenAI's [X post](https://x.com/OpenAI/status/2123100386638877054) and [technical post](https://openai.com/index/advancing-chip-design-with-our-models/) are one lab's account of work on another company's chip and on its own. PPA means power, performance, and area. The AMD line is "up to 14% improvement relative to heavily optimized baselines on the flagship GPU IP", found in less than five months by rewriting SystemVerilog RTL and checking each rewrite with Synopsys tools so behaviour held while the trade-offs were measured. OpenAI calls that roughly a year of progress. It also says AMD has put some changes into a design sent for manufacturing, added others to production design files, and verified single-digit percentage PPA gains on key blocks of an upcoming flagship CPU using model-written designs. AMD's own figures aren't beside the post. "Up to 14%" is the best case OpenAI chose to report, which is the caution already here.
-
-Jalapeño is OpenAI's first custom inference chip, a different baseline. The team started using GPT-o3 mini on it in early 2025. OpenAI estimates model-proposed changes cut standard-cell area by about 13% in the vector unit and 10% in the matrix unit. One multiplier redesign used about 15% less cell area and cut latency from two clock cycles to one. Those optimisations, OpenAI says, were proven on silicon during bring-up. That's OpenAI reporting on its own chip.
-
-The RISC-V tests are a third pile. On PicoRV32 and Ibex, at about 112,000 tokens per run, GPT-6.2 Astra had the highest average score across 9,881 scored runs. OpenAI's own caveat is that designing from a written specification let models drop features such as performance counters, which may explain part of the higher scores. A higher score that drops a feature isn't the same as a faster core with the feature kept. The Synopsys collaboration, a model called GPT-Synopsys trained to use those EDA tools the way expert designers do, is described as work underway. The company thread is [OpenAI](/topics/openai/).
+OpenAI's posts describe a 14 percent PPA gain on an AMD GPU from models used in the design loop, and they describe Jalapeño as OpenAI's own chip effort. The baseline is AMD's silicon and OpenAI's measurement. A model-versus-model table in the same material is a different comparison from the 14 percent on the AMD part.

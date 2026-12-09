@@ -2,7 +2,7 @@
 title: DeepL's Aure voice model carries tone and pace into live translation in eight languages
 description: DeepL says Aure, now inside DeepL Voice and its Voice API, adapts translated speech as a speaker's emotion, emphasis and pace change, with no setup needed.
 date: '2026-11-13T13:40:00.000Z'
-updated: '2026-12-09T16:00:00.000Z'
+updated: "2026-12-09T18:30:00.000Z"
 category: tools-products
 tags:
   - deepl
@@ -52,12 +52,4 @@ The company also says DeepL Voice does not permanently store meeting transcripts
 
 DeepL did not publish quality benchmarks or pricing changes with the launch.
 
-## The opening sample fixed who was speaking. Aure is meant to follow how.
-
-DeepL's announcement on 11 November is a change to DeepL Voice, and the change is about timing inside a call. Until now, DeepL Voice built its translated voice from a short sample taken in the opening moments. DeepL says that captured who was speaking but not how, so a shift into urgency or enthusiasm, or a sarcastic delivery, was lost. Aure analyses the incoming speech continuously, using both the source audio and the translated words to shape how each sentence is spoken. It changes the translated voice as tone, emotion, emphasis, and pace change, rather than fixing those traits at the start. heise online describes it as the next step after voice preservation. The model keeps learning during a conversation and adjusts to stresses, tempo, and emotion. Voice preservation, which lets people be heard in their own recognisable voice in another language, is the earlier feature Aure builds on. Don't describe Aure as the first time DeepL tried to keep a voice. The story says it builds on that feature.
-
-Languages and products are a closed list plus a remainder. Initially Aure supports English, German, Spanish, French, Italian, Japanese, Portuguese, and Korean, with more languages planned. It's applied automatically, with no configuration, in DeepL Voice for Online Meetings, DeepL Voice for In Person Conversations, and the DeepL API for Voice. Other languages keep running on the existing voice models. "No configuration" means you don't get a setup step, on DeepL's account. It doesn't mean you can point it at a language outside that initial list and expect Aure rather than the older model.
-
-How it works is also DeepL's account of the hard parts. Filtering background noise, echo, and distortion in real conversations, and carrying a voice across languages without exaggerating accents. The company says it trained the model to separate a speaker's voice identity, their prosody, and the spoken content, so each can be carried into the new language independently, and that it used reinforcement learning to keep translation accuracy and speech quality while removing accent artefacts. Separate identity, prosody, and content are the mechanism they describe. There's no score next to it.
-
-The storage line explains why the adaptation has to be live. DeepL says DeepL Voice doesn't permanently store meeting transcripts or translations and deletes that data from memory when a session ends, which is why Aure has to adapt to each speaker in real time. Jarek Kutylowski called the release a major step toward a world where language changes, but the person behind it doesn't. DeepL didn't publish quality benchmarks or pricing changes. A CEO line about the person behind the language isn't a word error rate. If you need a number for accuracy or a new price, this launch doesn't have one. The announcement is the source for the continuous analysis, the product list, and the deletion claim. heise is the source for the "keeps learning" paraphrase of the same idea. Cite them that way, and leave the missing benchmarks labeled as missing.
+DeepL's 11 November announcement changes DeepL Voice. Earlier voice mode locked onto who was speaking at the start of a call. Aure is described as following tone and pace as the call continues, in eight languages. Quality on your audio is not a number in that announcement.

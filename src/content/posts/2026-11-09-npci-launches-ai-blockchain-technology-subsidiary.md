@@ -2,7 +2,7 @@
 title: NPCI forms NPCI Tech Solutions, a new subsidiary for AI and blockchain
 description: The operator of India's UPI has set up NPCI Tech Solutions Limited, led by former CTO Vishal Kanvaty, to build AI, blockchain and digital public infrastructure technology.
 date: '2026-11-09T12:30:00.000Z'
-updated: '2026-12-09T16:00:00.000Z'
+updated: "2026-12-09T18:30:00.000Z"
 category: industry-business
 tags:
   - npci
@@ -53,16 +53,4 @@ NPCI chief executive Dilip Asbe said emerging technologies were opening up new p
 
 NPCI did not disclose an investment budget, staffing plan or revenue targets for NTSL, and it did not name any products the subsidiary will launch first.
 
-## A new company with a brief, and no first product
-
-The formation date and the report date are not the same day, and both are in the story. NPCI announced NPCI Tech Solutions Limited on November 4. TNGlobal reported the launch on November 9. NTSL is a wholly owned subsidiary and the group's technology and innovation arm, meant to build capabilities outside the core retail payments business. If you only remember "NPCI launched an AI company," you drop the boundary the announcement actually drew. The parent still runs India's main retail payment and settlement systems, including UPI. The subsidiary is the vehicle for work beyond that core.
-
-The brief, as TNGlobal cites NPCI's announcement, runs across AI, blockchain, digital financial infrastructure, and global capability center services. It also includes technology services for digital public infrastructure programmes, and the story names eKYC Setu and the Unified Ticketing Platform. Those two names are the concrete programmes in the piece. They aren't described as products NTSL will ship first. The story is explicit that NPCI didn't name any first product, and didn't disclose an investment budget, a staffing plan, or revenue targets.
-
-The person and the corporate count are the parts you can state cleanly. Vishal Kanvaty is managing director and chief executive. He was previously NPCI's chief technology officer and has worked with the organization for almost ten years. NTSL is the fourth wholly owned subsidiary, after NPCI International Payments, NPCI Bharat BillPay, and NPCI BHIM Services. "Fourth" is the story's word. It places the unit in a group that already had international payments, bill pay, and BHIM. It doesn't tell you how NTSL will differ in practice from those siblings, because the announcement doesn't.
-
-TNGlobal said NPCI's careers site was already listing NTSL roles in Hyderabad before the formal announcement, including product development and emerging payment technology jobs. Listings before a launch are a sign the unit was being staffed in public view. They aren't a headcount. Don't turn "roles were listed" into a size.
-
-The AI payments context is a separate thread the outlet tied in. TNGlobal noted earlier reporting that NPCI has been building a registry to identify and monitor AI agents that start UPI transactions. That's about agents on the payment rail, not a feature list for NTSL. [AI agents](/topics/ai-agents/) is the general term. Dilip Asbe, NPCI's chief executive, said emerging technologies were opening new possibilities across digital infrastructure and financial services. That's a direction of travel from the parent CEO, not a product spec.
-
-What you can say without padding is the subsidiary, its place as the fourth, Kanvaty's appointment, the named technology areas, the public infrastructure programmes named in the piece, Hyderabad listings, and a list of things NPCI did not disclose. The registry line stays labeled as earlier reporting, not as NTSL's launch slate.
+NPCI dated the new company's formation on one day and the public report on another. The subsidiary has a brief inside the NPCI group, next to the payments stack. The announcement does not name a first product you can sign up for.

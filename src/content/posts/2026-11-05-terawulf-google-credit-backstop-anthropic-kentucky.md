@@ -2,7 +2,7 @@
 title: "TeraWulf secures Google credit backstop for ~$19B Anthropic lease at Kentucky Justified campus"
 description: "TeraWulf said Google will credit-support project debt for Anthropic's ~$19B Justified leases in Kentucky and signed a Fluor EPC for three buildings, ready from late 2027 through Q2 2028."
 date: 2026-11-05T14:30:00.000Z
-updated: "2026-12-09T16:00:00.000Z"
+updated: "2026-12-09T18:30:00.000Z"
 category: industry-business
 tags:
   - anthropic
@@ -51,16 +51,4 @@ TeraWulf said the Fluor EPC covers engineering, procurement, construction, testi
 
 Long-dated AI leases are only as bankable as the credit stack behind them. Pairing Anthropic's contracted demand with Google credit support and a named EPC partner is TeraWulf's attempt to turn a Kentucky campus into financeable infrastructure rather than a speculative build. Delivery still depends on power, labour and whether GMP pricing and milestones hold—risks the company lists in its forward-looking statements. This desk did not independently verify lease economics or Google's contractual step-in rights beyond the cited press release, 8-K and CoinDesk report.
 
-## Three documents, three jobs
-
-Don't let the liveliest writeup do the work of the other two.
-
-TeraWulf's release is the company's own description. It says Google, described as a subsidiary of Alphabet, provides contractual credit support for anticipated project debt behind Anthropic's roughly $19 billion of contracted leases at the Justified Data Campus in Hawesville. It cites Alphabet senior unsecured ratings of AA+ from S&P and Aa2 from Moody's, and it quotes CFO Patrick Fleury on cost of capital and on how investment-grade support strengthens the financing profile. That is the credit claim in the company's words.
-
-The [8-K dated 4 November 2026](https://investors.terawulf.com/sec-filings/all-sec-filings/content/0001628280-26-069810/wulf-20261104.htm) is the filing that covers the transactions. Use it when the press release is too high level. This piece doesn't reprint the exhibits.
-
-[CoinDesk](https://www.coindesk.com/tech/2026/11/05/google-could-take-ownership-stake-in-bitcoin-miner-terawulf-s-ai-project-if-anthropic-defaults) is secondary reporting on default mechanics. If Anthropic defaults or becomes insolvent, CoinDesk says, Google could take over the lease or, in certain cases, pay a termination fee and receive an equity stake in the project vehicle. That account goes beyond the release. Keep it labeled as CoinDesk.
-
-The Fluor agreement is a construction fact, not a credit fact. It covers engineering, procurement, construction, testing, and commissioning for three buildings, expanding a limited notice to proceed from March 2026. GMP pricing is still being established as engineering and procurement progress. Phased ready-for-service dates are expected from late 2027 through the second quarter of 2028. The company lists power, labour, and whether pricing and milestones hold among the risks in its forward-looking statements.
-
-This desk didn't independently verify lease economics or Google's step-in rights beyond those three sources. The infrastructure thread continues under [AI infrastructure](/topics/ai-infrastructure/). The demand side of the lease sits with [Anthropic](/topics/anthropic/).
+The Kentucky lease, the Google credit backstop, and the Fluor construction contract answer different questions. One is who pays if the rent slips. One is who builds the halls and on what schedule. One is the demand Anthropic is attached to. About $19 billion is the scale of the lease in the financing story, not a single invoice.

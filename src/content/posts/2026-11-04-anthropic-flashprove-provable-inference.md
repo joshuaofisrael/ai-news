@@ -2,7 +2,7 @@
 title: "Anthropic's FlashProve aims to prove which AI model answered"
 description: "Anthropic has released FlashProve, an open-source prototype that uses zero-knowledge proofs to show a reply came from a committed model without revealing its weights."
 date: 2026-11-04T08:05:00.000Z
-updated: "2026-12-09T16:00:00.000Z"
+updated: "2026-12-09T18:30:00.000Z"
 category: models-research
 tags:
   - anthropic
@@ -50,12 +50,4 @@ That overhead is the main caveat. FlashProve is described as a prototype, not a 
 
 Anthropic has not said it is using FlashProve on Claude. For now, the release gives researchers and auditors a working tool to test whether checkable AI answers can become practical.
 
-## What a passing proof would actually show
-
-FlashProve, as Anthropic [announced it](https://x.com/AnthropicAI/status/2117710942826123294) and [wrote it up](https://www.anthropic.com/research/provable-inference), is a prototype for a narrow question. Did this reply come from the committed model? A user who only sees an answer can't tell a provider ran the advertised weights, rather than a smaller or cheaper model, or switched models between requests. That's the gap the tool is aimed at.
-
-The two phases are the whole mechanism in the research post. The provider publishes a commitment, a short fingerprint of one exact set of weights, and keeps the weights secret. Then, for a request, it produces a proof that the committed model yields the claimed output tokens for that prompt. The proofs are zkSNARKs. Anthropic says a proof reveals nothing about the weights or which parts ran, while the architecture isn't hidden. Anyone with the commitment, the prompt, and the reply can check on an ordinary CPU in seconds, [the GitHub page](https://github.com/anthropics/FlashProve/) says.
-
-The speed and size figures belong to one test, not to Claude. Anthropic ran it on Llama 4 Maverick, a public 400-billion-parameter mixture-of-experts model, with 4-bit quantised weights. On one Nvidia H100 it reports about 110 tokens per second and a proof of about 19 MB per 1,024-token request, roughly 70 to 95 times the GPU time of serving the model with vLLM. That overhead is the caveat the post itself leaves you with.
-
-The guarantee is also narrower than "any answer from any model". The documentation covers an integer, greedy-decoding setup, so floating-point maths or random sampling may not match. Weight hiding is described as expected and tested, not formally verified. Anthropic hasn't said it uses FlashProve on Claude. Researchers and auditors get a working prototype to try. They don't get a claim that production Claude answers are now checkable this way. The lab's other notes are under [Anthropic](/topics/anthropic/). The thing being fingerprinted is a [large language model](/explainers/what-is-a-large-language-model/).
+FlashProve, in Anthropic's write-ups, is a prototype aimed at one question: can you check which model produced an answer. A passing proof would show that check for the setup they describe. It would not, on these posts, show that the answer was wise, safe, or cheap.

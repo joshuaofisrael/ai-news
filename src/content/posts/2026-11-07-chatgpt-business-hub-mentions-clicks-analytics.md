@@ -2,7 +2,7 @@
 title: "ChatGPT is reportedly building a Search Console-style dashboard for businesses"
 description: "OpenAI appears to be testing a Business Hub tool that would show verified businesses how often ChatGPT mentions them and how many clicks they get. OpenAI has not announced it."
 date: 2026-11-07T15:50:00.000Z
-updated: "2026-12-09T16:00:00.000Z"
+updated: "2026-12-09T18:30:00.000Z"
 category: tools-products
 tags:
   - openai
@@ -61,14 +61,4 @@ OpenAI has not confirmed the tool, its name, when it will launch or which countr
 
 Primary source: Juozas Kaziukėnas's [post on X](https://x.com/juokaz/status/2118670844159197284).
 
-## Split the screenshot from the spec
-
-OpenAI hasn't announced this. What you have is Juozas Kaziukėnas describing a tool, plus two search-trade writeups of the same sighting.
-
-His [post on X](https://x.com/juokaz/status/2118670844159197284) says ChatGPT is building analytics to track how often a business is mentioned, with impressions and clicks: appearances in responses, and clicks on links to the site. [Search Engine Roundtable](https://www.seroundtable.com/chatgpt-tools-for-business-42476.html) is the account of a banner, "Claim your business in ChatGPT", listing three jobs: track mentions, add products and keep business info current, and let a business agent answer with context the business controls.
-
-If you're planning a report around it, keep his observations in their own box. He said the counts are daily and shown as a chart, inside a Business Hub open only to businesses that have verified ownership, for example by connecting a Shopify store. He said he first saw early versions in August and that the banner suggested a launch was getting close. He also said the dashboard wouldn't show the prompts behind a mention, any user data, or rankings against competitors. A line that rises or falls, with no reason attached, is the product as he described it.
-
-[Search Engine Land](https://searchengineland.com/openai-testing-business-tools-to-track-performance-within-chatgpt-500841) compares the idea to Google Search Console and notes it isn't live. That comparison is the reporter's analogy. It isn't an OpenAI document.
-
-Still unreported, so still off the page: an official confirmation, a launch time, the countries, how an appearance is counted, pricing, and exports. Marketers have been using outside estimates of unpaid mentions. This would be the first such data from OpenAI itself, if it ships as described. Until the company says so, the banner is a work in progress. Related product notes are under [OpenAI](/topics/openai/).
+What circulated on 7 November was a screenshot of a banner, described by Juozas Kaziukėnas, plus two writeups of the same sighting. The banner talks about mentions and clicks. It does not show a finished analytics spec, and OpenAI had not posted the product. Treat the image as a sighting until a help page exists.

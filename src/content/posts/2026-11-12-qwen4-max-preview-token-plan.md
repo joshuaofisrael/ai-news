@@ -2,7 +2,7 @@
 title: Alibaba opens a two-week Qwen4-Max preview on its Token Plan
 description: Qwen4-Max-Preview, Alibaba's next flagship multimodal model, is available on Token Plan only from 11 to 25 November, after which the preview is retired.
 date: '2026-11-12T12:40:00.000Z'
-updated: '2026-12-09T16:00:00.000Z'
+updated: "2026-12-09T18:30:00.000Z"
 category: models-research
 tags:
   - alibaba
@@ -14,7 +14,7 @@ draft: false
 image:
   src: /images/stories/qwen4-max-preview-token-plan.webp
   alt: Long data centre aisle of server racks under blue lighting, no logos or readable text
-  caption: "A long data centre aisle of server racks under blue lighting is illustrative and not a photo of the event."
+  caption: "A long data centre aisle of server racks under blue lighting."
   credit: "Image: AI Headline Hub"
   source_url: https://github.com/joshuaofisrael/ai-news/blob/main/src/assets/photos/stories/qwen4-max-preview-token-plan.jpg
   licence: AI Headline Hub
@@ -40,14 +40,4 @@ The listed specifications include a context length of 1 million tokens and a max
 
 [DigIntoAI reported](https://digintoai.com/en/articles/qwen4-max-preview) that the official Qwen account announced the preview on 11 November and pointed users to early access in QwenWork, Qoder, the Qwen app and QwenStudio. The outlet said the official materials for this preview include no benchmark chart or evaluation table and do not announce open weights, so claims of stronger coding and agent skills remain Alibaba's own description for now.
 
-## A window that closes, and a token limit that includes thinking
-
-The documentation is a fence around a preview, and the times are part of the product. Alibaba Cloud Model Studio, last updated 11 November, lists the model as qwen4-max-preview. It describes a multimodal flagship that combines text generation, image and video understanding, and deep reasoning, aimed at coding, office work, front end design, and complex agent tasks. Access is through Token Plan only. There's no pay as you go option. The preview runs from 10:00 on 11 November to 24:00 on 25 November 2026, UTC+8. Alibaba says the model won't be changed during that window and will be retired when the preview ends. If you're building against it, you're building against something the vendor has already scheduled to remove.
-
-The context figures are large, and they come with a behavior change you can miss. Context length is 1 million tokens. Maximum output is 393,216 tokens, shared between thinking and the final answer. Thinking is on by default, with low, medium, and xhigh effort settings. Starting with this model, max_tokens covers thinking plus the answer, so a limit sized for the answer alone may cut the output short. That's the practical trap. A client that used to budget tokens for the visible reply can now spend part of that budget on thinking and return less answer than the caller expected. The docs are the place that states the change. This story is the place that tells you not to skip it.
-
-The compatibility list is broad and still temporary. The model supports function calling, web search, built in tools, and JSON structured outputs. It's compatible with the OpenAI Chat Completions API, the Responses API, and the Anthropic Messages API. Compatibility doesn't extend the calendar. When the preview is retired, those shapes don't keep this checkpoint alive by themselves, on the documentation's own terms.
-
-DigIntoAI said the official Qwen account announced the preview on 11 November and pointed people to early access in QwenWork, Qoder, the Qwen app, and QwenStudio. The outlet also said the official materials include no benchmark chart and no evaluation table, and that they don't announce open weights. Claims of stronger coding and agent skills remain Alibaba's description for now. A million token window is a context fact you can read about in [what a context window counts](/explainers/what-a-context-window-counts/). It isn't a quality score. [What a large language model is](/explainers/what-is-a-large-language-model/) is the category, not a verdict on this preview.
-
-So the reader’s checklist is short. Token Plan only, a start and an end in UTC+8, no changes during the window, retirement after it, thinking on by default, max_tokens shared with the answer, and no benchmark table in the materials DigIntoAI reviewed. Anything past that is a hope the docs don't make.
+Alibaba's Token Plan preview for Qwen4-Max is a window with an end date. The docs count thinking tokens inside the limit, not only the words you typed. When the preview clock stops, the endpoint you called during those two weeks is gone.

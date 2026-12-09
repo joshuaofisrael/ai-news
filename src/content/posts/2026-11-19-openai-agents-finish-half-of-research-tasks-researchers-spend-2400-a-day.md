@@ -2,7 +2,7 @@
 title: OpenAI's agents now finish almost half of its 2 to 4 hour research tasks alone, and the median researcher uses $2,400 of AI a day
 description: OpenAI's new research acceleration report says agent success on 2 to 4 hour research tasks rose from 23% to 46% since March, while median daily agent use per researcher hit $2,400 at list prices.
 date: '2026-11-19T17:10:00.000Z'
-updated: '2026-12-09T16:00:00.000Z'
+updated: "2026-12-09T18:30:00.000Z"
 category: models-research
 tags:
   - openai
@@ -58,12 +58,4 @@ The company says AI labs should be required to track and publicly report indicat
 
 Analysis: these are internal measurements from the lab that benefits from the story, and success rates are estimates. The useful part is the breakdown: agents look strong at watching runs and weaker at writing serving code, so humans still own the hardest steps.
 
-## The 46 percent is an estimate across a spread OpenAI calls jagged
-
-OpenAI's X post on Wednesday evening says researchers' AI use continues to rise exponentially, that agents are completing longer tasks, and that human involvement remains central. The report, Research acceleration: The jagged frontier, is where the percentages live, and they're estimates of agent success. On tasks that would take a human two to four hours, estimated success rose from 23 percent in March to 46 percent in October. On four to eight hour tasks it rose from 13 percent to 35 percent. "Estimated" is in the story's account of the metric. Don't promote it to a counted census of finished papers.
-
-The jagged part is the breakdown, and it's the useful bit the desk's read highlights. Autonomous agents succeeded 79 percent of the time at monitoring training runs, 35 percent at launching training runs, and 25 percent at writing code for inference and serving stacks. Watching a run, starting a run, and writing serving code are different jobs with different rates in the same report. An average that climbs toward half of the two to four hour tasks can still hide a 25 percent rate on the serving code. If you quote 46, quote the task length and the months. If you quote 79, say it's monitoring, not launching, and not the serving stack.
-
-The spend figures are list price usage, not a budget another lab can copy as its own invoice. At API list prices, the median researcher's daily agent usage reached $2,400 in October, up 62 percent from September. At the 90th percentile it reached $23,000 a day, up 105 percent. OpenAI notes its researchers don't currently have agentic coding quotas. The tradeoff questions are separate. Asked what they would give up to keep frontier coding agents for three months, the median answers were 30 percent of team compute or, in a separate question, 40 percent of team headcount. A willingness answer inside one lab isn't a market price for headcount. It's what OpenAI says its researchers picked on those questions.
-
-Safety staffing is another series. Documented workweeks on safety and alignment rose 77 percent from January to September, the largest absolute increase of any of its major research areas, through new hires and researchers moving across. Growth picked up after its response to what it calls the Hugging Face incident in July 2026. [AI safety](/topics/ai-safety/) is the file for that line. [What an AI agent is](/explainers/what-is-an-ai-agent/) is the tool those researchers are spending the list price usage on. The company says labs should be required to track and publicly report indicators of recursive self improvement, where AI speeds up the development of future AI, and it stresses the report shouldn't be read as an intention to pursue full RSI. Internal estimates from the lab that benefits from the story remain the frame. The X post and the report are the sources. The breakdown by task is what keeps the 46 percent from sounding smoother than OpenAI's own title.
+OpenAI's Wednesday post says agent use is still climbing and that agents now finish almost half of research tasks that take a person two to four hours. The 46 percent is OpenAI's estimate, and the company calls the spread jagged. The $2,400 a day figure is a median spend the same post attaches to researchers. Task mix is what keeps that 46 percent from looking smoother than OpenAI drew it.

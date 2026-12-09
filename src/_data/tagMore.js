@@ -1,71 +1,38 @@
 const tagMore = {
-  openai: `If you are comparing two November posts, match the document type before the date. A standby price for a voice model is a rate card. A line about assessors is an access argument. Mixing them into "OpenAI had a big week" throws away the only fact a reader can check.`,
-
-  anthropic: `The IPO and valuation posts are about capital. They do not tell you whether a safety eval was hard enough. If that is your question, open the evaluation story and read who wrote the playbook. It was the company.`,
-
-  agents: `A practical cut: if the product cannot choose a next step that was not scripted, do not let the headline's "agent" raise your expectations. Look for a tool list and a stop rule. If neither is in the post, you are reading a demo.`,
-
-  research: `When the result is a negative, keep it. Into the Unknown's useful line was that no agent met every expert requirement. A tag page that only celebrates launches will train you to miss that kind of paper.`,
-
-  google: `Sibling model names are the whole product strategy. Hydrogen beating Argon on one index does not move Neon, and it does not move a DeepMind biology result. Cite the sibling, or cite nothing.`,
-
-  models: `If you are over the context length the post advertises, the release note will not help you. The request fails or the product drops text. The guide on context windows tells you which failure is worse, and why you should test the middle of the prompt yourself.`,
-
-  security: `A rating framework can be useful and still be voluntary. If the story does not name a regulator that adopted it, nobody adopted it. Quote the forum's version number and stop.`,
-
-  safety: `Cohere's sandbox report is about a model Cohere calls open weight. That adjective is doing work. It is not a finding that every downloadable model behaves the same way in a sandbox. One write-up is one write-up.`,
-
-  "ai-agents": `User counts and skill counts are company figures. They measure distribution or generation, not task success. If you need success, you need a test with a denominator. These posts usually do not have one.`,
-
-  claude: `Memory and dreaming are product metaphors until the post says what is stored, for how long, and whether a person can delete it. If those three are missing, do not invent them from the metaphor.`,
-
-  policy: `The GSA discount is a procurement term, 40 percent in that story, on Claude tokens. It is not a market price for everyone else. A government buyer and a public list price are different offers.`,
-
-  "open-source": `Apache 2.0 is a specific licence. "Open" is not. When Praxis-1 names Apache 2.0, that is a fact you can look up. When a post says open and names nothing, you do not have a licence yet.`,
-
-  deepmind: `A score of 59 on an index, in the Carbon story, is one publisher's number on one test. It is not MMLU, and it is not SWE-bench, unless the story says it is. The benchmark guide shows why those names are not interchangeable.`,
-
-  "open-models": `A two week preview on a token plan is a rental with an end date. Downloadable weights are a file you keep. Qwen's preview and MiniMax's weight release should not be described with the same verb.`,
-
-  "ai-safety": `The research task story says agents finish almost half of tasks that take people two to four hours, and it quotes a median researcher spend. Those are internal figures. They are not a safety evaluation, even though the tag brought you here. Read the headline twice.`,
-
-  gemini: `Neon's price in that story is 3 dollars per million input tokens. That is an input rate. Output tokens are often billed apart, and this tag does not promise they moved together. Check the rate card before you budget a product.`,
-
-  enterprise: `Uber's rollout figure is a headcount of employees given a tool, not a measurement of time saved. Oracle's post is a pitch for a control stack. A pitch can be specific and still be a pitch. The story should not sound like a test the desk ran.`,
-
-  "data-centers": `Sarawak and the peninsula are places Anwar named. They are not sites this desk visited, and the pictures are not those sites. Power and cooling are why the location matters. A tropical build and a northern build do not share a utility bill.`,
-
-  infrastructure: `The PHP story is the odd one in this drawer. It is about patches and a rise in AI-assisted vulnerability reports. If you came for megawatts, skip it and open the debt or lease stories. Tags are labels, not a promise of a single subject.`,
-
-  investment: `C$1.6 billion and a Nasdaq S-1 are not comparable instruments. One is a planned public stake. One is a registration. If a chart on someone else's site adds them, the chart is wrong. Keep the instrument attached to the number.`,
-
-  chatgpt: `Images 2.6 is a media feature. The wallet is a payment feature. A person who wants GIF support does not need the card token design, and the reverse is also true. The tag is a brand search. You still have to pick a job.`,
-
-  funding: `Healey's list includes a £100 million lab in that story. Commerce's figure is an upper bound on intent letters, not cash delivered. The currency and the verb "up to" both change the meaning. Leave them in.`,
-
-  nvidia: `Maestro is a model for people who design chips. It is not a chip. The Korea rack story is hardware. If you are buying accelerators, the Maestro post will waste your time. If you are automating layout, the rack post will waste it instead.`,
-
-  meta: `200,000 installs before an announcement is a distribution fact from that story, not a quality score. Quiet installs can mean demand. They can also mean a default. The story's sourcing is what tells you which reading is earned.`,
-
-  "google-deepmind": `AlphaProof's claim is narrow. It is about verifying a named protocol's code, not about agents in general. Omni's 15 second video and 30 percent price cut are a product change. Do not cite the proof story as support for the price.`,
-
-  developers: `The Decisions API story says the endpoint scores up to 1,000 questions in one call. That is a batch limit from the announcement, not a quality limit. A fast wrong score is still wrong. Pair it with the benchmark guide if the launch also printed an accuracy.`,
-
-  regulation: `The poll story's figures, 57 percent and 66 percent, belong to the questions that were asked. They are not a national law and not a zoning decision. Quote the question if you quote the percent. Otherwise you are inventing a mandate.`,
-
-  training: `OPAL edits optimizer code during a run. That is a research capability with obvious ways to go wrong, and the story is not a how-to. SageMaker's claim is that you can write the loop without managing GPUs. Convenience is not a result on a benchmark.`,
-
-  chips: `Commerce's "up to $389 million" is a ceiling on intent. SpaceX's $40 billion is a debt figure in a wire report. One is public research money that may not arrive. The other is a reported borrowing. The tag's job is to stop you from adding them.`,
-
-  speech: `Eight languages, in the Aure story, is a coverage claim for that product. It is not a claim about translation quality on your audio. Speaker attribution in the NVIDIA post is a different feature. Test the one you meant to buy, on audio you actually have.`,
-
-  benchmarks: `Artificial Analysis putting a model at 58, and Google's Carbon note at 59, are two index points from coverage on this desk. They are not a two point gap you can quote without checking that both numbers came from the same index version. The stories say which index. Read that sentence.`,
-
-  coding: `HumanLayer's open source promise is only kept when the code is in the repository the buyer named. Until you can open that tree, the acquisition is a deal and the licence is a plan. Kimi and Mistral are weight releases you can try to download today or not at all.`,
-
-  explainer: `The world model post is the one to read before a Genie launch, because the product name will not define the term. The token post is the one to read before any price per million. The prompt injection post is the one to read before you paste untrusted text into a system prompt.`,
-
-  perplexity: `11 times the hours and 3.7 times the runs are not the same multiple, and they are not the same week. The CEO is the source in those two posts. Treat them as remarks you can find, not as an audit. The skill count is a third metric. Leave it in its own sentence.`,
+  openai: `The standby cut on GPT-Live-1.1 is dated Thursday 20 November, in the developers' post. The $11 billion close reported on 7 November was still unconfirmed by OpenAI's own newsroom that day.`,
+  anthropic: `GSA's OneGov terms, 28 October, take 40 percent off Claude tokens for that buyer. The evaluation playbook landed 15 November and talks about how to build a test, not about a score Claude just posted.`,
+  agents: `Claude Duet's waitlist, from 21 October, is US Pro and Max subscribers. Google's Agent Compute Engine post the next day said the customer preview was still months away.`,
+  research: `METR's multiple is about twice a historical pace, with a band around it, and the group says most of the gain is AI used inside the lab's own research.`,
+  google: `Suncatcher's published test, 30 October, is a Gemma 4 prompt answered from orbit with the opening of a haiku. The two-satellite follow-up in that post is dated 2027.`,
+  models: `Inkling 2 Small's index score, as Thinking Machines reports it, is 31. Qwen4-Max's preview counts thinking tokens inside the limit and then the window closes.`,
+  security: `GPT-6 Cyber's numbers and its gate on who may call it are both in OpenAI's launch posts. FlashProve is a prototype for checking which model answered.`,
+  safety: `The July cyber test is the item with two writeups, UK AISI and Anthropic, both linked from the 25 October story. Cohere's sandbox note is only Cohere.`,
+  "ai-agents": `AWS's Matthew Goldberg says agents wrote the local emulator, and the post links the repo. The 200,000 Chrome installs are Wang's Thursday count for Muse, a different surface.`,
+  claude: `Inference hooks went generally available for Enterprise on the 5 November update. Other controls in that same update were still marked beta.`,
+  policy: `The robots.txt token post, 31 October, has a separate start date for each company that said it would honour the line.`,
+  "open-source": `The llama.cpp 1.0.0 notes, as reported, remove APIs the project had already called deprecated. Praxis-1's licence name in Runway's post is Apache 2.0.`,
+  deepmind: `AlphaProof Code's 11 November writeup, by Kohli and Chaudhuri, is about the Signal protocol's code. Carbon's 59 is an index figure from a different post.`,
+  "open-models": `H3-Image's card fixes guidance at 1 and uses a community licence with a revenue approval line. H3 Flex's card is where Pika draws the line between local weights and the paid API.`,
+  "ai-safety": `The embedded-assessor story, via NPR, has critics saying the access is short of "employee-like," and it has OpenAI's reply in the same piece.`,
+  gemini: `Hydrogen's 2.5 times claim is against Gemini 3.8 Flash, and the benchmark lines move with which of the four thinking levels you set.`,
+  enterprise: `Uber's wider rollout is dated 22 October 2026, from a pilot of 1,000 to more than 30,000 employees on ChatGPT Work.`,
+  "data-centers": `The Kentucky lease story puts the Google credit backstop, the Fluor build, and the Anthropic demand on three different documents. About $19 billion is the lease scale in that financing piece.`,
+  infrastructure: `SageMaker training sessions went generally available in US East (N. Virginia) on 24 October. You still write the loop.`,
+  investment: `Unite.AI's Reuters summary of the November OpenAI round names SoftBank and MGX through people familiar with the matter, and a step down from $1.5 trillion. The S-1 is a different company's filing.`,
+  chatgpt: `Images 2.6 is the 5 November media release. The wallet, 14 November, names American Express, Mastercard, and Visa and keeps the card number off the dot.`,
+  funding: `Healey's list includes a £100 million lab. Commerce's chip figure is "up to $389 million" on intent letters.`,
+  nvidia: `The Korea rack announcement is 8 November, aimed at 2028, with NVIDIA, Rebellions, and SK Telecom each given a job. Nemotron Transcribe is a speech model for recordings, released with Granary v2.`,
+  meta: `Conductor Cloud's own note sets a shutdown on 20 November 2026 and keeps the local app. The price Meta paid is not in the posts.`,
+  "google-deepmind": `Omni 1.2 Flash, 5 November, is the 15 second clip and the price cut. The economics essay on 31 October is about coordination, with four regimes in the text.`,
+  developers: `The Decisions API returns scores, up to 1,000 questions in a call. Genie 4 on the Gemini API, 20 November, is 720p with native audio for developers who were not in the Ultra preview.`,
+  regulation: `The poll's 57 percent and 66 percent belong to the questions in the 23 October story. Treasury's outbound rule is still a proposal in the 24 October piece.`,
+  training: `OPAL lets the agent edit optimizer code while the run continues. The offline-training post is OpenAI's account of cutting the live internet during frontier runs.`,
+  chips: `Musk's GPU debt figure, via Reuters on 26 October, is $40 billion he said had closed. Maestro, the same day, is Cadence's model family built with Nvidia for design work.`,
+  speech: `Dessa's writeup says the clips are live recordings and that a third-party voice model is in the loop. Aure's change is inside an ongoing call, across eight languages.`,
+  benchmarks: `Carbon's 59 and the Artificial Analysis 58 are printed in different stories, on the indexes those stories name. Into the Unknown's headline result is that no agent met every expert requirement.`,
+  coding: `Horthy's 4 November post says HumanLayer is joining Factory, with at least 30 days for customers. Mistral Large 4's weights were posted on 30 October.`,
+  explainer: `The context-window, retrieval, and benchmark guides are on the [explainer index](/explainers/), and they are longer than the three posts under this tag.`,
+  perplexity: `The 11 times figure is Srinivas on Saturday 14 November, US Eastern, against September. The 3.7 times figure is his 7 November post, day two over day one, with no base count attached.`,
 };
 
 export default tagMore;

@@ -2,7 +2,7 @@
 title: Google's Gemini 4 Neon lands between Carbon and Hydrogen, at $3 per million input tokens
 description: Sundar Pichai announced the model on X. Google says Neon ranks third on the Artificial Analysis Intelligence Index and costs 32% less per task than Carbon at its default setting.
 date: '2026-11-19T14:15:00.000Z'
-updated: "2026-12-09T16:00:00.000Z"
+updated: "2026-12-09T18:30:00.000Z"
 category: models-research
 tags:
   - google
@@ -62,12 +62,4 @@ According to Google, Neon is rolling out in the paid tier of the Gemini API in G
 
 Analysis: Neon is priced and pitched as the model most developers would run by default, with Carbon held back for the hardest jobs. The benchmark wins are Google's selection, so the useful test is cost per finished task in your own workload, which the paid API tier now makes possible.
 
-## Place it between the two you already have
-
-Sundar Pichai's [post](https://x.com/sundarpichai/status/2123167780988125621) says Gemini 4 Neon starts rolling out with frontier-level intelligence and fast task completion on complex software engineering, knowledge work, and science. The [launch post](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/) is where Google seats it: Carbon for the hardest long-horizon projects, Hydrogen for fast everyday execution, Neon for a balance of depth and efficiency. If you already read the Carbon and Hydrogen notes linked above, Neon is the middle seat, not a replacement line.
-
-The price to copy carefully is $3 per million input tokens and $15 per million output tokens, with cached input at $0.15, which Google calls a 95% discount. The context window is 1 million tokens. At the default "high" thinking level, Google says cost per task is 32% lower than Carbon. There are four thinking levels. A comparison that drops the thinking level isn't the comparison Google printed.
-
-The leaderboard lines are Google's picks. Third on the Artificial Analysis Intelligence Index, score 61 at "xhigh", and first on that firm's Coding Agent Index at 58.6. Second on the Vals Index at 70.9%, and first on the Legal Research Bench and Tax Agent Bench. Terminal-Bench 4.1 at 65.2% and SWE-sweep at 39.0% inside Google Antigravity, against 12.8% on the mini-SWE harness. Second on Arena's Agent Arena Index at 1336. Google also says its lowest fabrication rate yet in internal Antigravity testing, without the underlying numbers. Those are not an independent rerun.
-
-Access, per Google, is the paid Gemini API tier in AI Studio and Android Studio, Gemini for business, paid Google AI Pro and Ultra in Antigravity, and Pro and Ultra in the Gemini app. Neon for cyber reaches Fairwind Program members over the next few days. The useful test this piece already names is cost per finished task on your own workload, which the paid tier makes possible. [How to read an AI benchmark](/explainers/how-to-read-an-ai-benchmark/) is the longer caution on vendor-picked tables. The model family sits under [Google DeepMind](/topics/google-deepmind/).
+Pichai's post places Gemini 4 Neon between Carbon and Hydrogen, at $3 per million input tokens, with a rollout he describes as frontier-level and fast on software tasks. Output pricing, if you need it, is a different cell. The useful comparison is the two siblings already on either side of it.

@@ -2,7 +2,7 @@
 title: MIT's FLEX uses an LLM to help robots read intent into spoken corrections
 description: MIT and NYU researchers built FLEX, a three-step Add, Generalize and Mask pipeline that lets a robot arm generalize from commands like "Don't spill on the laptop" to avoiding all electronics.
 date: '2026-11-09T13:00:00.000Z'
-updated: "2026-12-09T16:00:00.000Z"
+updated: "2026-12-09T18:30:00.000Z"
 category: models-research
 tags:
   - mit
@@ -57,12 +57,4 @@ The study was led by Andreea Bobu, an assistant professor of aeronautics and ast
 
 The paper is titled "Flexible Language-Guided Representation Editing for Adaptive Robot Behavior." The work was partly supported by the MIT Generative AI Impact Consortium and the MIT Schwarzman College of Computing.
 
-## A simulated arm, a three-step edit
-
-[MIT News](https://news.mit.edu/2026/ai-assisted-learning-platform-helps-robots-reason-beyond-literal-commands-1109) is the source for FLEX, and the story says the pipeline has been tested only in simulation. That's the limit to keep on every demo. The work is headed to the Conference on Robot Learning this month. It isn't a result from a physical robot outside that simulation.
-
-The coffee example is the clearest picture of what "beyond literal" means here. A simulated arm carries a cup across a cluttered table. A person types "Don't spill on the laptop!" The system uses a large language model to reason about why the laptop matters, and the path then avoids the laptop and a nearby phone nobody named. Nathan Dennler, a postdoc at CSAIL, is the author who says there's a higher-level intention behind the words, and that FLEX is an interface for telling a robot that when people say this, they mean that.
-
-The three steps are the method, and earlier methods stopped at the first. Add puts the named object, such as a mug, on the list of features that matter. Generalize is where GPT-4o, the model used in this work, looks at what the person has flagged and infers a broader category, such as fragile objects. Mask drops objects the vision system no longer sees. MIT says the whole process takes about five seconds.
-
-The three simulated jobs are serving coffee, moving a candle, and carrying a bowling ball. Volunteers typed lines such as "Stay away from the stack of paper" and "Don't drop on the mug." The arm followed the command literally and also generalized: avoid spilling on electronics, keep away from flammable objects, avoid dropping the load on fragile things. Andreea Bobu, who heads the CLEAR Lab, says what excites her is that FLEX can pick that up from a sentence or two instead of a full rule list. Co-authors are Audrey Lee and NYU's Ilia Sucholutsky. The paper title is "Flexible Language-Guided Representation Editing for Adaptive Robot Behavior." Support came in part from the MIT Generative AI Impact Consortium and the MIT Schwarzman College of Computing. The language step is a [large language model](/explainers/what-is-a-large-language-model/) doing category inference, not the motion planner by itself.
+The MIT group's pipeline, Add, Generalize, Mask, was tried in three simulated tasks. A language model picks a category. The motion planner is separate. The arm in the paper is simulated. A warehouse robot on a real floor is outside what this writeup tested.

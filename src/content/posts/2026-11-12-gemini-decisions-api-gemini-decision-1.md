@@ -2,7 +2,7 @@
 title: Google launches Gemini Decisions API, scoring up to 1,000 questions in one call
 description: Google's new Gemini Decision 1 model answers yes/no, choice and rubric questions in one pass, at $0.10 per million input tokens and no output charge.
 date: '2026-11-12T13:10:00.000Z'
-updated: "2026-12-09T16:00:00.000Z"
+updated: "2026-12-09T18:30:00.000Z"
 category: tools-products
 tags:
   - google
@@ -52,12 +52,4 @@ Independent results are more mixed. [VentureBeat reported](https://venturebeat.c
 
 Google says its own products already use the endpoint. Gemini Notebook routes incoming queries with it, which the company says cuts latency for everyday queries by up to 40%, and the Stitch design tool and Google Search also use it. Integrations are rolling out on OpenRouter, LangChain, Vercel, LiteLLM and other frameworks, with support for Gemini in Google Cloud described as coming soon.
 
-## A judgment, not a paragraph
-
-The [announcement](https://blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api/) and Sundar Pichai's [post](https://x.com/sundarpichai/status/2120581155078729728) introduce an endpoint that returns scores instead of written answers. The model ID is `gemini-decision-1`, in the Gemini API in Google AI Studio. Google aims it at choices software makes many times a second: picking a tool, checking a policy, routing to a model, grading a piece of context.
-
-The shape of a call is one shared input plus many questions. The input can mix text, images, audio, video, and PDFs up to 256K tokens, with as many as 1,000 questions. Google says the model scores options in one forward pass rather than writing text token by token, and returns probabilities with a confidence from 0 to 1. The [documentation](https://aistudio.google.com/docs/decisions-api) says the endpoint generates zero text tokens, so output usage is always 0, and each question is scored in isolation. Three types: `noul` for a yes or no probability, a choice among 2 to 255 options, and a score against an ordered rubric.
-
-Price is $0.10 per million input tokens, nothing for output, and the shared input is billed once no matter how many questions you attach. There's a no-cost tier in AI Studio for prototyping. Google's latency line is 150 to 250 milliseconds end to end for inputs up to 16K tokens, almost flat from 1 to 100 questions, and nearly five times cheaper on its benchmark suite than Gemini 3.5 Flash-Lite through the Interactions API. Those clocks are Google's.
-
-[VentureBeat](https://venturebeat.com/technology/googles-gemini-decision-1-model-scores-up-to-1-000-questions-in-one-api-call) puts the launch in a field that already includes OpenAI's Decisions API on GPT-6 Luna and TypeSafe's Jev, and says the Artificial Analysis Decision Index v2.1 ranked Gemini Decision 1 ninth of 18, with the lowest calibration error in Google's comparison. Google says Notebook, Stitch, and Search already use the endpoint, including a latency cut of up to 40% for everyday Notebook queries. Framework support is rolling out, and Gemini on Google Cloud is described as coming soon. Rank and calibration aren't the same brag. Ninth of 18 is a placement. The calibration line is a different claim. The family is under [Google DeepMind](/topics/google-deepmind/).
+Pichai's post and the product note describe an endpoint that scores up to 1,000 questions in one call and returns judgments rather than paragraphs. The calibration claim, where Google makes one, is a separate sentence from the batch limit. A fast score can still be a wrong score.

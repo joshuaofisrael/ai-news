@@ -2,7 +2,7 @@
 title: "OpenAI rebuilds its Model Spec around five values"
 description: "OpenAI's updated Model Spec groups its rules under five values, adds guidance on context and agency, drops most style rules, and calls the model GPT."
 date: 2026-10-30T08:10:00.000Z
-updated: "2026-12-09T16:00:00.000Z"
+updated: "2026-12-09T18:30:00.000Z"
 category: policy-regulation
 tags:
   - openai
@@ -62,12 +62,4 @@ A written spec does not change a model on its own. OpenAI says it has been explo
 
 The Model Spec is one of the few places a large AI developer writes down, in public, the trade-offs it wants its products to make. That gives users and researchers something concrete to compare behaviour against. The gap OpenAI itself names, between the document and how current models act, is the part to watch. This week OpenAI also described [how it monitors its models for misaligned behaviour](/2026/10/30/openai-misalignment-monitoring-layers/). More under [OpenAI](/topics/openai/) and [AI safety](/topics/ai-safety/).
 
-## A target the models don't meet yet
-
-OpenAI's [announcement](https://openai.com/index/updated-model-spec/) and the [Spec dated 29 October 2026](https://model-spec.openai.com/2026-10-29.html) reorganise the public behaviour document around five values: faithfulness to human intent, harm minimisation, honesty and transparency, human agency, and care. OpenAI says the models don't yet fully reflect the Spec. Read it as a target, not as a measured score.
-
-Faithfulness is the foundation in OpenAI's words: understanding what OpenAI, developers, and users intend, not only the literal instruction, and acting carefully when that understanding is incomplete. The other four, as the post lists them, are firm safety limits and foreseeable results, truthfulness about what the model knows and doesn't, strengthening people's ability to understand and choose, and attention to the people affected plus norms people can rely on. Most of the Spec stays overridable. Firm boundaries are the exception.
-
-The [changelog](https://github.com/openai/model_spec/blob/main/CHANGELOG.md) is where the edits are listed. An updated chain of command, whose instructions win when they conflict, folds into faithfulness. "Consider context carefully" covers conversations, memories, and other context. New defaults cover human agency and social norms, and the guidance on side effects is expanded. Most detailed style rules are retired so style follows what people prefer, with some stronger defaults kept, including approaching questions objectively rather than guessing a slant the user wants to hear. The model is called "GPT", not "the assistant."
-
-A document doesn't change weights by itself. OpenAI says it has been exploring training methods so models learn the values and the reasons, and that it will share results later. Public feedback is invited. The gap it names, between the page and current behaviour, is the part to watch. The company thread is [OpenAI](/topics/openai/). The safety shelf is [AI safety](/topics/ai-safety/).
+The rebuilt Model Spec groups behaviour under five values: faithfulness to human intent, harm minimisation, honesty, and the other two the spec names. OpenAI also says training the models to match the page is a separate step, and that current behaviour still misses the target. The page is the target. The models are whatever the latest eval says they do.

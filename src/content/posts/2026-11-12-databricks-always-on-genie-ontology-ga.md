@@ -2,7 +2,7 @@
 title: Databricks turns Genie into an always-on agent and makes Genie Ontology generally available
 description: Databricks' new Genie runs in the background, delegates to subagents and flags decisions in an inbox; Genie Ontology is now generally available.
 date: '2026-11-12T12:25:00.000Z'
-updated: '2026-12-09T16:00:00.000Z'
+updated: "2026-12-09T18:30:00.000Z"
 category: industry-business
 tags:
   - databricks
@@ -14,7 +14,7 @@ draft: false
 image:
   src: /images/stories/databricks-always-on-genie-ontology-ga.webp
   alt: Empty office at night with glowing monitors and rain on the windows, no logos or readable text
-  caption: "An empty office at night, with glowing monitors and rain on the windows, is illustrative and not a photo of the event."
+  caption: "An empty office at night, with glowing monitors and rain on the windows,."
   credit: "Image: AI Headline Hub"
   source_url: https://github.com/joshuaofisrael/ai-news/blob/main/src/assets/photos/stories/databricks-always-on-genie-ontology-ga.jpg
   licence: AI Headline Hub
@@ -42,14 +42,4 @@ The agent draws on Genie Ontology, which Databricks describes as a layer that ca
 
 On pricing, Databricks says customers pay for usage rather than per seat, and administrators can set spending limits by team or user.
 
-## What is generally available, and what is still a preview
-
-The press release and the fine print are on different clocks, and you'll brief a buyer badly if you ignore that. Databricks, on 11 November, described a second generation of Genie that keeps working on a goal without being prompted. You give it a goal and boundaries. It tracks progress, delegates to subagents, follows up on missing inputs, and reaches out when a person needs to decide. The new surfaces are a priority inbox and an email thread per alert that links back into the app. Genie runs in the background on its own compute inside the customer's Databricks environment. Actions are held to Unity Catalog permissions and to Unity Gateway approval rules and budgets, and they're fully auditable. That's the behavior Databricks is advertising.
-
-Availability is narrower than the adjective "always on" suggests. The company says Genie and Genie Ontology are now generally available to all customers. Genie Search, the Ontology Manager, and the always on version of Genie are coming soon to preview and beta programmes. So the always on mode, the part the headline is about, is in the "coming soon" bucket in the same release that calls Genie and the ontology generally available. Quote those statuses separately or you'll tell someone they can switch on a mode the company has parked in preview.
-
-Genie Ontology is the layer Databricks says captures a company's definitions, metrics, people, and processes, and keeps them current. TechTarget reported that it was first introduced in June, and that analysts see rivals including Snowflake and the large cloud providers building similar context layers. Analysts quoted there said Databricks still needs stronger controls over what autonomous agents do in production, not only over what data they can read. Unity Catalog and Unity Gateway are the controls the press release emphasizes, and they are about permissions, approvals, budgets, and audit. The analyst point is that production control of actions may need to go further than read permissions. Both can be true in the same story. One is the vendor's mechanism. The other is an outside caution, via TechTarget.
-
-Genie Search is pitched as one governed search across the lakehouse and business apps such as Google Drive, Jira, and Confluence, with more than 100 connectors. It's in the preview and beta bucket, not in the generally available pair.
-
-Pricing is usage rather than per seat, and administrators can set spending limits by team or user. That fits an agent that runs in the background, because a seat fee wouldn't track unattended work. It doesn't tell you the rate. [What an AI agent is](/explainers/what-is-an-ai-agent/) is the category word, and [AI agents](/topics/ai-agents/) is where this kind of product sits. The release and the TechTarget piece are what you cite for status, ontology, and the analyst caution.
+Databricks' release marks Genie as generally available in its always-on form, and it marks Genie Ontology with a different status. The press lines and the docs do not move on the same day. If you are turning a workspace on, read which of the two names the docs call GA.

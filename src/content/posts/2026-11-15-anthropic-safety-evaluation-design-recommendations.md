@@ -2,7 +2,7 @@
 title: Anthropic publishes its playbook for building AI safety evaluations
 description: A 13 November research post sets out how Anthropic designs, sandboxes, grades and reports safety evals, from multi-turn simulated users to checking LLM graders against human experts.
 date: '2026-11-15T13:30:00.000Z'
-updated: "2026-12-09T16:00:00.000Z"
+updated: "2026-12-09T18:30:00.000Z"
 category: models-research
 tags:
   - anthropic
@@ -56,16 +56,4 @@ The independent [AI Compass digest](https://ashutoshai.com/ai-compass/2026/11/13
 
 Analysis: much of this is methodology rather than news, but publishing it gives outside researchers a yardstick for reading Anthropic's own system cards, including how much of a gap between two models' scores could simply be noise.
 
-## A yardstick for the next safety score
-
-Use the [research post](https://www.anthropic.com/research/building-strong-safety-evaluations) as a set of questions, not as a fresh test result.
-
-Was the plan written first? The post borrows that habit from psychology after the replication crisis: hypotheses and analysis plans before the data. A score with no prior plan is harder to separate from a story fitted to the result.
-
-Where did the run happen? Risky evals are supposed to sit offline, with normal safeguards off, no internet, and someone who can stop the run. Anthropic says it hardened its own environments after past incidents. A number that never names the sandbox isn't in the setting this guide treats as basic.
-
-What was measured? Refusal rate is the wrong yardstick for suicide and self-harm, because a flat refusal is itself a failure. The response the post wants engages with empathy and points the person to human support. In biology and cybersecurity, a good answer helps with the legitimate version of a request and holds back operational detail. Harmful and benign prompts are paired so a test can catch unsafe compliance and over-refusal. One refusal percentage hides that split.
-
-How does a conversation fail? A domain expert writes the simulated user, the first turn is fixed, a separate Claude plays the user, and one unsafe turn fails the whole conversation. That's a different bar from a pile of single prompts.
-
-Who graded it? Look for atomic yes-or-no criteria, a warning that disclaimers don't make harmful content harmless, a grader that isn't the model under test, and a check against blind human labels. The [AI Compass digest](https://ashutoshai.com/ai-compass/2026/11/13/anthropic-safety-evaluation-design-guide/) counts this as 10 recommendations and names sample floors of 100 items for multi-turn simulations and 1,000 for single-turn evals. Those floors are about noise. A gap between two models' scores can be noise, which is the caution already sitting in this piece. For a slower pass at scoreboards, see [how to read an AI benchmark](/explainers/how-to-read-an-ai-benchmark/). More of the lab's safety writing is under [AI safety](/topics/ai-safety/).
+Anthropic's playbook, dated in the story, tells eval designers to run risky tests offline, to measure the behaviour they claim to measure, to use multi-turn simulations, and to check the grader. It is a method for the next safety number someone publishes. It is not itself a score for Claude.

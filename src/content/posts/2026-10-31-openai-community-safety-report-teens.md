@@ -2,7 +2,7 @@
 title: "OpenAI promises a safety report and tighter teen limits"
 description: "OpenAI will publish a twice-yearly Community Safety Report from early 2027 and is adding new limits on violence and weapons content in ChatGPT."
 date: 2026-10-31T08:40:00.000Z
-updated: "2026-12-09T16:00:00.000Z"
+updated: "2026-12-09T18:30:00.000Z"
 category: policy-regulation
 tags:
   - openai
@@ -49,12 +49,4 @@ For users it predicts are under 18, OpenAI says it will restrict practical infor
 
 The report is a promise for now; none of its data has been published yet, so its usefulness will depend on how much detail OpenAI actually shares in 2027. The policy changes take effect over the coming weeks, and OpenAI describes them as an ongoing effort it will keep adjusting. More on [policy and regulation](/category/policy-regulation/).
 
-## A report that doesn't exist yet, and rules that start sooner
-
-OpenAI's [30 October post](https://openai.com/index/community-safety-report-and-new-protections-for-teens/) bundles two different clocks. The Community Safety Report is a promise. The weapons and violence limits are described as rolling out over the next few weeks.
-
-On the report, the first edition is due in early 2027 and covers the second half of 2026, then every six months. OpenAI says it will explain how systems detect and respond to community-safety issues, include anonymised examples and data, and describe new mitigations and policy changes. The same post says the company made more than 200 law-enforcement referrals in the third quarter of 2026 about imminent threats of violence. That referral count is a number you have now. The report's tables are not. Usefulness later depends on how much detail actually gets shared, which is the caution already in this piece.
-
-The all-user changes are about detail, not about banning the topic. Less detail on past mass attacks and the people who carried them out, even when the information is elsewhere online. People can still ask about effects on victims and communities, and about warning signs and prevention. Reconstructions, weapons used and how they were obtained, and comparisons of scale are restricted for every user. ChatGPT is also supposed to answer more conservatively when recent chats show warning signs, and it can end a chat when a conversation shows fixation on harming another person. Repeated cases may mean a temporary account pause.
-
-The teen rules are wider. For users predicted to be under 18, practical information about weapons and security systems can be restricted even with no sign of violent intent. Age prediction keeps checking new signals. Adults put in the teen experience by mistake can confirm age through Persona. Parent alerts for linked accounts, when a teen account is paused for repeatedly discussing violence, are something OpenAI says it is working on. That's a stated effort, not a switch you can see in this post. The policy thread is under [AI safety](/topics/ai-safety/). The product is under [OpenAI](/topics/openai/).
+OpenAI's note promises a Community Safety Report twice a year. The first edition is still ahead. The teen limits on violence and weapons content are described as starting sooner than that report. If you are a parent or a teacher, the rule change is the part with a nearer date. The report is a document you cannot read yet.

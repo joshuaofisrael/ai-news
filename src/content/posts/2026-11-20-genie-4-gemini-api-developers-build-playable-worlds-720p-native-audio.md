@@ -2,7 +2,7 @@
 title: 'Google just handed developers its world model: Genie 4 can now build playable 720p worlds with sound through the Gemini API'
 description: Genie 4 is now available to developers through the Gemini API and Google AI Studio, a day after launch. It generates explorable 720p worlds at 24fps with native audio from a text prompt, an image or both.
 date: '2026-11-20T13:40:00.000Z'
-updated: '2026-12-09T16:00:00.000Z'
+updated: "2026-12-09T18:30:00.000Z"
 category: tools-products
 tags:
   - google
@@ -15,7 +15,7 @@ draft: false
 image:
   src: /images/stories/genie-4-gemini-api-developers-build-playable-worlds-720p-native-audio.webp
   alt: Silhouette of a person wearing a VR headset by a window, face not visible, no logos or readable text
-  caption: "A silhouette of a person in a VR headset by a window, face not visible, is illustrative and not a photo of the event."
+  caption: "A silhouette of a person in a VR headset by a window, face not visible,."
   credit: "Image: AI Headline Hub"
   source_url: https://github.com/joshuaofisrael/ai-news/blob/main/src/assets/photos/stories/genie-4-gemini-api-developers-build-playable-worlds-720p-native-audio.jpg
   licence: AI Headline Hub
@@ -57,12 +57,4 @@ If you are new to the idea, our [explainer on world models](/2026/11/02/what-is-
 
 Google's post points to a separate pricing page and does not quote prices in the announcement. It also gives no limit on session length. Developers trying it should check costs before building anything that runs for long sessions.
 
-## Thursday changes who can call the world, not what a session costs
-
-Until Thursday, the explorable world sat inside Project Genie for eligible Google AI Ultra subscribers. Logan Kilpatrick's post that day introduced Genie 4 in the Gemini API and Google AI Studio, and he called it Google's first world model for developers to build with. Google's announcement says it's available through the Interactions API and in AI Studio. Developers start from a text prompt, a reference image, or both, and generate continuous 720p worlds at 24 frames per second with synchronized native audio, from ambient sound to character dialogue. Every output carries an invisible SynthID watermark. The move that matters is the caller. A subscriber demo and an API are different doors.
-
-The interaction model is in both Google's post and Sundar Pichai's. You can move with keyboard controls while typing live prompts that change weather, lighting, objects, or events on the fly, and Gemini reasoning keeps the world consistent as it changes. Pichai wrote that you can type new prompts while exploring, like dropping in characters or changing the scene, and that the native audio adapts in real time. That's the feature he pointed at when the model launched, before the API post. The API story is that other products can now ask for the same kind of session, not that the interaction rules were replaced.
-
-Google lists prototyping interactive experiences, visualising spatial designs, and training robotics and AI agents as uses. The story says the last one matters most, because a world model that can produce endless, controllable environments is cheap training ground for robots and software agents. "Cheap" there is the piece's contrast with building those environments by hand. It isn't a price. The announcement points at a separate pricing page and doesn't quote prices. It also gives no limit on session length. [What an AI agent is](/explainers/what-is-an-ai-agent/) is the category in that training use, and [AI agents](/topics/ai-agents/) is the file. The explainer on world models and the earlier Genie 4 launch story, both already linked above, hold the background. This section is only about the door that opened on Thursday.
-
-If you build on it, the unknowns the post leaves you with are the ones to budget around. Check the pricing page before a long session, because the announcement doesn't quote a rate and doesn't cap the length. Keep SynthID in the description if you care about marking. And don't describe Ultra only access as the current developer path. Kilpatrick's post is the change of audience. Pichai's post is the live prompt behavior. Google's blog is the resolution, the frame rate, the audio, and the stated uses.
+Before Thursday, Genie 4 sat inside Project Genie for eligible AI Ultra subscribers. The Gemini API post opens it to developers at 720p with native audio. Google's blog is where the resolution, the frame rate, the sound, and the stated uses are written down. What a session costs is not settled in that post.
