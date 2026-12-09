@@ -70,6 +70,7 @@ assert.match(
   /<img src="\/images\/hero\/datacenter\.webp" alt="Server racks glowing blue in a data-center corridor\." width="1280" height="720" loading="lazy" decoding="async">/,
 );
 assert.match(figureHtml, /<figcaption><a class="figure-source" href="\/image-policy\/">AI-generated<\/a><\/figcaption>/);
+assert.match(figureHtml, /<p class="caption">A corridor of racks\.<\/p>/);
 assert.doesNotMatch(figureHtml, /AI-generated image/);
 assert.doesNotMatch(figureHtml, /loading="eager"/);
 assert.doesNotMatch(figureHtml, /&lt;figure/);
@@ -224,7 +225,12 @@ for (const file of htmlFiles) {
   if (!canonical) fail(`${rel} is missing a canonical URL`);
   if (!ogTitle || !ogDescription || !ogUrl || !ogImage) fail(`${rel} is missing Open Graph tags`);
   if (twitter !== "summary_large_image") fail(`${rel} is missing a large Twitter card`);
-  const expected = canonicalFromFile(file);
+  const refresh = html.match(/http-equiv="refresh" content="0; url=([^"]+)"/);
+  let expected = canonicalFromFile(file);
+  if (refresh) {
+    const targetFile = path.resolve(path.dirname(file), refresh[1]);
+    expected = canonicalFromFile(path.join(targetFile, "index.html"));
+  }
   if (canonical && canonical !== expected) fail(`${rel} canonical is ${canonical}, expected ${expected}`);
   if (ogUrl && canonical && ogUrl !== canonical) fail(`${rel} og:url does not match canonical`);
   if (rel === "404.html" && !robots.includes("noindex")) fail("404.html must be noindex");
@@ -232,8 +238,10 @@ for (const file of htmlFiles) {
   if (rel !== "404.html" && !thinAllowed && robots.includes("noindex")) fail(`${rel} is unexpectedly noindex`);
   if (thinAllowed) {
     const n = (html.match(/<li>\s*<article/g) || []).length;
-    if (robots.includes("noindex") && n >= 3) fail(`${rel} has ${n} stories but is noindex`);
-    if (!robots.includes("noindex") && n < 3) fail(`${rel} has ${n} stories and should be noindex`);
+    if (robots.includes("noindex")) fail(`${rel} is noindex; thin tags redirect and fuller tags stay indexable`);
+    if (n < 3 && !refresh) fail(`${rel} has ${n} stories and should redirect to a fuller page`);
+    if (n >= 3 && refresh) fail(`${rel} has ${n} stories and should not redirect`);
+    if (n >= 3 && !html.includes('class="caption"')) fail(`${rel} is missing a captioned image`);
   }
   if (robots.includes("noindex")) noindexPages.push(canonical);
   // GA4 must only load through the consent script, with Consent Mode v2 defaulting to denied.

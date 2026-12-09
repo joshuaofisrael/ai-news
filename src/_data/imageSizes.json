@@ -1084,5 +1084,23 @@
     "height": 720,
     "srcsetWebp": "/images/stories/what-is-a-world-model-640.webp 640w, /images/stories/what-is-a-world-model.webp 1280w",
     "srcsetAvif": "/images/stories/what-is-a-world-model-640.avif 640w, /images/stories/what-is-a-world-model.avif 1280w"
+  },
+  "/images/stories/what-is-a-token-in-llms.webp": {
+    "width": 1280,
+    "height": 720,
+    "srcsetWebp": "/images/stories/what-is-a-token-in-llms-640.webp 640w, /images/stories/what-is-a-token-in-llms.webp 1280w",
+    "srcsetAvif": "/images/stories/what-is-a-token-in-llms-640.avif 640w, /images/stories/what-is-a-token-in-llms.avif 1280w"
+  },
+  "/images/stories/what-is-prompt-injection.webp": {
+    "width": 1280,
+    "height": 720,
+    "srcsetWebp": "/images/stories/what-is-prompt-injection-640.webp 640w, /images/stories/what-is-prompt-injection.webp 1280w",
+    "srcsetAvif": "/images/stories/what-is-prompt-injection-640.avif 640w, /images/stories/what-is-prompt-injection.avif 1280w"
+  },
+  "/images/stories/into-the-unknown-ai-agents-research-benchmark.webp": {
+    "width": 1280,
+    "height": 720,
+    "srcsetWebp": "/images/stories/into-the-unknown-ai-agents-research-benchmark-640.webp 640w, /images/stories/into-the-unknown-ai-agents-research-benchmark.webp 1280w",
+    "srcsetAvif": "/images/stories/into-the-unknown-ai-agents-research-benchmark-640.avif 640w, /images/stories/into-the-unknown-ai-agents-research-benchmark.avif 1280w"
   }
 }

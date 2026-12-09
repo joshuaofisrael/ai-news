@@ -10,6 +10,10 @@ permalink: "/category/{{ category.slug }}/"
   {% include "partials/breadcrumbs.njk" %}
   <h1>{{ category.title }}</h1>
   <p class="deck">{{ category.description }}</p>
+  <div class="prose">
+    {% figureHtml category.image.src, category.image.alt, category.image.caption %}
+    {{ category.intro | markdown | safe }}
+  </div>
   {% if stories.length %}
     <ul class="story-list">
       {% for post in stories %}

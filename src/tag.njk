@@ -9,21 +9,33 @@ permalink: "/tag/{{ tag }}/"
 <div class="wrap page">
   {% include "partials/breadcrumbs.njk" %}
   <h1>Tagged {{ tag | tagLabel }}</h1>
-  <p class="deck">{{ stories.length }} {{ "story" if stories.length == 1 else "stories" }} on {{ site.name }} with this tag.</p>
-  {% if stories.length %}
-    <ul class="story-list">
-      {% for post in stories %}
-        <li>
-          {% set level = 2 %}
-          {% set showDeck = true %}
-          {% set showImage = true %}
-          {% set loading = "lazy" %}
-          {% set fetchpriority = false %}
-          {% include "partials/story.njk" %}
-        </li>
-      {% endfor %}
-    </ul>
+  {% if redirectTo %}
+    <p class="deck">These stories live on a fuller page.</p>
+    <div class="prose">
+      <p>This tag only gathered {{ stories.length }} {{ "story" if stories.length == 1 else "stories" }}, which is not enough to stand on its own. The reporting is kept on <a href="{{ redirectTo }}">the page that already covers this theme</a>. That page has the intro, the related guides, and the stories.</p>
+    </div>
   {% else %}
-    <p class="empty">No stories use this tag.</p>
+    <p class="deck">{{ stories.length }} {{ "story" if stories.length == 1 else "stories" }} on {{ site.name }} with this tag.</p>
+    <div class="prose">
+      {% figureHtml tagImages[tag].src, tagImages[tag].alt, tagImages[tag].caption %}
+      {{ tagIntros[tag] | markdown | safe }}
+      {{ tagMore[tag] | markdown | safe }}
+    </div>
+    {% if stories.length %}
+      <ul class="story-list">
+        {% for post in stories %}
+          <li>
+            {% set level = 2 %}
+            {% set showDeck = true %}
+            {% set showImage = true %}
+            {% set loading = "lazy" %}
+            {% set fetchpriority = false %}
+            {% include "partials/story.njk" %}
+          </li>
+        {% endfor %}
+      </ul>
+    {% else %}
+      <p class="empty">No stories use this tag.</p>
+    {% endif %}
   {% endif %}
 </div>

@@ -14,6 +14,10 @@ function urlEntry(loc, lastmod) {
   </url>`;
 }
 
+function laterDate(...values) {
+  return values.filter(Boolean).sort().pop() || "";
+}
+
 export function render(data) {
   const site = data.site;
   const posts = data.collections.posts || [];
@@ -24,7 +28,9 @@ export function render(data) {
   for (const entry of pages) {
     const loc = absoluteUrl(entry.url, site.url);
     let lastmod = entry.data.updated ? isoDate(entry.data.updated) : "";
-    if (loc === home && posts[0]) lastmod = isoDate(posts[0].date);
+    if (loc === home && posts[0]) {
+      lastmod = laterDate(lastmod, isoDate(posts[0].data.updated || posts[0].date));
+    }
     entries.push(urlEntry(loc, lastmod));
   }
 
@@ -41,7 +47,7 @@ export function render(data) {
     entries.push(
       urlEntry(
         absoluteUrl(`/topics/${topic.slug}/`, site.url),
-        stories[0] ? isoDate(stories[0].data.updated || stories[0].date) : "",
+        laterDate(topic.updated, stories[0] ? isoDate(stories[0].data.updated || stories[0].date) : ""),
       ),
     );
   }
@@ -51,16 +57,19 @@ export function render(data) {
     entries.push(
       urlEntry(
         absoluteUrl(`/category/${category.slug}/`, site.url),
-        stories[0] ? isoDate(stories[0].date) : "",
+        laterDate(category.updated, stories[0] ? isoDate(stories[0].data.updated || stories[0].date) : ""),
       ),
     );
   }
 
   for (const tag of data.collections.tagList || []) {
     const stories = posts.filter((post) => (post.data.tags || []).includes(tag));
-    if (stories.length < 3) continue; // thin pages are noindex
+    if (stories.length < 3) continue;
     entries.push(
-      urlEntry(absoluteUrl(`/tag/${tag}/`, site.url), stories[0] ? isoDate(stories[0].date) : ""),
+      urlEntry(
+        absoluteUrl(`/tag/${tag}/`, site.url),
+        laterDate("2026-12-09", stories[0] ? isoDate(stories[0].data.updated || stories[0].date) : ""),
+      ),
     );
   }
 

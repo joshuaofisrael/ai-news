@@ -1,6 +1,6 @@
 import markdownIt from "markdown-it";
 import site from "./src/_data/site.js";
-import { figureShortcode, installFigures } from "./src/_lib/figure.js";
+import { figureShortcode, installFigures, renderFigure } from "./src/_lib/figure.js";
 import { storyImage } from "./src/_lib/images.js";
 import { tagLabel } from "./src/_lib/labels.js";
 import {
@@ -9,6 +9,7 @@ import {
   pathPrefixFromUrl,
   prefixPath,
   prefixRootAttributes,
+  relativeUrl,
   relativizeRootAttributes,
 } from "./src/_lib/urls.js";
 import {
@@ -99,7 +100,9 @@ export default function (eleventyConfig) {
 
   eleventyConfig.addFilter("storyImage", (value) => storyImage(value, site));
   eleventyConfig.addShortcode("figure", (src, alt, caption) => figureShortcode(src, alt, caption));
+  eleventyConfig.addShortcode("figureHtml", (src, alt, caption) => renderFigure({ src, alt, caption }));
   eleventyConfig.addFilter("href", (value) => prefixPath(value, pathPrefix));
+  eleventyConfig.addFilter("relUrl", (target, from) => relativeUrl(from, target));
   eleventyConfig.addFilter("faqSchema", (items) => JSON.stringify({ "@context": "https://schema.org", "@type": "FAQPage", mainEntity: (items || []).map((i) => ({ "@type": "Question", name: i.q, acceptedAnswer: { "@type": "Answer", text: i.a } })) }).replace(/</g, "\\u003c"));
   eleventyConfig.addFilter("absUrl", (value) => absoluteUrl(value || "/", siteUrl));
   eleventyConfig.addFilter("isoDate", (value) => isoDate(value));

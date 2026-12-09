@@ -17,5 +17,6 @@
       {% if fetchpriority %}fetchpriority="{{ fetchpriority }}"{% endif %}
     >
   </picture>
+    {% if img.caption %}<p class="caption">{{ img.caption }}</p>{% endif %}
     <figcaption><a class="figure-source" href="/image-policy/">AI-generated</a></figcaption>
 </figure>

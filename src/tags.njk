@@ -6,13 +6,19 @@ wide: true
 schemaKind: CollectionPage
 tags:
   - page
-updated: 2026-10-22
+updated: 2026-12-09
 breadcrumbs:
   - name: Home
     url: /
   - name: Tags
     url: /tags/
 ---
+{% figureHtml "/images/inline/model-cards-2019-paper-1.webp", "An open filing drawer of plain folders with the tabs turned away, in an empty archive room, with no people or readable labels.", "A filing drawer. Tags are labels on stories. The fuller pages are the sections and the topic hubs." %}
+<div class="prose">
+  <p>Tags are the small labels on a story, such as a company or a technical term. They are not the same thing as a topic hub. A hub is a written map of a theme. A tag is a hook. This index lists every public tag and how many stories use it.</p>
+  <p>Open a tag with several stories and you get an introduction written for that label, then the stories. Open a tag with only one or two stories and the address sends you to the section or the hub that already covers the theme. That redirect is deliberate. A page that repeats a single headline does not help a reader, and it does not help a search engine either.</p>
+  <p>If you are browsing by subject rather than by label, start at <a href="/topics/">topics</a> or the five <a href="/archive/">section pages linked from the archive</a>. Explainers live on their <a href="/explainers/">own list</a> because they are not news posts, even when a news post shares the subject.</p>
+</div>
 {% if collections.tagList.length %}
   <ul class="tag-list">
     {% for tag in collections.tagList %}

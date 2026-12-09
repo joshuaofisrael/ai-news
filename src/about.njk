@@ -6,7 +6,7 @@ permalink: /about/
 schemaKind: AboutPage
 tags:
   - page
-updated: 2026-10-23
+updated: 2026-12-09
 breadcrumbs:
   - name: Home
     url: /
@@ -14,16 +14,24 @@ breadcrumbs:
     url: /about/
 ---
 <p class="brand-line">{{ site.name }} covers artificial intelligence and links the source for each story.</p>
-<p>{{ site.name }} is a news desk. It covers artificial intelligence across five sections: Models &amp; Research, Industry &amp; Business, Policy &amp; Regulation, Tools &amp; Products, and Funding.</p>
-<p>Each story says what a primary source reported, links that source, and stops where the source stops. The desk does not invent quotes, numbers, or customer claims. The standard is written down in the <a href="/editorial-policy/">editorial policy</a>.</p>
-<p>The site is static. Pages are built from Markdown files in this repository and published on GitHub Pages. There is no account system. Each page loads a Cloudflare Web Analytics beacon, described in the <a href="/privacy/">privacy policy</a>.</p>
-<h2>How to read a story</h2>
-<p>The standfirst under the headline is a summary. The body is the reporting. The source list at the bottom is the set of documents the story relies on. The byline shows when the story was last updated. A factual fix is labeled as a correction. Sourcing and ethics rules are on the <a href="/editorial-policy/">sources and ethics</a> page.</p>
+{% figureHtml "/images/stories/model-cards-2019-paper.webp", "A closed folder, a stack of blank cards, and a closed notebook on a wood desk, with no people, logos, or readable writing.", "A desk with a closed folder. The reporting is in the stories and the documents they link, not in the picture." %}
+<p>{{ site.name }} is a news desk for people who read AI announcements and want the document underneath. That includes engineers comparing a model release with last month's, operators who have to tell a boss what a vendor post actually promised, and readers who are tired of a score with no test attached. It is not a lab, not a broker, and not a product review shop. Stories do not tell you to buy, sell, deploy, or regulate anything.</p>
+<p>The desk covers five sections: <a href="/category/models-research/">Models &amp; Research</a>, <a href="/category/industry-business/">Industry &amp; Business</a>, <a href="/category/policy-regulation/">Policy &amp; Regulation</a>, <a href="/category/tools-products/">Tools &amp; Products</a>, and <a href="/category/funding/">Funding</a>. Topic hubs regroup the same stories when the question is a company or a theme, such as <a href="/topics/openai/">OpenAI</a>, <a href="/topics/ai-agents/">agents</a>, or <a href="/topics/ai-infrastructure/">infrastructure</a>. Explainers stay up after the news moves. They define a term or teach a reading habit, and they cite the paper or the help page they use.</p>
+<h2>Who it is for</h2>
+<p>If you already know the glossary and you want a dated claim with a link, start in the <a href="/archive/">archive</a>. If a headline uses a word you do not want to fake, start in the <a href="/explainers/">explainers</a>. The context window guide, the retrieval guide, and the benchmark guide are the three long ones added for that job. They are not news, and they do not pretend a 2020 paper is a current leaderboard.</p>
+<p>The site is a poor fit if you want a pick of the day, a stock tip, or a verdict on whether a model is conscious. Those pieces attract adjectives. This desk would rather say what the source said and stop. Opinion, when it appears, is labeled as the desk's reading. A company's safety claim is not rewritten as an independent test.</p>
+<h2>How a story is researched</h2>
+<p>A story starts from a primary document when one exists. That might be a lab post, a paper, a filing, a regulator's notice, or a survey report. Wire copy is used when the primary text is a speech or a comment the company has not posted itself, and the story says whose account you are reading. The source list at the bottom of the page is the set the story relies on. If a fact is not in those documents, it does not go in the story. Numbers, dates, and quotations are copied only when the source states them, and they stay attributed.</p>
+<p>The desk does not re-run benchmarks and does not test products. A figure that comes from the company that built the system is the company's figure. The copy says so. A second institution's write-up, when one exists, is linked beside it. The standard is the <a href="/editorial-policy/">editorial policy</a>. The short version is dull on purpose. No invented quotes. No invented customers. No number that the linked page does not contain.</p>
+<p>Explainers follow the same rule with a different pace. A guide can use a paper from 2019 or 2023 because the paper is the object being explained. It should say the date, name the models the paper actually tested, and refuse to smear that result onto a model the paper never saw. That is why the benchmark guide quotes GPT-3's 43.9 percent on the original MMLU paper and Claude 2's 1.96 percent on the original SWE-bench paper, and then tells you not to paste those figures onto a newer chart.</p>
+<h2>What gets updated, and what gets a correction</h2>
+<p>Every story shows a published time and an updated time. A factual error is fixed in the article and called out in a correction note at the top. The note says what was wrong and what it says now. A grammar fix, or a new sentence that does not change a fact, updates the time and does not get a correction note. Explainers show an updated time too. When a guide is revised because a paper was misread, that is a correction. When it is revised to add a section, the updated time moves and the old sections stay checkable against the same sources.</p>
+<p>News posts are not rewritten into evergreen guides. A launch from a given day stays a launch from that day. If the vendor changes the price later, the honest fix is a new story or a dated update that says the price changed, not a silent edit that makes the old post look current. The <a href="/model-releases/">model release tracker</a> is the table for cells that are meant to be looked up. The news file is the diary.</p>
+<p>The site is static. Pages are built from files in the public repository and published on GitHub Pages. There is no account system and no comment thread. Analytics and advertising choices are described in the <a href="/privacy/">privacy policy</a>, including what loads only after you accept. The desk does not sell personal information.</p>
+<h2>How to read a page</h2>
+<p>The standfirst under a headline is a summary. The body is the reporting. The source list is the check. On a section page or a topic hub, the intro is this desk's map of that shelf, and the stories underneath are the dated claims. A tag with only one or two stories does not get its own thin page. That address sends you to the section or the hub that already holds the theme.</p>
+<p>Pictures are illustrative. They are not evidence. The <a href="/image-policy/">image policy</a> says what they are. If a caption and a headline seem to describe a real place or a real person, treat the caption as a warning that they do not.</p>
 <h2>Follow</h2>
-<ul>
-  <li><a href="/feed.xml">RSS feed</a></li>
-  <li><a href="/atom.xml">Atom feed</a></li>
-  <li><a href="/archive/">Archive</a></li>
-</ul>
+<p>New stories land in the <a href="/feed.xml">RSS feed</a> and the <a href="/atom.xml">Atom feed</a>. The <a href="/archive/">archive</a> is the full list, newest first. Topic hubs and explainers are linked from the footer because they outlast a single headline.</p>
 <h2>Contact</h2>
-<p>Newsroom mail goes through the channels on the <a href="/contact/">contact page</a>.</p>
+<p>Tips, corrections, and questions about a source go through the <a href="/contact/">contact page</a>. A useful correction includes the page URL, the sentence that is wrong, and the document that shows the fix. The editorial policy explains how the note appears once the story changes.</p>

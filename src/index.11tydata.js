@@ -8,4 +8,5 @@ export default {
   mastheadHeading: true,
   schemaKind: "WebPage",
   tags: ["page"],
+  updated: "2026-12-09",
 };
