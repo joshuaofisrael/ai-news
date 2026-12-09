@@ -2,7 +2,7 @@
 title: "Viral 'Sexbot' Launch on X Is a Parody, Its Own Website Says"
 description: "Dreamstate founder Luis Vale's 'Sexbot' announcement drew hundreds of thousands of views. The product site says there is no robot and calls it a parody."
 date: 2026-11-03T20:50:00.000Z
-updated: "2026-11-03T20:50:00.000Z"
+updated: "2026-12-09T16:00:00.000Z"
 category: industry-business
 tags:
   - ai-companions
@@ -12,6 +12,7 @@ draft: false
 image:
   src: /images/stories/sexbot-parody-dreamstate.webp
   alt: "A smartphone lying on a wooden table in a dim apartment, with an empty armchair beside a rainy window at dusk"
+  caption: "The smartphone on a wooden table, with an empty armchair and a rainy window, is an illustration, not a photograph of the Sexbot posts or of Dreamstate."
   credit: "Image: AI Headline Hub"
   source_url: https://github.com/joshuaofisrael/ai-news/blob/main/src/assets/photos/stories/sexbot-parody-dreamstate.jpg
   licence: AI Headline Hub
@@ -54,3 +55,9 @@ Vale says the team raised $5M "to build it". AI Headline Hub found no investor a
 The pitch borrowed the language that real AI companion companies use, an always-available partner marketed as a remedy for loneliness, and the timing echoed recent consumer humanoid-robot launches that open with deposit-backed pre-orders. Replies under the post split between disgust, jokes and confusion, with many users asking whether it was real. X's own Grok assistant answered several of those replies by pointing to the site's parody disclosure.
 
 For marketers, the episode shows how cheaply a convincing hardware launch can now be staged with a video, a landing page and coordinated reposts. For readers, it is a reminder to check the link before treating a funding or product claim on social media as news.
+
+## Read the order page before the launch post
+
+Luis Vale's [post](https://x.com/luis_vale/status/2117670671626998220) and Maryam's [post](https://x.com/maryamyy0/status/2117680419453972561) announce a companion called Sexbot, a $5M raise, and pre-orders, with a video on Vale's post and a waitlist at sexbot.services. By Tuesday evening the public counts on his post were more than 380,000 views, about 1,100 likes, and roughly 300 replies and 300 quotes. The [product site](https://sexbot.services) is the document that contradicts the pitch. Order buttons go to a page titled "Sexbot isn't real. Dreamstate is." It says there's no robot, no delivery date, that Sexbot is a parody, and that the system behind the launch is Dreamstate. The FAQ calls it a fictional concept site where no money changes hands and no reservation is placed. The prices, $690 a month or $50,000 once, sit inside joke answers in that FAQ.
+
+The reveal page frames the video, the site, the X posts and replies, and the reposts as one connected demonstration of Dreamstate, and it offers a launch playbook in exchange for a name, an email, and an X handle that the privacy notice says are used for Dreamstate marketing email. Vale's [about page](https://luisvale.me/about) calls him Dreamstate's founder and a former Bank of America investment banker. The $5M line has no investor announcement, filing, or independent report that this desk found, and the parody disclosure makes it unclear whether the figure refers to Dreamstate, the stunt, or nothing. Neither founder had clarified the posts on X at the time of writing. Replies mixed disgust, jokes, and confusion. X's Grok pointed some of those replies at the parody disclosure. The useful habit is the one this piece already names: open the link before you treat a funding or product claim on social media as news.

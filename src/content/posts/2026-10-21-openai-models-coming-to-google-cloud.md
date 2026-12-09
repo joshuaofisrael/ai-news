@@ -2,7 +2,7 @@
 title: "OpenAI frontier models and Codex come to Google Cloud"
 description: "OpenAI and Google Cloud will put frontier models and Codex in Model Garden, sold on the Marketplace. Microsoft remains OpenAI’s primary cloud partner."
 date: 2026-10-21T12:00:00.000Z
-updated: "2026-10-27T14:15:00.000Z"
+updated: "2026-12-09T16:00:00.000Z"
 category: industry-business
 tags:
   - openai
@@ -12,6 +12,7 @@ tags:
 image:
   src: /images/stories/openai-google-cloud.webp
   alt: Two rows of server racks in a glass room, connected by a band of blue light.
+  caption: "The two rows of server racks joined by a band of blue light are an illustration, not a photograph of the Google Cloud partnership."
   credit: "Image: AI Headline Hub"
   source_url: https://github.com/joshuaofisrael/ai-news/blob/main/src/assets/photos/stories/openai-google-cloud.jpg
   licence: AI Headline Hub
@@ -46,3 +47,13 @@ The same post draws a boundary around the deal. Microsoft remains OpenAI’s pri
 The same day, OpenAI published a separate note on [partner safeguards and updated usage policies](/2026/10/21/openai-partner-safeguards-and-usage-policies/). That note is about how safety rules travel when other companies host or resell the models. Neither that note nor the Google Cloud posts list Model Garden prices or the model names that will be sold there.
 
 Related reporting: [OpenAI’s Decisions API, now generally available](/2026/10/23/openai-decisions-api-generally-available/) and the [Google and DeepMind hub](/topics/google-deepmind/). The safeguards note published the same day is linked above.
+
+## A listing, an invite, and a boundary
+
+OpenAI's [announcement](https://openai.com/index/openai-models-google-cloud) is the source, and it is careful about the verb. Customers will be able to purchase frontier models and Codex agentic workflows in Model Garden, with the sale on the Google Cloud Marketplace. An earlier wording that they "will buy" them there was corrected on this page. Enterprises with existing Google Cloud spend commitments can draw those commitments down. The post also says customers get native access using Google Cloud's data governance and infrastructure, and it frames regulated deployments around who can reach sensitive data and how that data is used: access controls, centralized governance, and high-performance infrastructure.
+
+What the post doesn't give you is a model list or a price. It says the models will soon be available in Google Antigravity and the Gemini Agent, as a way to choose a model for a task, and it doesn't describe what those products include beyond that. General availability is "the coming weeks", with no calendar date.
+
+The [preview page](https://openai.com/form/openai-on-google-cloud/) is a request to be considered, not a key. It's invite-only. The two pieces it lists are frontier models through the Responses API on Google Cloud, for supported development and internal testing, and Codex through the API in the Codex app, the command-line interface, and supported development environments.
+
+Greg Brockman calls Google Cloud a leading platform for developers and businesses building AI agents, and calls the partnership a step toward putting the most capable models and Codex where customers already build. Thomas Kurian says Google Cloud wants a broad selection, including OpenAI's models, so customers can choose the right model for a job. The same post draws the line that Microsoft remains OpenAI's primary cloud partner. The safeguards note from the same day, linked above, is about safety rules when others host or resell the models. It also doesn't list Model Garden prices or names. The cloud partner in this deal is [Google DeepMind](/topics/google-deepmind/) territory on this site, and the model maker is [OpenAI](/topics/openai/).
