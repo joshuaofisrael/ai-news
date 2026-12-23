@@ -87,7 +87,7 @@ API pricing for most text models is per token, and it is usually split into cate
 
 Reasoning tokens are a recent wrinkle. Reasoning models do internal work before producing a visible answer. OpenAI notes that those tokens are not shown as answer text but are counted and billed as output tokens. So a short answer can cost more than its visible length suggests.
 
-That also means a lower price per million tokens does not guarantee a cheaper job. Models tokenise the same text differently and produce different amounts of output. OpenAI's own advice is to test representative tasks rather than compare list prices alone.
+That also means a lower price per million tokens does not guarantee a cheaper job. Models tokenise the same text differently and produce different amounts of output. OpenAI's own advice is to test representative tasks rather than compare list prices alone. The [API cost calculator](/api-cost-calculator/) prices a named workload from official list rates and keeps those tokenizer differences visible.
 
 ## How to count tokens yourself
 

@@ -54,7 +54,7 @@ According to the [developer announcement](https://community.openai.com/t/gpt-6-2
 
 ## Pricing
 
-OpenAI lists Astra at $8 per million input tokens, $0.40 for cached input and $40 for output, which it says is 20% lower than GPT-6 Astra on input and output with a 60% discount on cached input. Sol keeps GPT-6.1 Sol's rates of $2 for input, $0.10 for cached input and $10 for output.
+OpenAI lists Astra at $8 per million input tokens, $0.40 for cached input and $40 for output, which it says is 20% lower than GPT-6 Astra on input and output with a 60% discount on cached input. Sol keeps GPT-6.1 Sol's rates of $2 for input, $0.10 for cached input and $10 for output. Those launch figures can be compared with later official rates on the [API cost calculator](/api-cost-calculator/).
 
 ## The benchmark claims
 

@@ -40,7 +40,7 @@ In its [launch post](https://blog.google/innovation-and-ai/models-and-research/g
 
 ## Price and context window
 
-Google lists Neon at $3 per million input tokens and $15 per million output tokens. Cached input costs $0.15 per million tokens, which Google describes as a 95% discount. The context window is 1 million tokens. At its default "high" thinking level, Google says Neon has a 32% lower cost per task than Carbon. Neon has four thinking levels in total.
+Google lists Neon at $3 per million input tokens and $15 per million output tokens. Cached input costs $0.15 per million tokens, which Google describes as a 95% discount. The context window is 1 million tokens. At its default "high" thinking level, Google says Neon has a 32% lower cost per task than Carbon. Neon has four thinking levels in total. Current list prices, cache charges, and batch discounts for Neon and other current models are on the [API cost calculator](/api-cost-calculator/).
 
 ## What Google claims on benchmarks
 

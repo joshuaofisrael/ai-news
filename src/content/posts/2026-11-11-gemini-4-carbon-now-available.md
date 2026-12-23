@@ -39,7 +39,7 @@ Demis Hassabis, Google DeepMind's chief executive, reposted a Cursor announcemen
 
 Google is also previewing `/swarm` in Google Antigravity, which it says turns a single prompt into a coordinated team of agents that can be tracked in real time. Developers can assign Carbon to roles that need deeper reasoning and pair it with faster models and adversarial verifiers.
 
-On pricing, Carbon is on the Gemini API paid tier in Google AI Studio and in Gemini for business at the same introductory price as Argon: $2 per million input tokens and $10 per million output tokens. After 30 November 2026, the post says the price becomes $4 and $20 per million tokens for the public Carbon model. It is also rolling out to Google AI Ultra subscribers in Antigravity, the Gemini app and AI Mode in Search.
+On pricing, Carbon is on the Gemini API paid tier in Google AI Studio and in Gemini for business at the same introductory price as Argon: $2 per million input tokens and $10 per million output tokens. After 30 November 2026, the post says the price becomes $4 and $20 per million tokens for the public Carbon model. The [API cost calculator](/api-cost-calculator/) uses the later official Carbon rates. It is also rolling out to Google AI Ultra subscribers in Antigravity, the Gemini app and AI Mode in Search.
 
 The post highlights cybersecurity results from early testers, including Project Fortify and work by Google's Cloud Vulnerability Research team and Wiz's Scan for Good program. It also reports safety figures, including a 0% prompt-injection attack success rate on Gray Swan's IPI benchmark during the earlier Carbon announcement, while noting that robustness against more sophisticated attacks remains an area for improvement.
 

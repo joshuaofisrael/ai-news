@@ -7,6 +7,8 @@ import site from "../src/_data/site.js";
 import categories from "../src/_data/categories.js";
 import topicHubs from "../src/_data/topicHubs.js";
 import explainerPages from "../src/_data/explainerPages.js";
+import apiPricing from "../src/_data/apiPricing.js";
+import { costForWorkload, millionTokenCost, parseQuery, toQuery } from "../src/_lib/apiCost.js";
 import { publishAsOfMs, thisYear, utcPathDate } from "../src/_lib/dates.js";
 import markdownIt from "markdown-it";
 import { runGate, checkPost, isHeld } from "./legal-hold.mjs";
@@ -522,6 +524,12 @@ const sitemap = parser.parse(await readText("sitemap.xml"));
 const sitemapLocs = listify(sitemap.urlset?.url).map((url) => url.loc);
 if (!sitemapLocs.includes(absoluteUrl("/", site.url))) fail("sitemap is missing the homepage");
 if (!sitemapLocs.includes(absoluteUrl("/contact/", site.url))) fail("sitemap is missing the contact page");
+if (!sitemapLocs.includes(absoluteUrl("/api-cost-calculator/", site.url))) {
+  fail("sitemap is missing the API cost calculator");
+}
+if (!sitemapLocs.includes(absoluteUrl("/model-releases/", site.url))) {
+  fail("sitemap is missing the model release tracker");
+}
 for (const category of categories) {
   const loc = absoluteUrl(`/category/${category.slug}/`, site.url);
   if (!sitemapLocs.includes(loc)) fail(`sitemap is missing ${category.title}`);
@@ -757,6 +765,82 @@ for (const asset of [
   }
   console.log(`Legal-hold gate: ${gate.held.length} held, ${gate.failures.length} failing.`);
 }
+
+if (apiPricing.models.length < 12 || apiPricing.models.length > 20) {
+  fail(`API cost calculator should list 12–20 models, found ${apiPricing.models.length}`);
+}
+const astra = apiPricing.models.find((model) => model.id === "gpt-6.3-astra");
+const sonnet = apiPricing.models.find((model) => model.id === "claude-sonnet-5-6");
+const neon = apiPricing.models.find((model) => model.id === "gemini-4-neon");
+if (!astra || astra.input !== 8 || astra.output !== 40) fail("GPT-6.3 Astra rates do not match the checked OpenAI list");
+if (!sonnet || sonnet.input !== 2 || sonnet.output !== 10) fail("Claude Sonnet 5.6 rates do not match the checked Anthropic list");
+if (!neon || neon.input !== 3 || neon.output !== 15) fail("Gemini 4 Neon rates do not match the checked Google list");
+if (millionTokenCost(astra) !== 48) fail("1 million input + 1 million output for GPT-6.3 Astra should be $48");
+const sample = costForWorkload(astra, {
+  uncachedInput: 100_000,
+  output: 100_000,
+  cacheRead: 0,
+  cacheWrite: 0,
+  requestsPerDay: 1,
+  storageHours: 0,
+  cacheLife: "short",
+  batch: false,
+});
+if (Math.abs(sample.daily - 4.8) > 1e-9) fail(`Astra short-context daily cost is ${sample.daily}, expected 4.8`);
+const longSample = costForWorkload(astra, {
+  uncachedInput: 1_000_000,
+  output: 1_000_000,
+  cacheRead: 0,
+  cacheWrite: 0,
+  requestsPerDay: 1,
+  storageHours: 0,
+  cacheLife: "short",
+  batch: false,
+});
+if (Math.abs(longSample.daily - 76) > 1e-9) fail(`Astra long-context daily cost is ${longSample.daily}, expected 76`);
+const batched = costForWorkload(astra, {
+  uncachedInput: 100_000,
+  output: 100_000,
+  cacheRead: 0,
+  cacheWrite: 0,
+  requestsPerDay: 1,
+  storageHours: 0,
+  cacheLife: "short",
+  batch: true,
+});
+if (Math.abs(batched.daily - 2.4) > 1e-9) fail(`Astra batch short-context daily cost is ${batched.daily}, expected 2.4`);
+const roundTrip = parseQuery(toQuery({
+  uncachedInput: 1500,
+  output: 300,
+  cacheRead: 800,
+  cacheWrite: 200,
+  requestsPerDay: 50,
+  storageHours: 4,
+  cacheLife: "long",
+  batch: true,
+  claudeTokens: true,
+}));
+if (roundTrip.uncachedInput !== 1500 || roundTrip.batch !== true || roundTrip.cacheLife !== "long") {
+  fail("API cost calculator permalink query did not round-trip");
+}
+const calcHtml = await readText("api-cost-calculator/index.html");
+if (calcHtml) {
+  if (!calcHtml.includes("Claude vs Gemini API cost") && !calcHtml.includes("Claude vs Gemini")) {
+    fail("API cost calculator is missing the Claude vs Gemini comparison wording");
+  }
+  if (!calcHtml.includes("1 million tokens cost")) fail("API cost calculator is missing the 1 million tokens heading");
+  if (!calcHtml.includes("LLM batch pricing")) fail("API cost calculator is missing the LLM batch pricing heading");
+  if (!calcHtml.includes("developers.openai.com/api/docs/pricing")) fail("API cost calculator is missing the OpenAI pricing source");
+  if (!calcHtml.includes("platform.claude.com/docs/en/about-claude/pricing")) fail("API cost calculator is missing the Anthropic pricing source");
+  if (!calcHtml.includes("ai.google.dev/gemini-api/docs/pricing")) fail("API cost calculator is missing the Gemini pricing source");
+  if (!calcHtml.includes("23 December 2026")) fail("API cost calculator is missing the rate-check date");
+}
+const homeHtml = await readText("index.html");
+if (homeHtml && !homeHtml.includes("api-cost-calculator")) fail("homepage does not link to the API cost calculator");
+const trackerHtml = await readText("model-releases/index.html");
+if (trackerHtml && !trackerHtml.includes("api-cost-calculator")) fail("model release tracker does not link to the API cost calculator");
+const llmsCalc = await readText("llms.txt");
+if (llmsCalc && !llmsCalc.includes("/api-cost-calculator/")) fail("llms.txt is missing the API cost calculator");
 
 if (errors.length) {
   console.error(`Validation failed with ${errors.length} problem(s):`);

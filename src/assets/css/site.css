@@ -606,6 +606,79 @@ figcaption,
 
 .cite-box p { margin: 0; }
 
+.page-body:has(.cost-form) { max-width: none; }
+
+.cost-form {
+  margin: 1.1rem 0 1.4rem;
+  padding: 1rem;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--card);
+}
+
+.cost-form fieldset {
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+.cost-form legend {
+  font-family: var(--serif);
+  font-size: 1.2rem;
+  margin-bottom: 0.6rem;
+}
+
+.cost-grid {
+  display: grid;
+  gap: 0.8rem;
+  grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr));
+}
+
+.cost-form label {
+  display: grid;
+  gap: 0.3rem;
+  font-weight: 600;
+}
+
+.cost-form input[type="number"],
+.cost-form select {
+  width: 100%;
+  min-height: 44px;
+  padding: 0.55rem 0.75rem;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: #fff;
+  color: var(--ink);
+  font: inherit;
+  font-weight: 400;
+}
+
+.cost-check {
+  display: flex !important;
+  align-items: flex-start;
+  gap: 0.5rem;
+  margin-top: 0.8rem;
+  font-weight: 500;
+}
+
+.cost-check input { margin-top: 0.3rem; }
+
+.cost-form .inline-actions { margin-top: 0.9rem; }
+
+.cost-form button {
+  min-height: 44px;
+  padding: 0.55rem 1.15rem;
+  border: 0;
+  border-radius: 999px;
+  background: var(--header);
+  color: var(--header-text);
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.cost-table { min-width: 58rem; }
+
 .sources { margin-top: 1.6rem; }
 
 .sources ol { padding-left: 1.2rem; }
