@@ -39,7 +39,7 @@ Fable 5.2 ships with cybersecurity and biology safeguards that block high risk r
 
 ## Faster and cheaper
 
-Anthropic says the new versions generate output up to 30% faster than Fable 5.1 and Mythos 5.1 and are priced at $8 per million input tokens and $40 per million output tokens, lower than earlier Fable and Mythos releases. An optional fast mode, which Anthropic says speeds generation by up to 2.5 times, costs $16 and $80 per million input and output tokens.
+Anthropic says the new versions generate output up to 30% faster than Fable 5.1 and Mythos 5.1 and are priced at $8 per million input tokens and $40 per million output tokens, lower than earlier Fable and Mythos releases. An optional fast mode, which Anthropic says speeds generation by up to 2.5 times, costs $16 and $80 per million input and output tokens. Claude vs Gemini API cost for a named workload is on the [API cost calculator](/api-cost-calculator/).
 
 The company still recommends Claude Opus 5.5 as the starting point for most everyday coding and knowledge work, with Fable or Mythos reserved for larger, open ended jobs. Fable 5.2 can also act as an adviser or orchestrator that hands simpler tasks to smaller Claude models.
 

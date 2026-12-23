@@ -43,6 +43,9 @@ export function render(data) {
   lines.push(
     `- [AI model releases CSV](${absoluteUrl("/data/ai-model-releases.csv", site.url)}): The same rows as a CSV download.`,
   );
+  lines.push(
+    `- [API cost calculator](${absoluteUrl("/api-cost-calculator/", site.url)}): Workload calculator for current OpenAI, Anthropic, and Gemini API list prices, including cache and batch.`,
+  );
   lines.push("");
   lines.push("## Explainers", "");
   lines.push(`- [Explainers](${absoluteUrl("/explainers/", site.url)}): Evergreen definitions with named sources.`);

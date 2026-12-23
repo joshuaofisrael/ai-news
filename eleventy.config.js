@@ -70,6 +70,7 @@ function byNewestPublish(a, b) {
 export default function (eleventyConfig) {
   eleventyConfig.addPassthroughCopy({ "src/public": "." });
   eleventyConfig.addPassthroughCopy({ "src/assets/css": "assets/css" });
+  eleventyConfig.addPassthroughCopy({ "src/_lib/apiCost.js": "assets/js/api-cost.js" });
   eleventyConfig.addWatchTarget("src/assets/css");
 
   const markdown = markdownIt({
