@@ -55,7 +55,6 @@ Google says organizations moving agents into production have to control non-dete
 
 The new reach is the part that is not finished. Google says governance is extending across Agent Runtime, Cloud Run, Gemini sandboxes, GKE, and Agent Compute Engine. Cross-cloud enforcement, using Envoy proxies, is “in preview soon.” So is governance for local coding agents such as Claude Code and the Antigravity CLI on managed devices. Features due this quarter, also in preview, include token budgets, model-routing policies, and service-extension hooks. Delegated authorization is named for Ping Identity, SailPoint, and Saviynt.
 
-
 Alexandre Frizzo, an AI lead engineer at L’Oréal, is quoted saying Google’s governance lets the company’s Beauty Tech Agentic Platform keep a common identity and policy across runtimes such as Cloud Run. As with the other quotations, that is the customer’s statement in Google’s blog, not a test this desk ran.
 
 The practical line for a buyer: Agent Compute Engine is a preview scheduled for the coming months, Agent Substrate is the piece Google says can be tried on GKE now, and several governance extensions are explicitly not available yet.

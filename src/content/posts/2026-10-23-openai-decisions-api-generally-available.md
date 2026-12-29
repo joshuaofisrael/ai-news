@@ -55,7 +55,6 @@ Box’s Biswaroop Palit, a vice president of product management, said that in an
 
 Inside OpenAI, the post says the dots team uses the API to shorten response times, a personal-finance team uses it to categorize transaction descriptions, and a communications team uses it to classify coverage. No metrics are attached to those internal examples.
 
-
 The voice path is the other product change. Decisions can be attached to a GPT-Live session so an application picks a next step while someone is speaking: a clarifying question, a route, or an escalation. OpenAI’s example has the session choose an avatar expression from the transcript. The post does not say that feature is a separate product or a separate price.
 
 Related reporting: [OpenAI frontier models and Codex coming to Google Cloud](/2026/10/21/openai-models-coming-to-google-cloud/).

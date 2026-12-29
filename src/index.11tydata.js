@@ -8,4 +8,10 @@ export default {
   mastheadHeading: true,
   schemaKind: "WebPage",
   tags: ["page"],
+  eleventyComputed: {
+    updated(data) {
+      const latest = (data.collections.posts || [])[0];
+      return latest ? latest.data.updated || latest.date : undefined;
+    },
+  },
 };

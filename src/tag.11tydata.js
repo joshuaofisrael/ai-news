@@ -18,6 +18,11 @@ export default {
       const count = (data.collections.posts || []).filter((post) => (post.data.tags || []).includes(data.tag)).length;
       return count < 3 ? "noindex, follow" : undefined;
     },
+    updated(data) {
+      const stories = (data.collections.posts || []).filter((post) => (post.data.tags || []).includes(data.tag));
+      const latest = stories[0];
+      return latest ? latest.data.updated || latest.date : undefined;
+    },
     breadcrumbs(data) {
       return [
         { name: "Home", url: "/" },

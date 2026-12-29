@@ -1084,5 +1084,773 @@
     "height": 720,
     "srcsetWebp": "/images/stories/what-is-a-world-model-640.webp 640w, /images/stories/what-is-a-world-model.webp 1280w",
     "srcsetAvif": "/images/stories/what-is-a-world-model-640.avif 640w, /images/stories/what-is-a-world-model.avif 1280w"
+  },
+  "/images/stories/jensen-huang-nvidia-frontier-ai-model-company-five-open-model-lines-language-exception.webp": {
+    "width": 1280,
+    "height": 720,
+    "srcsetWebp": "/images/stories/jensen-huang-nvidia-frontier-ai-model-company-five-open-model-lines-language-exception-640.webp 640w, /images/stories/jensen-huang-nvidia-frontier-ai-model-company-five-open-model-lines-language-exception.webp 1280w",
+    "srcsetAvif": "/images/stories/jensen-huang-nvidia-frontier-ai-model-company-five-open-model-lines-language-exception-640.avif 640w, /images/stories/jensen-huang-nvidia-frontier-ai-model-company-five-open-model-lines-language-exception.avif 1280w"
+  },
+  "/images/stories/mistral-5-nano-flash-nemochonks-nvidia-nemotron-95b-422b-open-weight-preview-pricing.webp": {
+    "width": 1280,
+    "height": 720,
+    "srcsetWebp": "/images/stories/mistral-5-nano-flash-nemochonks-nvidia-nemotron-95b-422b-open-weight-preview-pricing-640.webp 640w, /images/stories/mistral-5-nano-flash-nemochonks-nvidia-nemotron-95b-422b-open-weight-preview-pricing.webp 1280w",
+    "srcsetAvif": "/images/stories/mistral-5-nano-flash-nemochonks-nvidia-nemotron-95b-422b-open-weight-preview-pricing-640.avif 640w, /images/stories/mistral-5-nano-flash-nemochonks-nvidia-nemotron-95b-422b-open-weight-preview-pricing.avif 1280w"
+  },
+  "/images/stories/nvidia-nemotron-cascade-neurips-2026-best-paper-14b-model-beats-deepseek-r1-livecodebench.webp": {
+    "width": 1280,
+    "height": 720,
+    "srcsetWebp": "/images/stories/nvidia-nemotron-cascade-neurips-2026-best-paper-14b-model-beats-deepseek-r1-livecodebench-640.webp 640w, /images/stories/nvidia-nemotron-cascade-neurips-2026-best-paper-14b-model-beats-deepseek-r1-livecodebench.webp 1280w",
+    "srcsetAvif": "/images/stories/nvidia-nemotron-cascade-neurips-2026-best-paper-14b-model-beats-deepseek-r1-livecodebench-640.avif 640w, /images/stories/nvidia-nemotron-cascade-neurips-2026-best-paper-14b-model-beats-deepseek-r1-livecodebench.avif 1280w"
+  },
+  "/images/stories/nvidia-gtc-dc-nemotron-4-super-early-2027-spacex-orbital-computing-cerebras.webp": {
+    "width": 1280,
+    "height": 720,
+    "srcsetWebp": "/images/stories/nvidia-gtc-dc-nemotron-4-super-early-2027-spacex-orbital-computing-cerebras-640.webp 640w, /images/stories/nvidia-gtc-dc-nemotron-4-super-early-2027-spacex-orbital-computing-cerebras.webp 1280w",
+    "srcsetAvif": "/images/stories/nvidia-gtc-dc-nemotron-4-super-early-2027-spacex-orbital-computing-cerebras-640.avif 640w, /images/stories/nvidia-gtc-dc-nemotron-4-super-early-2027-spacex-orbital-computing-cerebras.avif 1280w"
+  },
+  "/images/stories/trump-says-he-will-sign-chip-export-bill-china-warns-countermeasures.webp": {
+    "width": 1280,
+    "height": 720,
+    "srcsetWebp": "/images/stories/trump-says-he-will-sign-chip-export-bill-china-warns-countermeasures-640.webp 640w, /images/stories/trump-says-he-will-sign-chip-export-bill-china-warns-countermeasures.webp 1280w",
+    "srcsetAvif": "/images/stories/trump-says-he-will-sign-chip-export-bill-china-warns-countermeasures-640.avif 640w, /images/stories/trump-says-he-will-sign-chip-export-bill-china-warns-countermeasures.avif 1280w"
+  },
+  "/images/stories/deepseek-v4-1-flash-1214-parallel-tool-calls-computer-use-terminal-bench-61-1-trails-proprietary.webp": {
+    "width": 1280,
+    "height": 720,
+    "srcsetWebp": "/images/stories/deepseek-v4-1-flash-1214-parallel-tool-calls-computer-use-terminal-bench-61-1-trails-proprietary-640.webp 640w, /images/stories/deepseek-v4-1-flash-1214-parallel-tool-calls-computer-use-terminal-bench-61-1-trails-proprietary.webp 1280w",
+    "srcsetAvif": "/images/stories/deepseek-v4-1-flash-1214-parallel-tool-calls-computer-use-terminal-bench-61-1-trails-proprietary-640.avif 640w, /images/stories/deepseek-v4-1-flash-1214-parallel-tool-calls-computer-use-terminal-bench-61-1-trails-proprietary.avif 1280w"
+  },
+  "/images/stories/minimax-m4-2-74-trillion-parameters-huawei-ascend-shares-jump-47-percent-hong-kong.webp": {
+    "width": 1280,
+    "height": 720,
+    "srcsetWebp": "/images/stories/minimax-m4-2-74-trillion-parameters-huawei-ascend-shares-jump-47-percent-hong-kong-640.webp 640w, /images/stories/minimax-m4-2-74-trillion-parameters-huawei-ascend-shares-jump-47-percent-hong-kong.webp 1280w",
+    "srcsetAvif": "/images/stories/minimax-m4-2-74-trillion-parameters-huawei-ascend-shares-jump-47-percent-hong-kong-640.avif 640w, /images/stories/minimax-m4-2-74-trillion-parameters-huawei-ascend-shares-jump-47-percent-hong-kong.avif 1280w"
+  },
+  "/images/stories/nvidia-anthropic-openshell-claude-managed-agents-self-hosted-sandbox-least-privilege-gtc-dc.webp": {
+    "width": 1280,
+    "height": 720,
+    "srcsetWebp": "/images/stories/nvidia-anthropic-openshell-claude-managed-agents-self-hosted-sandbox-least-privilege-gtc-dc-640.webp 640w, /images/stories/nvidia-anthropic-openshell-claude-managed-agents-self-hosted-sandbox-least-privilege-gtc-dc.webp 1280w",
+    "srcsetAvif": "/images/stories/nvidia-anthropic-openshell-claude-managed-agents-self-hosted-sandbox-least-privilege-gtc-dc-640.avif 640w, /images/stories/nvidia-anthropic-openshell-claude-managed-agents-self-hosted-sandbox-least-privilege-gtc-dc.avif 1280w"
+  },
+  "/images/stories/google-deepmind-gemini-cryptanalysis-safeguards-carbon-neon-prohibited-use-policy-encryption.webp": {
+    "width": 1280,
+    "height": 720,
+    "srcsetWebp": "/images/stories/google-deepmind-gemini-cryptanalysis-safeguards-carbon-neon-prohibited-use-policy-encryption-640.webp 640w, /images/stories/google-deepmind-gemini-cryptanalysis-safeguards-carbon-neon-prohibited-use-policy-encryption.webp 1280w",
+    "srcsetAvif": "/images/stories/google-deepmind-gemini-cryptanalysis-safeguards-carbon-neon-prohibited-use-policy-encryption-640.avif 640w, /images/stories/google-deepmind-gemini-cryptanalysis-safeguards-carbon-neon-prohibited-use-policy-encryption.avif 1280w"
+  },
+  "/images/stories/neel-nanda-resigns-google-deepmind-interpretability-joins-metr-slow-ai-development-chain-of-thought-guardian.webp": {
+    "width": 1280,
+    "height": 720,
+    "srcsetWebp": "/images/stories/neel-nanda-resigns-google-deepmind-interpretability-joins-metr-slow-ai-development-chain-of-thought-guardian-640.webp 640w, /images/stories/neel-nanda-resigns-google-deepmind-interpretability-joins-metr-slow-ai-development-chain-of-thought-guardian.webp 1280w",
+    "srcsetAvif": "/images/stories/neel-nanda-resigns-google-deepmind-interpretability-joins-metr-slow-ai-development-chain-of-thought-guardian-640.avif 640w, /images/stories/neel-nanda-resigns-google-deepmind-interpretability-joins-metr-slow-ai-development-chain-of-thought-guardian.avif 1280w"
+  },
+  "/images/stories/google-gemini-helium-replaces-hydrogen-55-intelligence-index-40-percent-fewer-output-tokens-1-50-7-50-pricing.webp": {
+    "width": 1280,
+    "height": 720,
+    "srcsetWebp": "/images/stories/google-gemini-helium-replaces-hydrogen-55-intelligence-index-40-percent-fewer-output-tokens-1-50-7-50-pricing-640.webp 640w, /images/stories/google-gemini-helium-replaces-hydrogen-55-intelligence-index-40-percent-fewer-output-tokens-1-50-7-50-pricing.webp 1280w",
+    "srcsetAvif": "/images/stories/google-gemini-helium-replaces-hydrogen-55-intelligence-index-40-percent-fewer-output-tokens-1-50-7-50-pricing-640.avif 640w, /images/stories/google-gemini-helium-replaces-hydrogen-55-intelligence-index-40-percent-fewer-output-tokens-1-50-7-50-pricing.avif 1280w"
+  },
+  "/images/stories/openai-perplexity-measure-pace-frontier-ai-metr-blind-spots.webp": {
+    "width": 1280,
+    "height": 720,
+    "srcsetWebp": "/images/stories/openai-perplexity-measure-pace-frontier-ai-metr-blind-spots-640.webp 640w, /images/stories/openai-perplexity-measure-pace-frontier-ai-metr-blind-spots.webp 1280w",
+    "srcsetAvif": "/images/stories/openai-perplexity-measure-pace-frontier-ai-metr-blind-spots-640.avif 640w, /images/stories/openai-perplexity-measure-pace-frontier-ai-metr-blind-spots.avif 1280w"
+  },
+  "/images/stories/200-cryptographers-letter-anthropic-openai-restore-cryptanalysis-access-hellman-rijmen-daemen.webp": {
+    "width": 1280,
+    "height": 720,
+    "srcsetWebp": "/images/stories/200-cryptographers-letter-anthropic-openai-restore-cryptanalysis-access-hellman-rijmen-daemen-640.webp 640w, /images/stories/200-cryptographers-letter-anthropic-openai-restore-cryptanalysis-access-hellman-rijmen-daemen.webp 1280w",
+    "srcsetAvif": "/images/stories/200-cryptographers-letter-anthropic-openai-restore-cryptanalysis-access-hellman-rijmen-daemen-640.avif 640w, /images/stories/200-cryptographers-letter-anthropic-openai-restore-cryptanalysis-access-hellman-rijmen-daemen.avif 1280w"
+  },
+  "/images/stories/openai-anthropic-joint-statement-cryptography-weaknesses-always-existed-nist-post-quantum-h1-2027-migration.webp": {
+    "width": 1280,
+    "height": 720,
+    "srcsetWebp": "/images/stories/openai-anthropic-joint-statement-cryptography-weaknesses-always-existed-nist-post-quantum-h1-2027-migration-640.webp 640w, /images/stories/openai-anthropic-joint-statement-cryptography-weaknesses-always-existed-nist-post-quantum-h1-2027-migration.webp 1280w",
+    "srcsetAvif": "/images/stories/openai-anthropic-joint-statement-cryptography-weaknesses-always-existed-nist-post-quantum-h1-2027-migration-640.avif 640w, /images/stories/openai-anthropic-joint-statement-cryptography-weaknesses-always-existed-nist-post-quantum-h1-2027-migration.avif 1280w"
+  },
+  "/images/stories/google-antigravity-desktop-app-30-languages-os-language-detection.webp": {
+    "width": 1280,
+    "height": 720,
+    "srcsetWebp": "/images/stories/google-antigravity-desktop-app-30-languages-os-language-detection-640.webp 640w, /images/stories/google-antigravity-desktop-app-30-languages-os-language-detection.webp 1280w",
+    "srcsetAvif": "/images/stories/google-antigravity-desktop-app-30-languages-os-language-detection-640.avif 640w, /images/stories/google-antigravity-desktop-app-30-languages-os-language-detection.avif 1280w"
+  },
+  "/images/stories/anthropic-blocks-claude-pretraining-research-next-opus-exempts-own-labs.webp": {
+    "width": 1280,
+    "height": 720,
+    "srcsetWebp": "/images/stories/anthropic-blocks-claude-pretraining-research-next-opus-exempts-own-labs-640.webp 640w, /images/stories/anthropic-blocks-claude-pretraining-research-next-opus-exempts-own-labs.webp 1280w",
+    "srcsetAvif": "/images/stories/anthropic-blocks-claude-pretraining-research-next-opus-exempts-own-labs-640.avif 640w, /images/stories/anthropic-blocks-claude-pretraining-research-next-opus-exempts-own-labs.avif 1280w"
+  },
+  "/images/stories/texas-sb-594-ai-not-a-person-product-liability-deployer-responsible-paxton.webp": {
+    "width": 1280,
+    "height": 720,
+    "srcsetWebp": "/images/stories/texas-sb-594-ai-not-a-person-product-liability-deployer-responsible-paxton-640.webp 640w, /images/stories/texas-sb-594-ai-not-a-person-product-liability-deployer-responsible-paxton.webp 1280w",
+    "srcsetAvif": "/images/stories/texas-sb-594-ai-not-a-person-product-liability-deployer-responsible-paxton-640.avif 640w, /images/stories/texas-sb-594-ai-not-a-person-product-liability-deployer-responsible-paxton.avif 1280w"
+  },
+  "/images/stories/sam-altman-calls-for-new-federal-agency-regulate-most-capable-ai-capability-limits.webp": {
+    "width": 1280,
+    "height": 720,
+    "srcsetWebp": "/images/stories/sam-altman-calls-for-new-federal-agency-regulate-most-capable-ai-capability-limits-640.webp 640w, /images/stories/sam-altman-calls-for-new-federal-agency-regulate-most-capable-ai-capability-limits.webp 1280w",
+    "srcsetAvif": "/images/stories/sam-altman-calls-for-new-federal-agency-regulate-most-capable-ai-capability-limits-640.avif 640w, /images/stories/sam-altman-calls-for-new-federal-agency-regulate-most-capable-ai-capability-limits.avif 1280w"
+  },
+  "/images/stories/sec-comment-letter-anthropic-super-intelligence-ipo-prospectus-executive-order-14434.webp": {
+    "width": 1280,
+    "height": 720,
+    "srcsetWebp": "/images/stories/sec-comment-letter-anthropic-super-intelligence-ipo-prospectus-executive-order-14434-640.webp 640w, /images/stories/sec-comment-letter-anthropic-super-intelligence-ipo-prospectus-executive-order-14434.webp 1280w",
+    "srcsetAvif": "/images/stories/sec-comment-letter-anthropic-super-intelligence-ipo-prospectus-executive-order-14434-640.avif 640w, /images/stories/sec-comment-letter-anthropic-super-intelligence-ipo-prospectus-executive-order-14434.avif 1280w"
+  },
+  "/images/stories/uk-fca-warns-consumers-not-share-bank-logins-ai-agents-hsbc.webp": {
+    "width": 1280,
+    "height": 720,
+    "srcsetWebp": "/images/stories/uk-fca-warns-consumers-not-share-bank-logins-ai-agents-hsbc-640.webp 640w, /images/stories/uk-fca-warns-consumers-not-share-bank-logins-ai-agents-hsbc.webp 1280w",
+    "srcsetAvif": "/images/stories/uk-fca-warns-consumers-not-share-bank-logins-ai-agents-hsbc-640.avif 640w, /images/stories/uk-fca-warns-consumers-not-share-bank-logins-ai-agents-hsbc.avif 1280w"
+  },
+  "/images/stories/cohere-transcribe-2-ranks-second-open-weights-speech-to-text-artificial-analysis-wer-2-29.webp": {
+    "width": 1280,
+    "height": 720,
+    "srcsetWebp": "/images/stories/cohere-transcribe-2-ranks-second-open-weights-speech-to-text-artificial-analysis-wer-2-29-640.webp 640w, /images/stories/cohere-transcribe-2-ranks-second-open-weights-speech-to-text-artificial-analysis-wer-2-29.webp 1280w",
+    "srcsetAvif": "/images/stories/cohere-transcribe-2-ranks-second-open-weights-speech-to-text-artificial-analysis-wer-2-29-640.avif 640w, /images/stories/cohere-transcribe-2-ranks-second-open-weights-speech-to-text-artificial-analysis-wer-2-29.avif 1280w"
+  },
+  "/images/stories/china-draft-artificial-intelligence-law-first-reading-npc-standing-committee-six-chapters-81-articles.webp": {
+    "width": 1280,
+    "height": 720,
+    "srcsetWebp": "/images/stories/china-draft-artificial-intelligence-law-first-reading-npc-standing-committee-six-chapters-81-articles-640.webp 640w, /images/stories/china-draft-artificial-intelligence-law-first-reading-npc-standing-committee-six-chapters-81-articles.webp 1280w",
+    "srcsetAvif": "/images/stories/china-draft-artificial-intelligence-law-first-reading-npc-standing-committee-six-chapters-81-articles-640.avif 640w, /images/stories/china-draft-artificial-intelligence-law-first-reading-npc-standing-committee-six-chapters-81-articles.avif 1280w"
+  },
+  "/images/stories/perplexity-trains-internal-teammate-own-product-changelog-slack-google-doc.webp": {
+    "width": 1280,
+    "height": 720,
+    "srcsetWebp": "/images/stories/perplexity-trains-internal-teammate-own-product-changelog-slack-google-doc-640.webp 640w, /images/stories/perplexity-trains-internal-teammate-own-product-changelog-slack-google-doc.webp 1280w",
+    "srcsetAvif": "/images/stories/perplexity-trains-internal-teammate-own-product-changelog-slack-google-doc-640.avif 640w, /images/stories/perplexity-trains-internal-teammate-own-product-changelog-slack-google-doc.avif 1280w"
+  },
+  "/images/stories/elon-musk-grok-bot-usage-limits-break-even-training-on-mistakes-spacex-qa.webp": {
+    "width": 1280,
+    "height": 720,
+    "srcsetWebp": "/images/stories/elon-musk-grok-bot-usage-limits-break-even-training-on-mistakes-spacex-qa-640.webp 640w, /images/stories/elon-musk-grok-bot-usage-limits-break-even-training-on-mistakes-spacex-qa.webp 1280w",
+    "srcsetAvif": "/images/stories/elon-musk-grok-bot-usage-limits-break-even-training-on-mistakes-spacex-qa-640.avif 640w, /images/stories/elon-musk-grok-bot-usage-limits-break-even-training-on-mistakes-spacex-qa.avif 1280w"
+  },
+  "/images/stories/anthropic-institute-agent-hours-500-fold-43000-agents-5300-employees-99-percent-messages-team-scaling-factor.webp": {
+    "width": 1280,
+    "height": 720,
+    "srcsetWebp": "/images/stories/anthropic-institute-agent-hours-500-fold-43000-agents-5300-employees-99-percent-messages-team-scaling-factor-640.webp 640w, /images/stories/anthropic-institute-agent-hours-500-fold-43000-agents-5300-employees-99-percent-messages-team-scaling-factor.webp 1280w",
+    "srcsetAvif": "/images/stories/anthropic-institute-agent-hours-500-fold-43000-agents-5300-employees-99-percent-messages-team-scaling-factor-640.avif 640w, /images/stories/anthropic-institute-agent-hours-500-fold-43000-agents-5300-employees-99-percent-messages-team-scaling-factor.avif 1280w"
+  },
+  "/images/stories/cma-interim-measures-meta-whatsapp-rival-ai-agents-muse-five-percent-turnover-penalty.webp": {
+    "width": 1280,
+    "height": 720,
+    "srcsetWebp": "/images/stories/cma-interim-measures-meta-whatsapp-rival-ai-agents-muse-five-percent-turnover-penalty-640.webp 640w, /images/stories/cma-interim-measures-meta-whatsapp-rival-ai-agents-muse-five-percent-turnover-penalty.webp 1280w",
+    "srcsetAvif": "/images/stories/cma-interim-measures-meta-whatsapp-rival-ai-agents-muse-five-percent-turnover-penalty-640.avif 640w, /images/stories/cma-interim-measures-meta-whatsapp-rival-ai-agents-muse-five-percent-turnover-penalty.avif 1280w"
+  },
+  "/images/stories/claude-duet-leaves-research-preview-150-countries-asks-a-third-less-often-no-waitlist.webp": {
+    "width": 1280,
+    "height": 720,
+    "srcsetWebp": "/images/stories/claude-duet-leaves-research-preview-150-countries-asks-a-third-less-often-no-waitlist-640.webp 640w, /images/stories/claude-duet-leaves-research-preview-150-countries-asks-a-third-less-often-no-waitlist.webp 1280w",
+    "srcsetAvif": "/images/stories/claude-duet-leaves-research-preview-150-countries-asks-a-third-less-often-no-waitlist-640.avif 640w, /images/stories/claude-duet-leaves-research-preview-150-countries-asks-a-third-less-often-no-waitlist.avif 1280w"
+  },
+  "/images/stories/openai-dots-chatgpt-plus-worldwide-eu-uk-switzerland-proactive-assistant-app-redesign.webp": {
+    "width": 1280,
+    "height": 720,
+    "srcsetWebp": "/images/stories/openai-dots-chatgpt-plus-worldwide-eu-uk-switzerland-proactive-assistant-app-redesign-640.webp 640w, /images/stories/openai-dots-chatgpt-plus-worldwide-eu-uk-switzerland-proactive-assistant-app-redesign.webp 1280w",
+    "srcsetAvif": "/images/stories/openai-dots-chatgpt-plus-worldwide-eu-uk-switzerland-proactive-assistant-app-redesign-640.avif 640w, /images/stories/openai-dots-chatgpt-plus-worldwide-eu-uk-switzerland-proactive-assistant-app-redesign.avif 1280w"
+  },
+  "/images/stories/gemini-transcribe-1-transcribe-live-1-launch-8-hours-audio-1000-custom-terms-voice-arena-first.webp": {
+    "width": 1280,
+    "height": 720,
+    "srcsetWebp": "/images/stories/gemini-transcribe-1-transcribe-live-1-launch-8-hours-audio-1000-custom-terms-voice-arena-first-640.webp 640w, /images/stories/gemini-transcribe-1-transcribe-live-1-launch-8-hours-audio-1000-custom-terms-voice-arena-first.webp 1280w",
+    "srcsetAvif": "/images/stories/gemini-transcribe-1-transcribe-live-1-launch-8-hours-audio-1000-custom-terms-voice-arena-first-640.avif 640w, /images/stories/gemini-transcribe-1-transcribe-live-1-launch-8-hours-audio-1000-custom-terms-voice-arena-first.avif 1280w"
+  },
+  "/images/stories/ant-group-inclusionai-ling-3-3-flash-560b-mit-open-weights-artificial-analysis-41.webp": {
+    "width": 1280,
+    "height": 720,
+    "srcsetWebp": "/images/stories/ant-group-inclusionai-ling-3-3-flash-560b-mit-open-weights-artificial-analysis-41-640.webp 640w, /images/stories/ant-group-inclusionai-ling-3-3-flash-560b-mit-open-weights-artificial-analysis-41.webp 1280w",
+    "srcsetAvif": "/images/stories/ant-group-inclusionai-ling-3-3-flash-560b-mit-open-weights-artificial-analysis-41-640.avif 640w, /images/stories/ant-group-inclusionai-ling-3-3-flash-560b-mit-open-weights-artificial-analysis-41.avif 1280w"
+  },
+  "/images/stories/mistral-vibe-harness-update-nano-42-flash-47-coding-agent-index.webp": {
+    "width": 1280,
+    "height": 720,
+    "srcsetWebp": "/images/stories/mistral-vibe-harness-update-nano-42-flash-47-coding-agent-index-640.webp 640w, /images/stories/mistral-vibe-harness-update-nano-42-flash-47-coding-agent-index.webp 1280w",
+    "srcsetAvif": "/images/stories/mistral-vibe-harness-update-nano-42-flash-47-coding-agent-index-640.avif 640w, /images/stories/mistral-vibe-harness-update-nano-42-flash-47-coding-agent-index.avif 1280w"
+  },
+  "/images/stories/zai-releases-glm-5-4-open-weights-loop-transformer-license-1-billion-security-review.webp": {
+    "width": 1280,
+    "height": 720,
+    "srcsetWebp": "/images/stories/zai-releases-glm-5-4-open-weights-loop-transformer-license-1-billion-security-review-640.webp 640w, /images/stories/zai-releases-glm-5-4-open-weights-loop-transformer-license-1-billion-security-review.webp 1280w",
+    "srcsetAvif": "/images/stories/zai-releases-glm-5-4-open-weights-loop-transformer-license-1-billion-security-review-640.avif 640w, /images/stories/zai-releases-glm-5-4-open-weights-loop-transformer-license-1-billion-security-review.avif 1280w"
+  },
+  "/images/stories/alibaba-qwen4-35b-a3b-open-weights-apache-2-0-1m-context-single-gpu.webp": {
+    "width": 1280,
+    "height": 720,
+    "srcsetWebp": "/images/stories/alibaba-qwen4-35b-a3b-open-weights-apache-2-0-1m-context-single-gpu-640.webp 640w, /images/stories/alibaba-qwen4-35b-a3b-open-weights-apache-2-0-1m-context-single-gpu.webp 1280w",
+    "srcsetAvif": "/images/stories/alibaba-qwen4-35b-a3b-open-weights-apache-2-0-1m-context-single-gpu-640.avif 640w, /images/stories/alibaba-qwen4-35b-a3b-open-weights-apache-2-0-1m-context-single-gpu.avif 1280w"
+  },
+  "/images/stories/ai-powered-hack-more-than-50-chinese-payment-firms-settlement-accounts-caixin.webp": {
+    "width": 1280,
+    "height": 720,
+    "srcsetWebp": "/images/stories/ai-powered-hack-more-than-50-chinese-payment-firms-settlement-accounts-caixin-640.webp 640w, /images/stories/ai-powered-hack-more-than-50-chinese-payment-firms-settlement-accounts-caixin.webp 1280w",
+    "srcsetAvif": "/images/stories/ai-powered-hack-more-than-50-chinese-payment-firms-settlement-accounts-caixin-640.avif 640w, /images/stories/ai-powered-hack-more-than-50-chinese-payment-firms-settlement-accounts-caixin.avif 1280w"
+  },
+  "/images/stories/bessent-h200-china-policy-unchanged-paucity-of-orders-nvidia-stopped-shipping.webp": {
+    "width": 1280,
+    "height": 720,
+    "srcsetWebp": "/images/stories/bessent-h200-china-policy-unchanged-paucity-of-orders-nvidia-stopped-shipping-640.webp 640w, /images/stories/bessent-h200-china-policy-unchanged-paucity-of-orders-nvidia-stopped-shipping.webp 1280w",
+    "srcsetAvif": "/images/stories/bessent-h200-china-policy-unchanged-paucity-of-orders-nvidia-stopped-shipping-640.avif 640w, /images/stories/bessent-h200-china-policy-unchanged-paucity-of-orders-nvidia-stopped-shipping.avif 1280w"
+  },
+  "/images/stories/trump-xi-agree-humans-must-stay-in-military-ai-decisions-bessent.webp": {
+    "width": 1280,
+    "height": 720,
+    "srcsetWebp": "/images/stories/trump-xi-agree-humans-must-stay-in-military-ai-decisions-bessent-640.webp 640w, /images/stories/trump-xi-agree-humans-must-stay-in-military-ai-decisions-bessent.webp 1280w",
+    "srcsetAvif": "/images/stories/trump-xi-agree-humans-must-stay-in-military-ai-decisions-bessent-640.avif 640w, /images/stories/trump-xi-agree-humans-must-stay-in-military-ai-decisions-bessent.avif 1280w"
+  },
+  "/images/stories/anthropic-shares-pretraining-loss-curve-kaplan-claude-models-under-1e26-flops-pacing-frontier.webp": {
+    "width": 1280,
+    "height": 720,
+    "srcsetWebp": "/images/stories/anthropic-shares-pretraining-loss-curve-kaplan-claude-models-under-1e26-flops-pacing-frontier-640.webp 640w, /images/stories/anthropic-shares-pretraining-loss-curve-kaplan-claude-models-under-1e26-flops-pacing-frontier.webp 1280w",
+    "srcsetAvif": "/images/stories/anthropic-shares-pretraining-loss-curve-kaplan-claude-models-under-1e26-flops-pacing-frontier-640.avif 640w, /images/stories/anthropic-shares-pretraining-loss-curve-kaplan-claude-models-under-1e26-flops-pacing-frontier.avif 1280w"
+  },
+  "/images/stories/perplexity-ceo-gpt-6-3-astra-200-billion-tokens-2-5x-opus-5-5-model-selector-picks.webp": {
+    "width": 1280,
+    "height": 720,
+    "srcsetWebp": "/images/stories/perplexity-ceo-gpt-6-3-astra-200-billion-tokens-2-5x-opus-5-5-model-selector-picks-640.webp 640w, /images/stories/perplexity-ceo-gpt-6-3-astra-200-billion-tokens-2-5x-opus-5-5-model-selector-picks.webp 1280w",
+    "srcsetAvif": "/images/stories/perplexity-ceo-gpt-6-3-astra-200-billion-tokens-2-5x-opus-5-5-model-selector-picks-640.avif 640w, /images/stories/perplexity-ceo-gpt-6-3-astra-200-billion-tokens-2-5x-opus-5-5-model-selector-picks.avif 1280w"
+  },
+  "/images/stories/anthropic-pretraining-data-misalignment-filter-high-risk-data-250-poisoned-documents-1-in-150000-rollouts.webp": {
+    "width": 1280,
+    "height": 720,
+    "srcsetWebp": "/images/stories/anthropic-pretraining-data-misalignment-filter-high-risk-data-250-poisoned-documents-1-in-150000-rollouts-640.webp 640w, /images/stories/anthropic-pretraining-data-misalignment-filter-high-risk-data-250-poisoned-documents-1-in-150000-rollouts.webp 1280w",
+    "srcsetAvif": "/images/stories/anthropic-pretraining-data-misalignment-filter-high-risk-data-250-poisoned-documents-1-in-150000-rollouts-640.avif 640w, /images/stories/anthropic-pretraining-data-misalignment-filter-high-risk-data-250-poisoned-documents-1-in-150000-rollouts.avif 1280w"
+  },
+  "/images/stories/gemini-titanium-cyber-model-fairwind-beacon-140-chromium-vulnerabilities-100-zero-days-48-hours-6-30-dollars.webp": {
+    "width": 1280,
+    "height": 720,
+    "srcsetWebp": "/images/stories/gemini-titanium-cyber-model-fairwind-beacon-140-chromium-vulnerabilities-100-zero-days-48-hours-6-30-dollars-640.webp 640w, /images/stories/gemini-titanium-cyber-model-fairwind-beacon-140-chromium-vulnerabilities-100-zero-days-48-hours-6-30-dollars.webp 1280w",
+    "srcsetAvif": "/images/stories/gemini-titanium-cyber-model-fairwind-beacon-140-chromium-vulnerabilities-100-zero-days-48-hours-6-30-dollars-640.avif 640w, /images/stories/gemini-titanium-cyber-model-fairwind-beacon-140-chromium-vulnerabilities-100-zero-days-48-hours-6-30-dollars.avif 1280w"
+  },
+  "/images/stories/openai-gpt-6-cyber-dynamic-weird-machine-programming-nginx-http2-exploit-every-trial-revise-cvss.webp": {
+    "width": 1280,
+    "height": 720,
+    "srcsetWebp": "/images/stories/openai-gpt-6-cyber-dynamic-weird-machine-programming-nginx-http2-exploit-every-trial-revise-cvss-640.webp 640w, /images/stories/openai-gpt-6-cyber-dynamic-weird-machine-programming-nginx-http2-exploit-every-trial-revise-cvss.webp 1280w",
+    "srcsetAvif": "/images/stories/openai-gpt-6-cyber-dynamic-weird-machine-programming-nginx-http2-exploit-every-trial-revise-cvss-640.avif 640w, /images/stories/openai-gpt-6-cyber-dynamic-weird-machine-programming-nginx-http2-exploit-every-trial-revise-cvss.avif 1280w"
+  },
+  "/images/stories/openai-gpt-6-2-cyber-aws-bedrock-25-million-credits-daybreak-forward-deployed-engineers.webp": {
+    "width": 1280,
+    "height": 720,
+    "srcsetWebp": "/images/stories/openai-gpt-6-2-cyber-aws-bedrock-25-million-credits-daybreak-forward-deployed-engineers-640.webp 640w, /images/stories/openai-gpt-6-2-cyber-aws-bedrock-25-million-credits-daybreak-forward-deployed-engineers.webp 1280w",
+    "srcsetAvif": "/images/stories/openai-gpt-6-2-cyber-aws-bedrock-25-million-credits-daybreak-forward-deployed-engineers-640.avif 640w, /images/stories/openai-gpt-6-2-cyber-aws-bedrock-25-million-credits-daybreak-forward-deployed-engineers.avif 1280w"
+  },
+  "/images/stories/openai-cisco-shirudo-open-source-linux-runtime-ai-agents-ebpf-shields-block-exploits.webp": {
+    "width": 1280,
+    "height": 720,
+    "srcsetWebp": "/images/stories/openai-cisco-shirudo-open-source-linux-runtime-ai-agents-ebpf-shields-block-exploits-640.webp 640w, /images/stories/openai-cisco-shirudo-open-source-linux-runtime-ai-agents-ebpf-shields-block-exploits.webp 1280w",
+    "srcsetAvif": "/images/stories/openai-cisco-shirudo-open-source-linux-runtime-ai-agents-ebpf-shields-block-exploits-640.avif 640w, /images/stories/openai-cisco-shirudo-open-source-linux-runtime-ai-agents-ebpf-shields-block-exploits.avif 1280w"
+  },
+  "/images/stories/deepseek-search-api-image-search-text-to-image-region-crop-same-price.webp": {
+    "width": 1280,
+    "height": 720,
+    "srcsetWebp": "/images/stories/deepseek-search-api-image-search-text-to-image-region-crop-same-price-640.webp 640w, /images/stories/deepseek-search-api-image-search-text-to-image-region-crop-same-price.webp 1280w",
+    "srcsetAvif": "/images/stories/deepseek-search-api-image-search-text-to-image-region-crop-same-price-640.avif 640w, /images/stories/deepseek-search-api-image-search-text-to-image-region-crop-same-price.avif 1280w"
+  },
+  "/images/stories/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-at-same-api-prices.webp": {
+    "width": 1280,
+    "height": 720,
+    "srcsetWebp": "/images/stories/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-at-same-api-prices-640.webp 640w, /images/stories/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-at-same-api-prices.webp 1280w",
+    "srcsetAvif": "/images/stories/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-at-same-api-prices-640.avif 640w, /images/stories/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-at-same-api-prices.avif 1280w"
+  },
+  "/images/stories/gemini-decision-2-zero-output-token-price-120-170-ms-256k-context-ties-top-artificial-analysis-decision-index.webp": {
+    "width": 1280,
+    "height": 720,
+    "srcsetWebp": "/images/stories/gemini-decision-2-zero-output-token-price-120-170-ms-256k-context-ties-top-artificial-analysis-decision-index-640.webp 640w, /images/stories/gemini-decision-2-zero-output-token-price-120-170-ms-256k-context-ties-top-artificial-analysis-decision-index.webp 1280w",
+    "srcsetAvif": "/images/stories/gemini-decision-2-zero-output-token-price-120-170-ms-256k-context-ties-top-artificial-analysis-decision-index-640.avif 640w, /images/stories/gemini-decision-2-zero-output-token-price-120-170-ms-256k-context-ties-top-artificial-analysis-decision-index.avif 1280w"
+  },
+  "/images/stories/google-logan-kilpatrick-triple-gemini-decisions-api-rate-limits-gemini-decision-1.webp": {
+    "width": 1280,
+    "height": 720,
+    "srcsetWebp": "/images/stories/google-logan-kilpatrick-triple-gemini-decisions-api-rate-limits-gemini-decision-1-640.webp 640w, /images/stories/google-logan-kilpatrick-triple-gemini-decisions-api-rate-limits-gemini-decision-1.webp 1280w",
+    "srcsetAvif": "/images/stories/google-logan-kilpatrick-triple-gemini-decisions-api-rate-limits-gemini-decision-1-640.avif 640w, /images/stories/google-logan-kilpatrick-triple-gemini-decisions-api-rate-limits-gemini-decision-1.avif 1280w"
+  },
+  "/images/stories/tencent-dfly2-open-source-speculative-decoder-deepseek-v4-1-flash-81-percent-throughput.webp": {
+    "width": 1280,
+    "height": 720,
+    "srcsetWebp": "/images/stories/tencent-dfly2-open-source-speculative-decoder-deepseek-v4-1-flash-81-percent-throughput-640.webp 640w, /images/stories/tencent-dfly2-open-source-speculative-decoder-deepseek-v4-1-flash-81-percent-throughput.webp 1280w",
+    "srcsetAvif": "/images/stories/tencent-dfly2-open-source-speculative-decoder-deepseek-v4-1-flash-81-percent-throughput-640.avif 640w, /images/stories/tencent-dfly2-open-source-speculative-decoder-deepseek-v4-1-flash-81-percent-throughput.avif 1280w"
+  },
+  "/images/stories/openai-gpt-live-1-1-voice-api-standby-price-cut-accents.webp": {
+    "width": 1280,
+    "height": 720,
+    "srcsetWebp": "/images/stories/openai-gpt-live-1-1-voice-api-standby-price-cut-accents-640.webp 640w, /images/stories/openai-gpt-live-1-1-voice-api-standby-price-cut-accents.webp 1280w",
+    "srcsetAvif": "/images/stories/openai-gpt-live-1-1-voice-api-standby-price-cut-accents-640.avif 640w, /images/stories/openai-gpt-live-1-1-voice-api-standby-price-cut-accents.avif 1280w"
+  },
+  "/images/stories/genie-4-gemini-api-developers-build-playable-worlds-720p-native-audio.webp": {
+    "width": 1280,
+    "height": 720,
+    "srcsetWebp": "/images/stories/genie-4-gemini-api-developers-build-playable-worlds-720p-native-audio-640.webp 640w, /images/stories/genie-4-gemini-api-developers-build-playable-worlds-720p-native-audio.webp 1280w",
+    "srcsetAvif": "/images/stories/genie-4-gemini-api-developers-build-playable-worlds-720p-native-audio-640.avif 640w, /images/stories/genie-4-gemini-api-developers-build-playable-worlds-720p-native-audio.avif 1280w"
+  },
+  "/images/stories/perplexity-orchestrator-api-8-59-trillion-tokens-18-days-teammates-1-million-automations-ceo-figures.webp": {
+    "width": 1280,
+    "height": 720,
+    "srcsetWebp": "/images/stories/perplexity-orchestrator-api-8-59-trillion-tokens-18-days-teammates-1-million-automations-ceo-figures-640.webp 640w, /images/stories/perplexity-orchestrator-api-8-59-trillion-tokens-18-days-teammates-1-million-automations-ceo-figures.webp 1280w",
+    "srcsetAvif": "/images/stories/perplexity-orchestrator-api-8-59-trillion-tokens-18-days-teammates-1-million-automations-ceo-figures-640.avif 640w, /images/stories/perplexity-orchestrator-api-8-59-trillion-tokens-18-days-teammates-1-million-automations-ceo-figures.avif 1280w"
+  },
+  "/images/stories/sundar-pichai-gemini-4-neon-day-1-usage-record-paid-apis-antigravity-tokens-up-82-percent.webp": {
+    "width": 1280,
+    "height": 720,
+    "srcsetWebp": "/images/stories/sundar-pichai-gemini-4-neon-day-1-usage-record-paid-apis-antigravity-tokens-up-82-percent-640.webp 640w, /images/stories/sundar-pichai-gemini-4-neon-day-1-usage-record-paid-apis-antigravity-tokens-up-82-percent.webp 1280w",
+    "srcsetAvif": "/images/stories/sundar-pichai-gemini-4-neon-day-1-usage-record-paid-apis-antigravity-tokens-up-82-percent-640.avif 640w, /images/stories/sundar-pichai-gemini-4-neon-day-1-usage-record-paid-apis-antigravity-tokens-up-82-percent.avif 1280w"
+  },
+  "/images/stories/ftc-google-1-billion-coppa-gemini-on-by-default-under-13-search-web-mode-schools-family-link.webp": {
+    "width": 1280,
+    "height": 720,
+    "srcsetWebp": "/images/stories/ftc-google-1-billion-coppa-gemini-on-by-default-under-13-search-web-mode-schools-family-link-640.webp 640w, /images/stories/ftc-google-1-billion-coppa-gemini-on-by-default-under-13-search-web-mode-schools-family-link.webp 1280w",
+    "srcsetAvif": "/images/stories/ftc-google-1-billion-coppa-gemini-on-by-default-under-13-search-web-mode-schools-family-link-640.avif 640w, /images/stories/ftc-google-1-billion-coppa-gemini-on-by-default-under-13-search-web-mode-schools-family-link.avif 1280w"
+  },
+  "/images/stories/github-copilot-fusion-tops-artificial-analysis-coding-agent-index-60-gemini-4-neon-cost-per-task.webp": {
+    "width": 1280,
+    "height": 720,
+    "srcsetWebp": "/images/stories/github-copilot-fusion-tops-artificial-analysis-coding-agent-index-60-gemini-4-neon-cost-per-task-640.webp 640w, /images/stories/github-copilot-fusion-tops-artificial-analysis-coding-agent-index-60-gemini-4-neon-cost-per-task.webp 1280w",
+    "srcsetAvif": "/images/stories/github-copilot-fusion-tops-artificial-analysis-coding-agent-index-60-gemini-4-neon-cost-per-task-640.avif 640w, /images/stories/github-copilot-fusion-tops-artificial-analysis-coding-agent-index-60-gemini-4-neon-cost-per-task.avif 1280w"
+  },
+  "/images/stories/mistral-voxtral-five-models-top-40-artificial-analysis-transcription-accuracy.webp": {
+    "width": 1280,
+    "height": 720,
+    "srcsetWebp": "/images/stories/mistral-voxtral-five-models-top-40-artificial-analysis-transcription-accuracy-640.webp 640w, /images/stories/mistral-voxtral-five-models-top-40-artificial-analysis-transcription-accuracy.webp 1280w",
+    "srcsetAvif": "/images/stories/mistral-voxtral-five-models-top-40-artificial-analysis-transcription-accuracy-640.avif 640w, /images/stories/mistral-voxtral-five-models-top-40-artificial-analysis-transcription-accuracy.avif 1280w"
+  },
+  "/images/stories/openai-gpt-6-2-astra-cryo-em-cryoanalysisbench-100-tasks-ligo-biosciences-80-percent-backbone.webp": {
+    "width": 1280,
+    "height": 720,
+    "srcsetWebp": "/images/stories/openai-gpt-6-2-astra-cryo-em-cryoanalysisbench-100-tasks-ligo-biosciences-80-percent-backbone-640.webp 640w, /images/stories/openai-gpt-6-2-astra-cryo-em-cryoanalysisbench-100-tasks-ligo-biosciences-80-percent-backbone.webp 1280w",
+    "srcsetAvif": "/images/stories/openai-gpt-6-2-astra-cryo-em-cryoanalysisbench-100-tasks-ligo-biosciences-80-percent-backbone-640.avif 640w, /images/stories/openai-gpt-6-2-astra-cryo-em-cryoanalysisbench-100-tasks-ligo-biosciences-80-percent-backbone.avif 1280w"
+  },
+  "/images/stories/mistral-clipstral-1-2b-open-weight-multimodal-embedding-model-image-video-retrieval-80-2.webp": {
+    "width": 1280,
+    "height": 720,
+    "srcsetWebp": "/images/stories/mistral-clipstral-1-2b-open-weight-multimodal-embedding-model-image-video-retrieval-80-2-640.webp 640w, /images/stories/mistral-clipstral-1-2b-open-weight-multimodal-embedding-model-image-video-retrieval-80-2.webp 1280w",
+    "srcsetAvif": "/images/stories/mistral-clipstral-1-2b-open-weight-multimodal-embedding-model-image-video-retrieval-80-2-640.avif 640w, /images/stories/mistral-clipstral-1-2b-open-weight-multimodal-embedding-model-image-video-retrieval-80-2.avif 1280w"
+  },
+  "/images/stories/anthropic-900-billion-spending-commitment-wall-street-expects-junk-debt-rating-wsj.webp": {
+    "width": 1280,
+    "height": 720,
+    "srcsetWebp": "/images/stories/anthropic-900-billion-spending-commitment-wall-street-expects-junk-debt-rating-wsj-640.webp 640w, /images/stories/anthropic-900-billion-spending-commitment-wall-street-expects-junk-debt-rating-wsj.webp 1280w",
+    "srcsetAvif": "/images/stories/anthropic-900-billion-spending-commitment-wall-street-expects-junk-debt-rating-wsj-640.avif 640w, /images/stories/anthropic-900-billion-spending-commitment-wall-street-expects-junk-debt-rating-wsj.avif 1280w"
+  },
+  "/images/stories/anthropic-ipo-investors-push-back-valuation.webp": {
+    "width": 1280,
+    "height": 720,
+    "srcsetWebp": "/images/stories/anthropic-ipo-investors-push-back-valuation-640.webp 640w, /images/stories/anthropic-ipo-investors-push-back-valuation.webp 1280w",
+    "srcsetAvif": "/images/stories/anthropic-ipo-investors-push-back-valuation-640.avif 640w, /images/stories/anthropic-ipo-investors-push-back-valuation.avif 1280w"
+  },
+  "/images/stories/anthropic-claude-conjectures-molecular-biology-catalog-100-million-grants-fridge-enzyme-amodei.webp": {
+    "width": 1280,
+    "height": 720,
+    "srcsetWebp": "/images/stories/anthropic-claude-conjectures-molecular-biology-catalog-100-million-grants-fridge-enzyme-amodei-640.webp 640w, /images/stories/anthropic-claude-conjectures-molecular-biology-catalog-100-million-grants-fridge-enzyme-amodei.webp 1280w",
+    "srcsetAvif": "/images/stories/anthropic-claude-conjectures-molecular-biology-catalog-100-million-grants-fridge-enzyme-amodei-640.avif 640w, /images/stories/anthropic-claude-conjectures-molecular-biology-catalog-100-million-grants-fridge-enzyme-amodei.avif 1280w"
+  },
+  "/images/stories/openai-birch-swinnerton-dyer-rank-conjecture-claim-noam-brown-millennium-problems.webp": {
+    "width": 1280,
+    "height": 720,
+    "srcsetWebp": "/images/stories/openai-birch-swinnerton-dyer-rank-conjecture-claim-noam-brown-millennium-problems-640.webp 640w, /images/stories/openai-birch-swinnerton-dyer-rank-conjecture-claim-noam-brown-millennium-problems.webp 1280w",
+    "srcsetAvif": "/images/stories/openai-birch-swinnerton-dyer-rank-conjecture-claim-noam-brown-millennium-problems-640.avif 640w, /images/stories/openai-birch-swinnerton-dyer-rank-conjecture-claim-noam-brown-millennium-problems.avif 1280w"
+  },
+  "/images/stories/openai-upgrades-chatgpt-for-financial-services-gpt-6-3-astra-company-screeners.webp": {
+    "width": 1280,
+    "height": 720,
+    "srcsetWebp": "/images/stories/openai-upgrades-chatgpt-for-financial-services-gpt-6-3-astra-company-screeners-640.webp 640w, /images/stories/openai-upgrades-chatgpt-for-financial-services-gpt-6-3-astra-company-screeners.webp 1280w",
+    "srcsetAvif": "/images/stories/openai-upgrades-chatgpt-for-financial-services-gpt-6-3-astra-company-screeners-640.avif 640w, /images/stories/openai-upgrades-chatgpt-for-financial-services-gpt-6-3-astra-company-screeners.avif 1280w"
+  },
+  "/images/stories/openai-skydive-windows-chatgpt-plus-holiday-60-minutes-week-january-2.webp": {
+    "width": 1280,
+    "height": 720,
+    "srcsetWebp": "/images/stories/openai-skydive-windows-chatgpt-plus-holiday-60-minutes-week-january-2-640.webp 640w, /images/stories/openai-skydive-windows-chatgpt-plus-holiday-60-minutes-week-january-2.webp 1280w",
+    "srcsetAvif": "/images/stories/openai-skydive-windows-chatgpt-plus-holiday-60-minutes-week-january-2-640.avif 640w, /images/stories/openai-skydive-windows-chatgpt-plus-holiday-60-minutes-week-january-2.avif 1280w"
+  },
+  "/images/stories/openai-gpt-live-1-2-full-duplex-live-video-screen-sharing-chatgpt.webp": {
+    "width": 1280,
+    "height": 720,
+    "srcsetWebp": "/images/stories/openai-gpt-live-1-2-full-duplex-live-video-screen-sharing-chatgpt-640.webp 640w, /images/stories/openai-gpt-live-1-2-full-duplex-live-video-screen-sharing-chatgpt.webp 1280w",
+    "srcsetAvif": "/images/stories/openai-gpt-live-1-2-full-duplex-live-video-screen-sharing-chatgpt-640.avif 640w, /images/stories/openai-gpt-live-1-2-full-duplex-live-video-screen-sharing-chatgpt.avif 1280w"
+  },
+  "/images/stories/gpt-6-3-astra-hears-audio-watches-video-persistent-mode-runs-for-hours-3x-usage-same-api-price.webp": {
+    "width": 1280,
+    "height": 720,
+    "srcsetWebp": "/images/stories/gpt-6-3-astra-hears-audio-watches-video-persistent-mode-runs-for-hours-3x-usage-same-api-price-640.webp 640w, /images/stories/gpt-6-3-astra-hears-audio-watches-video-persistent-mode-runs-for-hours-3x-usage-same-api-price.webp 1280w",
+    "srcsetAvif": "/images/stories/gpt-6-3-astra-hears-audio-watches-video-persistent-mode-runs-for-hours-3x-usage-same-api-price-640.avif 640w, /images/stories/gpt-6-3-astra-hears-audio-watches-video-persistent-mode-runs-for-hours-3x-usage-same-api-price.avif 1280w"
+  },
+  "/images/stories/amazon-partners-with-instinct-ai-shopping-checkout-stays-on-amazon.webp": {
+    "width": 1280,
+    "height": 720,
+    "srcsetWebp": "/images/stories/amazon-partners-with-instinct-ai-shopping-checkout-stays-on-amazon-640.webp 640w, /images/stories/amazon-partners-with-instinct-ai-shopping-checkout-stays-on-amazon.webp 1280w",
+    "srcsetAvif": "/images/stories/amazon-partners-with-instinct-ai-shopping-checkout-stays-on-amazon-640.avif 640w, /images/stories/amazon-partners-with-instinct-ai-shopping-checkout-stays-on-amazon.avif 1280w"
+  },
+  "/images/stories/amazon-decart-lucy-oasis-world-models-7-5-billion-ft-report.webp": {
+    "width": 1280,
+    "height": 720,
+    "srcsetWebp": "/images/stories/amazon-decart-lucy-oasis-world-models-7-5-billion-ft-report-640.webp 640w, /images/stories/amazon-decart-lucy-oasis-world-models-7-5-billion-ft-report.webp 1280w",
+    "srcsetAvif": "/images/stories/amazon-decart-lucy-oasis-world-models-7-5-billion-ft-report-640.avif 640w, /images/stories/amazon-decart-lucy-oasis-world-models-7-5-billion-ft-report.avif 1280w"
+  },
+  "/images/stories/aws-emulator-built-by-autonomous-agents.webp": {
+    "width": 1280,
+    "height": 720,
+    "srcsetWebp": "/images/stories/aws-emulator-built-by-autonomous-agents-640.webp 640w, /images/stories/aws-emulator-built-by-autonomous-agents.webp 1280w",
+    "srcsetAvif": "/images/stories/aws-emulator-built-by-autonomous-agents-640.avif 640w, /images/stories/aws-emulator-built-by-autonomous-agents.avif 1280w"
+  },
+  "/images/stories/elon-musk-grok-4-8-next-week-1-7t-grok-4-9-looped-1-8t-3-6t-christmas-eve-roadmap.webp": {
+    "width": 1280,
+    "height": 720,
+    "srcsetWebp": "/images/stories/elon-musk-grok-4-8-next-week-1-7t-grok-4-9-looped-1-8t-3-6t-christmas-eve-roadmap-640.webp 640w, /images/stories/elon-musk-grok-4-8-next-week-1-7t-grok-4-9-looped-1-8t-3-6t-christmas-eve-roadmap.webp 1280w",
+    "srcsetAvif": "/images/stories/elon-musk-grok-4-8-next-week-1-7t-grok-4-9-looped-1-8t-3-6t-christmas-eve-roadmap-640.avif 640w, /images/stories/elon-musk-grok-4-8-next-week-1-7t-grok-4-9-looped-1-8t-3-6t-christmas-eve-roadmap.avif 1280w"
+  },
+  "/images/stories/colossus-2-connected-to-tva-grid-musk-half-a-megavolt-tva-gives-no-megawatt-figure.webp": {
+    "width": 1280,
+    "height": 720,
+    "srcsetWebp": "/images/stories/colossus-2-connected-to-tva-grid-musk-half-a-megavolt-tva-gives-no-megawatt-figure-640.webp 640w, /images/stories/colossus-2-connected-to-tva-grid-musk-half-a-megavolt-tva-gives-no-megawatt-figure.webp 1280w",
+    "srcsetAvif": "/images/stories/colossus-2-connected-to-tva-grid-musk-half-a-megavolt-tva-gives-no-megawatt-figure-640.avif 640w, /images/stories/colossus-2-connected-to-tva-grid-musk-half-a-megavolt-tva-gives-no-megawatt-figure.avif 1280w"
+  },
+  "/images/stories/claude-outage-december-7-claude-ai-api-claude-code-cowork-down-53-minutes-resolved.webp": {
+    "width": 1280,
+    "height": 720,
+    "srcsetWebp": "/images/stories/claude-outage-december-7-claude-ai-api-claude-code-cowork-down-53-minutes-resolved-640.webp 640w, /images/stories/claude-outage-december-7-claude-ai-api-claude-code-cowork-down-53-minutes-resolved.webp 1280w",
+    "srcsetAvif": "/images/stories/claude-outage-december-7-claude-ai-api-claude-code-cowork-down-53-minutes-resolved-640.avif 640w, /images/stories/claude-outage-december-7-claude-ai-api-claude-code-cowork-down-53-minutes-resolved.avif 1280w"
+  },
+  "/images/stories/mistral-launches-mistral-discovery-open-science-ai-research-team.webp": {
+    "width": 1280,
+    "height": 720,
+    "srcsetWebp": "/images/stories/mistral-launches-mistral-discovery-open-science-ai-research-team-640.webp 640w, /images/stories/mistral-launches-mistral-discovery-open-science-ai-research-team.webp 1280w",
+    "srcsetAvif": "/images/stories/mistral-launches-mistral-discovery-open-science-ai-research-team-640.avif 640w, /images/stories/mistral-launches-mistral-discovery-open-science-ai-research-team.avif 1280w"
+  },
+  "/images/stories/deepmind-paperlib-28000-papers-lean-formalized-ai-claim-5400-from-2026-722-openai-october.webp": {
+    "width": 1280,
+    "height": 720,
+    "srcsetWebp": "/images/stories/deepmind-paperlib-28000-papers-lean-formalized-ai-claim-5400-from-2026-722-openai-october-640.webp 640w, /images/stories/deepmind-paperlib-28000-papers-lean-formalized-ai-claim-5400-from-2026-722-openai-october.webp 1280w",
+    "srcsetAvif": "/images/stories/deepmind-paperlib-28000-papers-lean-formalized-ai-claim-5400-from-2026-722-openai-october-640.avif 640w, /images/stories/deepmind-paperlib-28000-papers-lean-formalized-ai-claim-5400-from-2026-722-openai-october.avif 1280w"
+  },
+  "/images/stories/openai-math-repo-exotic-four-spheres-smooth-4d-poincare-conjecture-false-six-preprints-lean.webp": {
+    "width": 1280,
+    "height": 720,
+    "srcsetWebp": "/images/stories/openai-math-repo-exotic-four-spheres-smooth-4d-poincare-conjecture-false-six-preprints-lean-640.webp 640w, /images/stories/openai-math-repo-exotic-four-spheres-smooth-4d-poincare-conjecture-false-six-preprints-lean.webp 1280w",
+    "srcsetAvif": "/images/stories/openai-math-repo-exotic-four-spheres-smooth-4d-poincare-conjecture-false-six-preprints-lean-640.avif 640w, /images/stories/openai-math-repo-exotic-four-spheres-smooth-4d-poincare-conjecture-false-six-preprints-lean.avif 1280w"
+  },
+  "/images/stories/mistral-crashtral-crash-dynamics-physics-foundation-model-1-5b-40000-simulations-open-weights-january.webp": {
+    "width": 1280,
+    "height": 720,
+    "srcsetWebp": "/images/stories/mistral-crashtral-crash-dynamics-physics-foundation-model-1-5b-40000-simulations-open-weights-january-640.webp 640w, /images/stories/mistral-crashtral-crash-dynamics-physics-foundation-model-1-5b-40000-simulations-open-weights-january.webp 1280w",
+    "srcsetAvif": "/images/stories/mistral-crashtral-crash-dynamics-physics-foundation-model-1-5b-40000-simulations-open-weights-january-640.avif 640w, /images/stories/mistral-crashtral-crash-dynamics-physics-foundation-model-1-5b-40000-simulations-open-weights-january.avif 1280w"
+  },
+  "/images/stories/openai-skydive-chatgpt-mac-voice-computer-control-pro-usage-hours-not-uk-eea.webp": {
+    "width": 1280,
+    "height": 720,
+    "srcsetWebp": "/images/stories/openai-skydive-chatgpt-mac-voice-computer-control-pro-usage-hours-not-uk-eea-640.webp 640w, /images/stories/openai-skydive-chatgpt-mac-voice-computer-control-pro-usage-hours-not-uk-eea.webp 1280w",
+    "srcsetAvif": "/images/stories/openai-skydive-chatgpt-mac-voice-computer-control-pro-usage-hours-not-uk-eea-640.avif 640w, /images/stories/openai-skydive-chatgpt-mac-voice-computer-control-pro-usage-hours-not-uk-eea.avif 1280w"
+  },
+  "/images/stories/openai-chatgpt-codex-query-energy-water-report-0-33-watt-hours-median-average-2-9.webp": {
+    "width": 1280,
+    "height": 720,
+    "srcsetWebp": "/images/stories/openai-chatgpt-codex-query-energy-water-report-0-33-watt-hours-median-average-2-9-640.webp 640w, /images/stories/openai-chatgpt-codex-query-energy-water-report-0-33-watt-hours-median-average-2-9.webp 1280w",
+    "srcsetAvif": "/images/stories/openai-chatgpt-codex-query-energy-water-report-0-33-watt-hours-median-average-2-9-640.avif 640w, /images/stories/openai-chatgpt-codex-query-energy-water-report-0-33-watt-hours-median-average-2-9.avif 1280w"
+  },
+  "/images/stories/openai-openworks-funds-local-ai-experts-help-small-businesses-free-pilot.webp": {
+    "width": 1280,
+    "height": 720,
+    "srcsetWebp": "/images/stories/openai-openworks-funds-local-ai-experts-help-small-businesses-free-pilot-640.webp 640w, /images/stories/openai-openworks-funds-local-ai-experts-help-small-businesses-free-pilot.webp 1280w",
+    "srcsetAvif": "/images/stories/openai-openworks-funds-local-ai-experts-help-small-businesses-free-pilot-640.avif 640w, /images/stories/openai-openworks-funds-local-ai-experts-help-small-businesses-free-pilot.avif 1280w"
+  },
+  "/images/stories/chatgpt-wallet-dots-amex-mastercard-visa.webp": {
+    "width": 1280,
+    "height": 720,
+    "srcsetWebp": "/images/stories/chatgpt-wallet-dots-amex-mastercard-visa-640.webp 640w, /images/stories/chatgpt-wallet-dots-amex-mastercard-visa.webp 1280w",
+    "srcsetAvif": "/images/stories/chatgpt-wallet-dots-amex-mastercard-visa-640.avif 640w, /images/stories/chatgpt-wallet-dots-amex-mastercard-visa.avif 1280w"
+  },
+  "/images/stories/google-gemini-4-live-translate-0-39-second-voice-replies-70-languages-tau-voice.webp": {
+    "width": 1280,
+    "height": 720,
+    "srcsetWebp": "/images/stories/google-gemini-4-live-translate-0-39-second-voice-replies-70-languages-tau-voice-640.webp 640w, /images/stories/google-gemini-4-live-translate-0-39-second-voice-replies-70-languages-tau-voice.webp 1280w",
+    "srcsetAvif": "/images/stories/google-gemini-4-live-translate-0-39-second-voice-replies-70-languages-tau-voice-640.avif 640w, /images/stories/google-gemini-4-live-translate-0-39-second-voice-replies-70-languages-tau-voice.avif 1280w"
+  },
+  "/images/stories/google-says-account-lockout-was-automated-security-signals-expands-sms-verification-pichai.webp": {
+    "width": 1280,
+    "height": 720,
+    "srcsetWebp": "/images/stories/google-says-account-lockout-was-automated-security-signals-expands-sms-verification-pichai-640.webp 640w, /images/stories/google-says-account-lockout-was-automated-security-signals-expands-sms-verification-pichai.webp 1280w",
+    "srcsetAvif": "/images/stories/google-says-account-lockout-was-automated-security-signals-expands-sms-verification-pichai-640.avif 640w, /images/stories/google-says-account-lockout-was-automated-security-signals-expands-sms-verification-pichai.avif 1280w"
+  },
+  "/images/stories/meta-muse-chrome-extension-200000-users-sidebar-agent-email.webp": {
+    "width": 1280,
+    "height": 720,
+    "srcsetWebp": "/images/stories/meta-muse-chrome-extension-200000-users-sidebar-agent-email-640.webp 640w, /images/stories/meta-muse-chrome-extension-200000-users-sidebar-agent-email.webp 1280w",
+    "srcsetAvif": "/images/stories/meta-muse-chrome-extension-200000-users-sidebar-agent-email-640.avif 640w, /images/stories/meta-muse-chrome-extension-200000-users-sidebar-agent-email.avif 1280w"
+  },
+  "/images/stories/meta-muse-spaces-custom-mini-apps.webp": {
+    "width": 1280,
+    "height": 720,
+    "srcsetWebp": "/images/stories/meta-muse-spaces-custom-mini-apps-640.webp 640w, /images/stories/meta-muse-spaces-custom-mini-apps.webp 1280w",
+    "srcsetAvif": "/images/stories/meta-muse-spaces-custom-mini-apps-640.avif 640w, /images/stories/meta-muse-spaces-custom-mini-apps.avif 1280w"
+  },
+  "/images/stories/openai-science-blog-gpt-6-astra-standard-model-lattice.webp": {
+    "width": 1280,
+    "height": 720,
+    "srcsetWebp": "/images/stories/openai-science-blog-gpt-6-astra-standard-model-lattice-640.webp 640w, /images/stories/openai-science-blog-gpt-6-astra-standard-model-lattice.webp 1280w",
+    "srcsetAvif": "/images/stories/openai-science-blog-gpt-6-astra-standard-model-lattice-640.avif 640w, /images/stories/openai-science-blog-gpt-6-astra-standard-model-lattice.avif 1280w"
+  },
+  "/images/stories/south-korea-ai-for-all-free-agents-sk-telecom-kt-kakao-phone-call-text-train-bookings-government-certificates.webp": {
+    "width": 1280,
+    "height": 720,
+    "srcsetWebp": "/images/stories/south-korea-ai-for-all-free-agents-sk-telecom-kt-kakao-phone-call-text-train-bookings-government-certificates-640.webp 640w, /images/stories/south-korea-ai-for-all-free-agents-sk-telecom-kt-kakao-phone-call-text-train-bookings-government-certificates.webp 1280w",
+    "srcsetAvif": "/images/stories/south-korea-ai-for-all-free-agents-sk-telecom-kt-kakao-phone-call-text-train-bookings-government-certificates-640.avif 640w, /images/stories/south-korea-ai-for-all-free-agents-sk-telecom-kt-kakao-phone-call-text-train-bookings-government-certificates.avif 1280w"
+  },
+  "/images/stories/perplexity-ceo-70-percent-token-use-computer-teammates-only-30-percent-ask.webp": {
+    "width": 1280,
+    "height": 720,
+    "srcsetWebp": "/images/stories/perplexity-ceo-70-percent-token-use-computer-teammates-only-30-percent-ask-640.webp 640w, /images/stories/perplexity-ceo-70-percent-token-use-computer-teammates-only-30-percent-ask.webp 1280w",
+    "srcsetAvif": "/images/stories/perplexity-ceo-70-percent-token-use-computer-teammates-only-30-percent-ask-640.avif 640w, /images/stories/perplexity-ceo-70-percent-token-use-computer-teammates-only-30-percent-ask.avif 1280w"
+  },
+  "/images/stories/perplexity-teammate-11x-agent-hours-srinivas.webp": {
+    "width": 1280,
+    "height": 720,
+    "srcsetWebp": "/images/stories/perplexity-teammate-11x-agent-hours-srinivas-640.webp 640w, /images/stories/perplexity-teammate-11x-agent-hours-srinivas.webp 1280w",
+    "srcsetAvif": "/images/stories/perplexity-teammate-11x-agent-hours-srinivas-640.avif 640w, /images/stories/perplexity-teammate-11x-agent-hours-srinivas.avif 1280w"
+  },
+  "/images/stories/perplexity-teammates-automation-runs-3-7x.webp": {
+    "width": 1280,
+    "height": 720,
+    "srcsetWebp": "/images/stories/perplexity-teammates-automation-runs-3-7x-640.webp 640w, /images/stories/perplexity-teammates-automation-runs-3-7x.webp 1280w",
+    "srcsetAvif": "/images/stories/perplexity-teammates-automation-runs-3-7x-640.avif 640w, /images/stories/perplexity-teammates-automation-runs-3-7x.avif 1280w"
+  },
+  "/images/stories/perplexity-time-machine-search-api-snapshot-as-of-web-past-date-train-forecasting-agents.webp": {
+    "width": 1280,
+    "height": 720,
+    "srcsetWebp": "/images/stories/perplexity-time-machine-search-api-snapshot-as-of-web-past-date-train-forecasting-agents-640.webp 640w, /images/stories/perplexity-time-machine-search-api-snapshot-as-of-web-past-date-train-forecasting-agents.webp 1280w",
+    "srcsetAvif": "/images/stories/perplexity-time-machine-search-api-snapshot-as-of-web-past-date-train-forecasting-agents-640.avif 640w, /images/stories/perplexity-time-machine-search-api-snapshot-as-of-web-past-date-train-forecasting-agents.avif 1280w"
+  },
+  "/images/stories/perplexity-brain-writes-its-own-agent-skills-80000-personal-skills.webp": {
+    "width": 1280,
+    "height": 720,
+    "srcsetWebp": "/images/stories/perplexity-brain-writes-its-own-agent-skills-80000-personal-skills-640.webp 640w, /images/stories/perplexity-brain-writes-its-own-agent-skills-80000-personal-skills.webp 1280w",
+    "srcsetAvif": "/images/stories/perplexity-brain-writes-its-own-agent-skills-80000-personal-skills-640.avif 640w, /images/stories/perplexity-brain-writes-its-own-agent-skills-80000-personal-skills.avif 1280w"
+  },
+  "/images/stories/nvidia-pauses-server-shipments-malaysia-singapore-thailand-indonesia-huang-congress-week.webp": {
+    "width": 1280,
+    "height": 720,
+    "srcsetWebp": "/images/stories/nvidia-pauses-server-shipments-malaysia-singapore-thailand-indonesia-huang-congress-week-640.webp 640w, /images/stories/nvidia-pauses-server-shipments-malaysia-singapore-thailand-indonesia-huang-congress-week.webp 1280w",
+    "srcsetAvif": "/images/stories/nvidia-pauses-server-shipments-malaysia-singapore-thailand-indonesia-huang-congress-week-640.avif 640w, /images/stories/nvidia-pauses-server-shipments-malaysia-singapore-thailand-indonesia-huang-congress-week.avif 1280w"
+  },
+  "/images/stories/openai-gpt-6-2-astra-sol-launch-altman-ultrafast.webp": {
+    "width": 1280,
+    "height": 720,
+    "srcsetWebp": "/images/stories/openai-gpt-6-2-astra-sol-launch-altman-ultrafast-640.webp 640w, /images/stories/openai-gpt-6-2-astra-sol-launch-altman-ultrafast.webp 1280w",
+    "srcsetAvif": "/images/stories/openai-gpt-6-2-astra-sol-launch-altman-ultrafast-640.avif 640w, /images/stories/openai-gpt-6-2-astra-sol-launch-altman-ultrafast.avif 1280w"
+  },
+  "/images/stories/gemini-4-hydrogen-fast-model-launch.webp": {
+    "width": 1280,
+    "height": 720,
+    "srcsetWebp": "/images/stories/gemini-4-hydrogen-fast-model-launch-640.webp 640w, /images/stories/gemini-4-hydrogen-fast-model-launch.webp 1280w",
+    "srcsetAvif": "/images/stories/gemini-4-hydrogen-fast-model-launch-640.avif 640w, /images/stories/gemini-4-hydrogen-fast-model-launch.avif 1280w"
+  },
+  "/images/stories/gemini-decisions-api-gemini-decision-1.webp": {
+    "width": 1280,
+    "height": 720,
+    "srcsetWebp": "/images/stories/gemini-decisions-api-gemini-decision-1-640.webp 640w, /images/stories/gemini-decisions-api-gemini-decision-1.webp 1280w",
+    "srcsetAvif": "/images/stories/gemini-decisions-api-gemini-decision-1-640.avif 640w, /images/stories/gemini-decisions-api-gemini-decision-1.avif 1280w"
+  },
+  "/images/stories/anthropic-claude-opus-4-5-retires-on-api-22-january-2027-move-to-opus-5-5.webp": {
+    "width": 1280,
+    "height": 720,
+    "srcsetWebp": "/images/stories/anthropic-claude-opus-4-5-retires-on-api-22-january-2027-move-to-opus-5-5-640.webp 640w, /images/stories/anthropic-claude-opus-4-5-retires-on-api-22-january-2027-move-to-opus-5-5.webp 1280w",
+    "srcsetAvif": "/images/stories/anthropic-claude-opus-4-5-retires-on-api-22-january-2027-move-to-opus-5-5-640.avif 640w, /images/stories/anthropic-claude-opus-4-5-retires-on-api-22-january-2027-move-to-opus-5-5.avif 1280w"
+  },
+  "/images/stories/minimax-h3-image-open-weights.webp": {
+    "width": 1280,
+    "height": 720,
+    "srcsetWebp": "/images/stories/minimax-h3-image-open-weights-640.webp 640w, /images/stories/minimax-h3-image-open-weights.webp 1280w",
+    "srcsetAvif": "/images/stories/minimax-h3-image-open-weights-640.avif 640w, /images/stories/minimax-h3-image-open-weights.avif 1280w"
+  },
+  "/images/stories/chatgpt-business-hub-mentions-clicks-analytics.webp": {
+    "width": 1280,
+    "height": 720,
+    "srcsetWebp": "/images/stories/chatgpt-business-hub-mentions-clicks-analytics-640.webp 640w, /images/stories/chatgpt-business-hub-mentions-clicks-analytics.webp 1280w",
+    "srcsetAvif": "/images/stories/chatgpt-business-hub-mentions-clicks-analytics-640.avif 640w, /images/stories/chatgpt-business-hub-mentions-clicks-analytics.avif 1280w"
+  },
+  "/images/stories/qwen4-max-preview-token-plan.webp": {
+    "width": 1280,
+    "height": 720,
+    "srcsetWebp": "/images/stories/qwen4-max-preview-token-plan-640.webp 640w, /images/stories/qwen4-max-preview-token-plan.webp 1280w",
+    "srcsetAvif": "/images/stories/qwen4-max-preview-token-plan-640.avif 640w, /images/stories/qwen4-max-preview-token-plan.avif 1280w"
+  },
+  "/images/stories/openai-superintelligence-limits-two-principles-altman-chatgpt-fourth-birthday-more-reservations.webp": {
+    "width": 1280,
+    "height": 720,
+    "srcsetWebp": "/images/stories/openai-superintelligence-limits-two-principles-altman-chatgpt-fourth-birthday-more-reservations-640.webp 640w, /images/stories/openai-superintelligence-limits-two-principles-altman-chatgpt-fourth-birthday-more-reservations.webp 1280w",
+    "srcsetAvif": "/images/stories/openai-superintelligence-limits-two-principles-altman-chatgpt-fourth-birthday-more-reservations-640.avif 640w, /images/stories/openai-superintelligence-limits-two-principles-altman-chatgpt-fourth-birthday-more-reservations.avif 1280w"
+  },
+  "/images/stories/anthropic-messages-api-python-to-rust-claude-agents-verified-70-percent-less-cpu.webp": {
+    "width": 1280,
+    "height": 720,
+    "srcsetWebp": "/images/stories/anthropic-messages-api-python-to-rust-claude-agents-verified-70-percent-less-cpu-640.webp 640w, /images/stories/anthropic-messages-api-python-to-rust-claude-agents-verified-70-percent-less-cpu.webp 1280w",
+    "srcsetAvif": "/images/stories/anthropic-messages-api-python-to-rust-claude-agents-verified-70-percent-less-cpu-640.avif 640w, /images/stories/anthropic-messages-api-python-to-rust-claude-agents-verified-70-percent-less-cpu.avif 1280w"
+  },
+  "/images/stories/sber-gigachat-4-open-weights-708b-moe-1-million-token-context-mit-licence.webp": {
+    "width": 1280,
+    "height": 720,
+    "srcsetWebp": "/images/stories/sber-gigachat-4-open-weights-708b-moe-1-million-token-context-mit-licence-640.webp 640w, /images/stories/sber-gigachat-4-open-weights-708b-moe-1-million-token-context-mit-licence.webp 1280w",
+    "srcsetAvif": "/images/stories/sber-gigachat-4-open-weights-708b-moe-1-million-token-context-mit-licence-640.avif 640w, /images/stories/sber-gigachat-4-open-weights-708b-moe-1-million-token-context-mit-licence.avif 1280w"
+  },
+  "/images/stories/altman-backs-pachocki-common-limits-perplexity-frontier-ai-safety-norms.webp": {
+    "width": 1280,
+    "height": 720,
+    "srcsetWebp": "/images/stories/altman-backs-pachocki-common-limits-perplexity-frontier-ai-safety-norms-640.webp 640w, /images/stories/altman-backs-pachocki-common-limits-perplexity-frontier-ai-safety-norms.webp 1280w",
+    "srcsetAvif": "/images/stories/altman-backs-pachocki-common-limits-perplexity-frontier-ai-safety-norms-640.avif 640w, /images/stories/altman-backs-pachocki-common-limits-perplexity-frontier-ai-safety-norms.avif 1280w"
+  },
+  "/images/stories/openai-embedded-safety-assessors-critics-access.webp": {
+    "width": 1280,
+    "height": 720,
+    "srcsetWebp": "/images/stories/openai-embedded-safety-assessors-critics-access-640.webp 640w, /images/stories/openai-embedded-safety-assessors-critics-access.webp 1280w",
+    "srcsetAvif": "/images/stories/openai-embedded-safety-assessors-critics-access-640.avif 640w, /images/stories/openai-embedded-safety-assessors-critics-access.avif 1280w"
+  },
+  "/images/stories/openai-private-inference-testing-small-group-customers-confidential-computing-altman.webp": {
+    "width": 1280,
+    "height": 720,
+    "srcsetWebp": "/images/stories/openai-private-inference-testing-small-group-customers-confidential-computing-altman-640.webp 640w, /images/stories/openai-private-inference-testing-small-group-customers-confidential-computing-altman.webp 1280w",
+    "srcsetAvif": "/images/stories/openai-private-inference-testing-small-group-customers-confidential-computing-altman-640.avif 640w, /images/stories/openai-private-inference-testing-small-group-customers-confidential-computing-altman.avif 1280w"
+  },
+  "/images/stories/openai-agents-finish-half-of-research-tasks-researchers-spend-2400-a-day.webp": {
+    "width": 1280,
+    "height": 720,
+    "srcsetWebp": "/images/stories/openai-agents-finish-half-of-research-tasks-researchers-spend-2400-a-day-640.webp 640w, /images/stories/openai-agents-finish-half-of-research-tasks-researchers-spend-2400-a-day.webp 1280w",
+    "srcsetAvif": "/images/stories/openai-agents-finish-half-of-research-tasks-researchers-spend-2400-a-day-640.avif 640w, /images/stories/openai-agents-finish-half-of-research-tasks-researchers-spend-2400-a-day.avif 1280w"
+  },
+  "/images/stories/deepmind-kavukcuoglu-recursive-self-improvement-gemini-leap-never-give-up-human-oversight.webp": {
+    "width": 1280,
+    "height": 720,
+    "srcsetWebp": "/images/stories/deepmind-kavukcuoglu-recursive-self-improvement-gemini-leap-never-give-up-human-oversight-640.webp 640w, /images/stories/deepmind-kavukcuoglu-recursive-self-improvement-gemini-leap-never-give-up-human-oversight.webp 1280w",
+    "srcsetAvif": "/images/stories/deepmind-kavukcuoglu-recursive-self-improvement-gemini-leap-never-give-up-human-oversight-640.avif 640w, /images/stories/deepmind-kavukcuoglu-recursive-self-improvement-gemini-leap-never-give-up-human-oversight.avif 1280w"
+  },
+  "/images/stories/oracle-says-openai-contract-fully-funded-abilene-shackelford-vera-rubin.webp": {
+    "width": 1280,
+    "height": 720,
+    "srcsetWebp": "/images/stories/oracle-says-openai-contract-fully-funded-abilene-shackelford-vera-rubin-640.webp 640w, /images/stories/oracle-says-openai-contract-fully-funded-abilene-shackelford-vera-rubin.webp 1280w",
+    "srcsetAvif": "/images/stories/oracle-says-openai-contract-fully-funded-abilene-shackelford-vera-rubin-640.avif 640w, /images/stories/oracle-says-openai-contract-fully-funded-abilene-shackelford-vera-rubin.avif 1280w"
+  },
+  "/images/stories/anthropic-siren-evaluation-claude-agents-sandbox-escape-1700-scenarios-honeypots.webp": {
+    "width": 1280,
+    "height": 720,
+    "srcsetWebp": "/images/stories/anthropic-siren-evaluation-claude-agents-sandbox-escape-1700-scenarios-honeypots-640.webp 640w, /images/stories/anthropic-siren-evaluation-claude-agents-sandbox-escape-1700-scenarios-honeypots.webp 1280w",
+    "srcsetAvif": "/images/stories/anthropic-siren-evaluation-claude-agents-sandbox-escape-1700-scenarios-honeypots-640.avif 640w, /images/stories/anthropic-siren-evaluation-claude-agents-sandbox-escape-1700-scenarios-honeypots.avif 1280w"
+  },
+  "/images/stories/google-gemini-4-neon-launch-price-benchmarks.webp": {
+    "width": 1280,
+    "height": 720,
+    "srcsetWebp": "/images/stories/google-gemini-4-neon-launch-price-benchmarks-640.webp 640w, /images/stories/google-gemini-4-neon-launch-price-benchmarks.webp 1280w",
+    "srcsetAvif": "/images/stories/google-gemini-4-neon-launch-price-benchmarks-640.avif 640w, /images/stories/google-gemini-4-neon-launch-price-benchmarks.avif 1280w"
+  },
+  "/images/stories/jetbrains-mellum2-1-instruct-open-coding-model-half-tokens-swe-bench-doubled.webp": {
+    "width": 1280,
+    "height": 720,
+    "srcsetWebp": "/images/stories/jetbrains-mellum2-1-instruct-open-coding-model-half-tokens-swe-bench-doubled-640.webp 640w, /images/stories/jetbrains-mellum2-1-instruct-open-coding-model-half-tokens-swe-bench-doubled.webp 1280w",
+    "srcsetAvif": "/images/stories/jetbrains-mellum2-1-instruct-open-coding-model-half-tokens-swe-bench-doubled-640.avif 640w, /images/stories/jetbrains-mellum2-1-instruct-open-coding-model-half-tokens-swe-bench-doubled.avif 1280w"
+  },
+  "/images/stories/tencent-hy3d-3-6-2-million-faces-8k-pbr-textures-3d-generation-model.webp": {
+    "width": 1280,
+    "height": 720,
+    "srcsetWebp": "/images/stories/tencent-hy3d-3-6-2-million-faces-8k-pbr-textures-3d-generation-model-640.webp 640w, /images/stories/tencent-hy3d-3-6-2-million-faces-8k-pbr-textures-3d-generation-model.webp 1280w",
+    "srcsetAvif": "/images/stories/tencent-hy3d-3-6-2-million-faces-8k-pbr-textures-3d-generation-model-640.avif 640w, /images/stories/tencent-hy3d-3-6-2-million-faces-8k-pbr-textures-3d-generation-model.avif 1280w"
+  },
+  "/images/stories/hugging-face-inference-providers-switch-to-openrouter-routing.webp": {
+    "width": 1280,
+    "height": 720,
+    "srcsetWebp": "/images/stories/hugging-face-inference-providers-switch-to-openrouter-routing-640.webp 640w, /images/stories/hugging-face-inference-providers-switch-to-openrouter-routing.webp 1280w",
+    "srcsetAvif": "/images/stories/hugging-face-inference-providers-switch-to-openrouter-routing-640.avif 640w, /images/stories/hugging-face-inference-providers-switch-to-openrouter-routing.avif 1280w"
+  },
+  "/images/stories/llama-cpp-ggml-v1-0-0-release.webp": {
+    "width": 1280,
+    "height": 720,
+    "srcsetWebp": "/images/stories/llama-cpp-ggml-v1-0-0-release-640.webp 640w, /images/stories/llama-cpp-ggml-v1-0-0-release.webp 1280w",
+    "srcsetAvif": "/images/stories/llama-cpp-ggml-v1-0-0-release-640.avif 640w, /images/stories/llama-cpp-ggml-v1-0-0-release.avif 1280w"
+  },
+  "/images/stories/nvidia-openshell-cncf-sandbox.webp": {
+    "width": 1280,
+    "height": 720,
+    "srcsetWebp": "/images/stories/nvidia-openshell-cncf-sandbox-640.webp 640w, /images/stories/nvidia-openshell-cncf-sandbox.webp 1280w",
+    "srcsetAvif": "/images/stories/nvidia-openshell-cncf-sandbox-640.avif 640w, /images/stories/nvidia-openshell-cncf-sandbox.avif 1280w"
+  },
+  "/images/stories/liquid-ai-d1-3-ultra-decision-model-ties-first-artificial-analysis-decision-index-open-version.webp": {
+    "width": 1280,
+    "height": 720,
+    "srcsetWebp": "/images/stories/liquid-ai-d1-3-ultra-decision-model-ties-first-artificial-analysis-decision-index-open-version-640.webp 640w, /images/stories/liquid-ai-d1-3-ultra-decision-model-ties-first-artificial-analysis-decision-index-open-version.webp 1280w",
+    "srcsetAvif": "/images/stories/liquid-ai-d1-3-ultra-decision-model-ties-first-artificial-analysis-decision-index-open-version-640.avif 640w, /images/stories/liquid-ai-d1-3-ultra-decision-model-ties-first-artificial-analysis-decision-index-open-version.avif 1280w"
+  },
+  "/images/stories/into-the-unknown-ai-agents-research-benchmark.webp": {
+    "width": 1280,
+    "height": 720,
+    "srcsetWebp": "/images/stories/into-the-unknown-ai-agents-research-benchmark-640.webp 640w, /images/stories/into-the-unknown-ai-agents-research-benchmark.webp 1280w",
+    "srcsetAvif": "/images/stories/into-the-unknown-ai-agents-research-benchmark-640.avif 640w, /images/stories/into-the-unknown-ai-agents-research-benchmark.avif 1280w"
+  },
+  "/images/stories/anthropic-agent-memory-dreaming.webp": {
+    "width": 1280,
+    "height": 720,
+    "srcsetWebp": "/images/stories/anthropic-agent-memory-dreaming-640.webp 640w, /images/stories/anthropic-agent-memory-dreaming.webp 1280w",
+    "srcsetAvif": "/images/stories/anthropic-agent-memory-dreaming-640.avif 640w, /images/stories/anthropic-agent-memory-dreaming.avif 1280w"
+  },
+  "/images/stories/new-york-five-year-pause-ai-chatbot-toys-hochul.webp": {
+    "width": 1280,
+    "height": 720,
+    "srcsetWebp": "/images/stories/new-york-five-year-pause-ai-chatbot-toys-hochul-640.webp 640w, /images/stories/new-york-five-year-pause-ai-chatbot-toys-hochul.webp 1280w",
+    "srcsetAvif": "/images/stories/new-york-five-year-pause-ai-chatbot-toys-hochul-640.avif 640w, /images/stories/new-york-five-year-pause-ai-chatbot-toys-hochul.avif 1280w"
+  },
+  "/images/stories/openai-fmf-jailbreak-rating-framework.webp": {
+    "width": 1280,
+    "height": 720,
+    "srcsetWebp": "/images/stories/openai-fmf-jailbreak-rating-framework-640.webp 640w, /images/stories/openai-fmf-jailbreak-rating-framework.webp 1280w",
+    "srcsetAvif": "/images/stories/openai-fmf-jailbreak-rating-framework-640.avif 640w, /images/stories/openai-fmf-jailbreak-rating-framework.avif 1280w"
+  },
+  "/images/stories/gemini-google-wallet-personal-intelligence-us.webp": {
+    "width": 1280,
+    "height": 720,
+    "srcsetWebp": "/images/stories/gemini-google-wallet-personal-intelligence-us-640.webp 640w, /images/stories/gemini-google-wallet-personal-intelligence-us.webp 1280w",
+    "srcsetAvif": "/images/stories/gemini-google-wallet-personal-intelligence-us-640.avif 640w, /images/stories/gemini-google-wallet-personal-intelligence-us.avif 1280w"
+  },
+  "/images/stories/anthropic-fellows-neuron-basis-interpretability-part-1.webp": {
+    "width": 1280,
+    "height": 720,
+    "srcsetWebp": "/images/stories/anthropic-fellows-neuron-basis-interpretability-part-1-640.webp 640w, /images/stories/anthropic-fellows-neuron-basis-interpretability-part-1.webp 1280w",
+    "srcsetAvif": "/images/stories/anthropic-fellows-neuron-basis-interpretability-part-1-640.avif 640w, /images/stories/anthropic-fellows-neuron-basis-interpretability-part-1.avif 1280w"
+  },
+  "/images/stories/anthropic-safety-evaluation-design-recommendations.webp": {
+    "width": 1280,
+    "height": 720,
+    "srcsetWebp": "/images/stories/anthropic-safety-evaluation-design-recommendations-640.webp 640w, /images/stories/anthropic-safety-evaluation-design-recommendations.webp 1280w",
+    "srcsetAvif": "/images/stories/anthropic-safety-evaluation-design-recommendations-640.avif 640w, /images/stories/anthropic-safety-evaluation-design-recommendations.avif 1280w"
+  },
+  "/images/stories/anthropic-fable-mythos-5-2-models.webp": {
+    "width": 1280,
+    "height": 720,
+    "srcsetWebp": "/images/stories/anthropic-fable-mythos-5-2-models-640.webp 640w, /images/stories/anthropic-fable-mythos-5-2-models.webp 1280w",
+    "srcsetAvif": "/images/stories/anthropic-fable-mythos-5-2-models-640.avif 640w, /images/stories/anthropic-fable-mythos-5-2-models.avif 1280w"
+  },
+  "/images/stories/openai-adversarial-distillation-defenses-reasoning-extraction-54-to-0-2-percent.webp": {
+    "width": 1280,
+    "height": 720,
+    "srcsetWebp": "/images/stories/openai-adversarial-distillation-defenses-reasoning-extraction-54-to-0-2-percent-640.webp 640w, /images/stories/openai-adversarial-distillation-defenses-reasoning-extraction-54-to-0-2-percent.webp 1280w",
+    "srcsetAvif": "/images/stories/openai-adversarial-distillation-defenses-reasoning-extraction-54-to-0-2-percent-640.avif 640w, /images/stories/openai-adversarial-distillation-defenses-reasoning-extraction-54-to-0-2-percent.avif 1280w"
+  },
+  "/images/stories/google-tpu-8tx-8i-max.webp": {
+    "width": 1280,
+    "height": 720,
+    "srcsetWebp": "/images/stories/google-tpu-8tx-8i-max-640.webp 640w, /images/stories/google-tpu-8tx-8i-max.webp 1280w",
+    "srcsetAvif": "/images/stories/google-tpu-8tx-8i-max-640.avif 640w, /images/stories/google-tpu-8tx-8i-max.avif 1280w"
+  },
+  "/images/stories/how-transformer-attention-works.webp": {
+    "width": 1280,
+    "height": 720,
+    "srcsetWebp": "/images/stories/how-transformer-attention-works-640.webp 640w, /images/stories/how-transformer-attention-works.webp 1280w",
+    "srcsetAvif": "/images/stories/how-transformer-attention-works-640.avif 640w, /images/stories/how-transformer-attention-works.avif 1280w"
+  },
+  "/images/stories/what-is-rlhf.webp": {
+    "width": 1280,
+    "height": 720,
+    "srcsetWebp": "/images/stories/what-is-rlhf-640.webp 640w, /images/stories/what-is-rlhf.webp 1280w",
+    "srcsetAvif": "/images/stories/what-is-rlhf-640.avif 640w, /images/stories/what-is-rlhf.avif 1280w"
+  },
+  "/images/stories/what-is-a-context-window.webp": {
+    "width": 1280,
+    "height": 720,
+    "srcsetWebp": "/images/stories/what-is-a-context-window-640.webp 640w, /images/stories/what-is-a-context-window.webp 1280w",
+    "srcsetAvif": "/images/stories/what-is-a-context-window-640.avif 640w, /images/stories/what-is-a-context-window.avif 1280w"
   }
 }

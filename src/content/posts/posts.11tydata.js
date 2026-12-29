@@ -18,6 +18,21 @@ export default {
       if (hiddenFromProduction(data)) return false;
       return articlePermalink(data);
     },
+    tags(data) {
+      const seen = new Set();
+      const tags = [];
+      for (const tag of data.tags || []) {
+        const slug = String(tag || "")
+          .trim()
+          .toLowerCase()
+          .replace(/[^a-z0-9]+/g, "-")
+          .replace(/^-|-$/g, "");
+        if (!slug || seen.has(slug)) continue;
+        seen.add(slug);
+        tags.push(slug);
+      }
+      return tags;
+    },
     breadcrumbs(data) {
       const category = categories.find((item) => item.slug === data.category);
       const self = articlePermalink(data);

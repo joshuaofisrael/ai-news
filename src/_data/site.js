@@ -28,7 +28,7 @@ const site = {
   correctionsEmail: "",
   securityEmail: "",
   ga4Id: "G-V3LFT40PLN",
-  sameAs: ["https://x.com/TheCharismaCat1", "https://github.com/joshuaofisrael/ai-news"],
+  sameAs: ["https://x.com/TheCharismaCat1"],
   repository: "https://github.com/joshuaofisrael/ai-news",
   themeColor: "#0d1218",
   backgroundColor: "#eef3f4",

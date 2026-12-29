@@ -19,7 +19,7 @@
     >
   </picture>
   <div class="hero-scrim" aria-hidden="true"></div>
-  <p class="hero-ai-label"><a href="/image-policy/">AI-generated</a></p>
+  <p class="hero-ai-label"><a href="/image-policy/">Source</a></p>
   <div class="wrap hero-grid">
     {% if collections.posts.length %}
       {% set post = collections.posts[0] %}
@@ -88,14 +88,36 @@
     <h2 id="topics-heading" class="section-title">Topics</h2>
     <div class="cat-grid">
       {% for hub in topicHubs %}
+        {% set stories = collections.posts | byAnyTag(hub.matchTags, hub.extraSlugs) %}
         <article class="cat-card reveal">
           <h3><a href="/topics/{{ hub.slug }}/"><span>{{ hub.title }}</span></a></h3>
           <p>{{ hub.description }}</p>
+          {% if stories.length %}
+            <p class="cat-latest"><a href="{{ stories[0].url }}">{{ stories[0].data.title }}</a></p>
+          {% endif %}
         </article>
       {% endfor %}
     </div>
     <p class="note"><a href="/topics/">All topic hubs</a> · <a href="/explainers/">Explainers</a></p>
   </section>
+  {% if collections.posts.length > site.postsOnHome %}
+    <section class="sections" aria-labelledby="latest-heading">
+      <h2 id="latest-heading" class="section-title">Latest stories</h2>
+      <ul class="story-list">
+        {% for post in collections.posts | head(12) %}
+          <li>
+            {% set level = 3 %}
+            {% set showDeck = false %}
+            {% set showImage = false %}
+            {% set loading = "lazy" %}
+            {% set fetchpriority = false %}
+            {% include "partials/story.njk" %}
+          </li>
+        {% endfor %}
+      </ul>
+      <p class="note"><a href="/archive/">Read the archive</a></p>
+    </section>
+  {% endif %}
   <section class="faq" aria-labelledby="faq-heading">
     <h2 id="faq-heading" class="section-title">Frequently asked questions</h2>
     {% for item in faq %}

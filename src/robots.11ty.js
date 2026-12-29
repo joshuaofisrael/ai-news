@@ -14,8 +14,11 @@ export function render(data) {
     "User-agent: *",
     "Allow: /",
     "",
+    "User-agent: Googlebot-News",
+    "Allow: /",
+    "",
   ];
-  const seen = new Set();
+  const seen = new Set(["Googlebot-News"]);
   for (const bot of [...site.requiredCrawlers, ...site.aiCrawlers]) {
     if (seen.has(bot)) continue;
     seen.add(bot);
