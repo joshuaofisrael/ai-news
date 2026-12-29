@@ -224,11 +224,24 @@ export default function (eleventyConfig) {
       followUp = followUp.slice(0, 3);
     }
     const used = new Set([url, ...background.map((post) => post.url), ...followUp.map((post) => post.url)]);
-    const more = ranked
+    let more = ranked
       .filter((item) => !used.has(item.post.url))
       .sort((a, b) => b.score - a.score || publishMs(b.post) - publishMs(a.post))
       .slice(0, 4)
       .map((item) => item.post);
+    const linked = background.length + followUp.length + more.length;
+    if (linked < 3) {
+      const extras = list
+        .filter((post) => post.url !== url && !used.has(post.url) && !more.some((item) => item.url === post.url))
+        .sort((a, b) => {
+          const same = Number(b.data.category === current.data.category) - Number(a.data.category === current.data.category);
+          return same || publishMs(b) - publishMs(a);
+        });
+      for (const post of extras) {
+        if (background.length + followUp.length + more.length >= 3) break;
+        more.push(post);
+      }
+    }
     return { background, followUp, more };
   });
   eleventyConfig.addFilter("postsBySlug", (posts, slugs) => {

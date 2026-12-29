@@ -15,6 +15,21 @@ breadcrumbs:
     url: /topics/
 ---
 <p>These pages group stories that share a company or a theme. They are indexes. The reporting, and the primary source for each claim, lives on the story.</p>
+{% if collections.posts.length %}
+  <h2 class="section-title">Latest stories</h2>
+  <ul class="story-list">
+    {% for post in collections.posts | head(12) %}
+      <li>
+        {% set level = 3 %}
+        {% set showDeck = true %}
+        {% set showImage = false %}
+        {% set loading = "lazy" %}
+        {% set fetchpriority = false %}
+        {% include "partials/story.njk" %}
+      </li>
+    {% endfor %}
+  </ul>
+{% endif %}
 <ul class="story-list">
   {% for hub in topicHubs %}
     {% set stories = collections.posts | byAnyTag(hub.matchTags, hub.extraSlugs) %}

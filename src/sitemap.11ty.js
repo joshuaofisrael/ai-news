@@ -14,17 +14,30 @@ function urlEntry(loc, lastmod) {
   </url>`;
 }
 
+function latestStamp(posts) {
+  if (!posts || !posts.length) return "";
+  return isoDate(posts[0].data.updated || posts[0].date);
+}
+
 export function render(data) {
   const site = data.site;
   const posts = data.collections.posts || [];
   const pages = (data.collections.page || []).filter((entry) => entry.data.sitemap !== false && entry.url);
   const home = absoluteUrl("/", site.url);
+  const latest = latestStamp(posts);
+  const rolling = new Set([
+    home,
+    absoluteUrl("/archive/", site.url),
+    absoluteUrl("/topics/", site.url),
+    absoluteUrl("/tags/", site.url),
+    absoluteUrl("/explainers/", site.url),
+  ]);
   const entries = [];
 
   for (const entry of pages) {
     const loc = absoluteUrl(entry.url, site.url);
     let lastmod = entry.data.updated ? isoDate(entry.data.updated) : "";
-    if (loc === home && posts[0]) lastmod = isoDate(posts[0].date);
+    if (rolling.has(loc) && latest) lastmod = latest;
     entries.push(urlEntry(loc, lastmod));
   }
 
@@ -41,7 +54,7 @@ export function render(data) {
     entries.push(
       urlEntry(
         absoluteUrl(`/topics/${topic.slug}/`, site.url),
-        stories[0] ? isoDate(stories[0].data.updated || stories[0].date) : "",
+        stories[0] ? isoDate(stories[0].data.updated || stories[0].date) : latest,
       ),
     );
   }
@@ -51,7 +64,7 @@ export function render(data) {
     entries.push(
       urlEntry(
         absoluteUrl(`/category/${category.slug}/`, site.url),
-        stories[0] ? isoDate(stories[0].date) : "",
+        stories[0] ? isoDate(stories[0].data.updated || stories[0].date) : latest,
       ),
     );
   }
@@ -60,12 +73,15 @@ export function render(data) {
     const stories = posts.filter((post) => (post.data.tags || []).includes(tag));
     if (stories.length < 3) continue; // thin pages are noindex
     entries.push(
-      urlEntry(absoluteUrl(`/tag/${tag}/`, site.url), stories[0] ? isoDate(stories[0].date) : ""),
+      urlEntry(
+        absoluteUrl(`/tag/${tag}/`, site.url),
+        stories[0] ? isoDate(stories[0].data.updated || stories[0].date) : "",
+      ),
     );
   }
 
-  entries.push(urlEntry(absoluteUrl("/news-sitemap.xml", site.url), ""));
-  entries.push(urlEntry(absoluteUrl("/sitemap-index.xml", site.url), ""));
+  entries.push(urlEntry(absoluteUrl("/news-sitemap.xml", site.url), latest));
+  entries.push(urlEntry(absoluteUrl("/sitemap-index.xml", site.url), latest));
 
   return `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">

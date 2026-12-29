@@ -512,6 +512,7 @@ if (robots) {
   }
   if (!robots.includes(absoluteUrl("/sitemap.xml", site.url))) fail("robots.txt is missing sitemap.xml");
   if (!robots.includes(absoluteUrl("/news-sitemap.xml", site.url))) fail("robots.txt is missing news-sitemap.xml");
+  if (!/User-agent:\s*Googlebot-News\s+Allow:\s*\//i.test(robots)) fail("robots.txt does not explicitly allow Googlebot-News");
   if (!robots.includes(absoluteUrl(`/${site.indexNowKey}.txt`, site.url))) {
     fail("robots.txt is missing the IndexNow key file");
   }
