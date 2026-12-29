@@ -31,6 +31,30 @@ const explainerPages = [
     href: "/explainers/what-is-an-open-weight-model/",
     matchTags: ["open-weight", "open-source"],
   },
+  {
+    slug: "how-transformer-attention-works",
+    title: "How transformer attention works",
+    description:
+      "How the 2017 Transformer paper defines scaled dot-product attention and multi-head attention, including the encoder-decoder stack the authors trained for translation.",
+    href: "/explainers/how-transformer-attention-works/",
+    matchTags: ["models", "research"],
+  },
+  {
+    slug: "what-is-rlhf",
+    title: "What is reinforcement learning from human feedback?",
+    description:
+      "What OpenAI described in January 2022 when it introduced InstructGPT: training with human demonstrations and ranked outputs so a language model follows instructions more closely.",
+    href: "/explainers/what-is-rlhf/",
+    matchTags: ["models", "training"],
+  },
+  {
+    slug: "what-is-a-context-window",
+    title: "What is a context window?",
+    description:
+      "What Anthropic’s documentation means by a context window: the text a model can reference in one request, including prompts, tool results, and the reply itself.",
+    href: "/explainers/what-is-a-context-window/",
+    matchTags: ["models", "llm"],
+  },
 ];
 
 export default explainerPages;

@@ -69,8 +69,9 @@ assert.match(
   figureHtml,
   /<img src="\/images\/hero\/datacenter\.webp" alt="Server racks glowing blue in a data-center corridor\." width="1280" height="720" loading="lazy" decoding="async">/,
 );
-assert.match(figureHtml, /<figcaption><a class="figure-source" href="\/image-policy\/">AI-generated<\/a><\/figcaption>/);
+assert.match(figureHtml, /<figcaption><a class="figure-source" href="\/image-policy\/">Source<\/a><\/figcaption>/);
 assert.doesNotMatch(figureHtml, /AI-generated image/);
+assert.doesNotMatch(figureHtml, />AI-generated</);
 assert.doesNotMatch(figureHtml, /loading="eager"/);
 assert.doesNotMatch(figureHtml, /&lt;figure/);
 assert.match(figureHtml, /<p>The agent keeps working\.<\/p>/);
@@ -236,8 +237,8 @@ for (const file of htmlFiles) {
     if (!robots.includes("noindex") && n < 3) fail(`${rel} has ${n} stories and should be noindex`);
   }
   if (robots.includes("noindex")) noindexPages.push(canonical);
-  // GA4 must only load through the consent script, with Consent Mode v2 defaulting to denied.
-  if (/<script[^>]+googletagmanager\.com/i.test(html)) fail(`${rel} loads gtag.js directly instead of after consent`);
+  // Live GA4 uses Consent Mode defaults, then consent.js records the visitor choice.
+  if (!html.includes("https://www.googletagmanager.com/gtag/js?id=G-V3LFT40PLN")) fail(`${rel} is missing the GA4 tag`);
   if (!/gtag\('consent','default',\{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'denied'/.test(html)) fail(`${rel} is missing Consent Mode v2 default-denied`);
   if (!html.includes('consent.js" data-ga="G-V3LFT40PLN"')) fail(`${rel} is missing the GA4 consent loader`);
   // AdSense detached 21 Nov 2026 until the account is approved (see seo-central/site-seo-rules.md). Do not re-add.

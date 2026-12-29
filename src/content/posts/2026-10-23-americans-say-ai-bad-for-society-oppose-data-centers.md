@@ -66,7 +66,6 @@ A separate item asks whether people approve of the way Donald Trump is handling 
 
 Asked which party they trust more to handle AI, 26% said the Democrats, 19% said the Republicans, 6% said both equally, and 49% said neither. One percent skipped. The topline marks that item as part of a half-sample battery, so the plus or minus 2.8 point margin applies.
 
-
 ABC News published subgroup breaks by party, age, and community type in its October 21 story. This account sticks to the overall shares printed in the Ipsos topline.
 
 Related reporting: [Lula’s pledge to attract data centers](/2026/10/26/lula-brazil-ai-data-centers/), [Musk’s statement that SpaceX closed debt for GPUs](/2026/10/26/spacex-musk-gpu-debt/), and [Commerce’s letters of intent for power-chip research aimed at data centers](/2026/10/24/commerce-chips-power-rd-awards/).

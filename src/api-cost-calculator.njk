@@ -1,0 +1,182 @@
+---
+layout: layouts/page.njk
+title: "API cost calculator: Claude vs Gemini and batch pricing"
+description: "Compare Claude vs Gemini API cost, 1 million tokens cost, and LLM batch pricing from official rates checked 23 Dec 2026."
+permalink: /api-cost-calculator/
+schemaKind: Article
+wide: true
+tags:
+  - page
+date: 2026-12-23T19:00:00.000Z
+updated: 2026-12-23T19:00:00.000Z
+author: AI Headline Hub
+dek: Fifteen current models, official list prices, and a workload you can share as a link.
+extraScripts:
+  - /assets/js/api-cost-calculator.js
+nextReads:
+  - gemini-4-carbon-now-available
+  - gpt-6-1-terra
+  - what-is-a-token-in-llms
+compare:
+  heading: Check another page
+  note: The calculator prices a workload. The tracker records launch dates, context windows, and licences. Neither page ranks a model.
+  links:
+    - label: AI model release tracker
+      href: /model-releases/
+    - label: What is a token in LLMs?
+      href: /2026/11/11/what-is-a-token-in-llms/
+    - label: OpenAI reporting
+      href: /topics/openai/
+    - label: Anthropic reporting
+      href: /topics/anthropic/
+breadcrumbs:
+  - name: Home
+    url: /
+  - name: API cost calculator
+    url: /api-cost-calculator/
+sources:
+  - title: OpenAI API pricing
+    url: https://developers.openai.com/api/docs/pricing
+    publisher: OpenAI
+  - title: Claude Platform pricing
+    url: https://platform.claude.com/docs/en/about-claude/pricing
+    publisher: Anthropic
+  - title: Gemini Developer API pricing
+    url: https://ai.google.dev/gemini-api/docs/pricing
+    publisher: Google
+---
+<p>This page estimates API spend for a workload you describe: uncached input tokens, output tokens, cache reads, cache writes, cache storage hours, requests per day, and whether the job can wait for batch. It is a list-price calculator, not a quote and not a buying guide. Rates were re-read on {{ apiPricing.checkedLabel }} from each provider’s own pricing page. Those pages change. The invoice is whatever the provider bills on the day of the call.</p>
+<p>The <a href="/model-releases/">AI model release tracker</a> already records launches, context windows, and licences. This page is the price side of the same job. Token counts are not interchangeable across labs. OpenAI’s tokenizer page says that in English one token averages about four characters and 100 tokens correspond to about 75 words. Google says a Gemini token is about 4 characters and 100 tokens equal about 60-80 English words. Anthropic says Claude 4.7 and later models use a tokenizer that produces approximately 30% more tokens for the same text. Enter counts from the provider you will actually call, or tick the Claude tokenizer box if the counts came from an OpenAI- or Gemini-style estimate and you want Claude rows scaled by that published approximation.</p>
+<p>Conditional charges sit beside the token math. OpenAI applies long-context rates when a request has more than 272,000 input tokens, including cached input. Claude Haiku 5.5 uses higher rates when a prompt is over 100,000 tokens. Gemini 4 cache writes have no surcharge on the check date; Google says paid writes start on 12 January 2027. Gemini 3.8 Flash and Gemini 3.5 Flash-Lite still list a cache-storage price per million tokens per hour. Batch discounts are 50% on the three APIs, with different size and time limits. Search, containers, grounding, Fast mode, Ultrafast, regional processing, and taxes are left out.</p>
+
+<form id="cost-form" class="cost-form" action="/api-cost-calculator/" method="get">
+  <fieldset>
+    <legend>Workload</legend>
+    <div class="cost-grid">
+      <label>Uncached input tokens per request
+        <input name="in" id="uncachedInput" type="number" min="0" step="1" value="2000" inputmode="numeric">
+      </label>
+      <label>Output tokens per request
+        <input name="out" id="output" type="number" min="0" step="1" value="400" inputmode="numeric">
+      </label>
+      <label>Cache-read tokens per request
+        <input name="cr" id="cacheRead" type="number" min="0" step="1" value="0" inputmode="numeric">
+      </label>
+      <label>Cache-write tokens per request
+        <input name="cw" id="cacheWrite" type="number" min="0" step="1" value="0" inputmode="numeric">
+      </label>
+      <label>Requests per day
+        <input name="rpd" id="requestsPerDay" type="number" min="0" step="1" value="1000" inputmode="numeric">
+      </label>
+      <label>Cache storage hours per day
+        <input name="hrs" id="storageHours" type="number" min="0" step="0.1" value="0" inputmode="decimal">
+      </label>
+      <label>Cache lifetime
+        <select name="life" id="cacheLife">
+          <option value="short">Shorter write (OpenAI 30 minutes, Anthropic 5 minutes)</option>
+          <option value="long">Longer write (OpenAI 12 hours, Anthropic 1 hour)</option>
+        </select>
+      </label>
+    </div>
+    <label class="cost-check"><input name="batch" id="batch" type="checkbox" value="1"> Apply each provider’s published batch discount</label>
+    <label class="cost-check"><input name="tok" id="claudeTokens" type="checkbox" value="claude"> Scale Claude rows by Anthropic’s published ~30% tokenizer increase</label>
+    <div class="inline-actions">
+      <button type="submit">Update totals</button>
+      <button type="button" id="cost-share">Copy permalink</button>
+    </div>
+    <p id="cost-share-status" class="note" role="status" aria-live="polite"></p>
+    <p class="note">The permalink stores these assumptions in the query string, so a shared URL reopens the same workload. Monthly totals use 30 days. Annual totals use 365 days. On a phone the result tables scroll sideways.</p>
+  </fieldset>
+</form>
+
+<div class="table-scroll">
+  <table class="release-table cost-table">
+    <caption>Estimated spend for the workload above, using official list prices checked on {{ apiPricing.checkedLabel }}.</caption>
+    <thead>
+      <tr>
+        <th scope="col">Model</th>
+        <th scope="col">Provider</th>
+        <th scope="col">Daily</th>
+        <th scope="col">Monthly</th>
+        <th scope="col">Annual</th>
+        <th scope="col">Notes</th>
+      </tr>
+    </thead>
+    <tbody id="cost-results-body">
+      <tr>
+        <td colspan="6">Turn on JavaScript to calculate daily, monthly, and annual totals from the form. The rate table below does not need it.</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+<h2>1 million tokens cost</h2>
+<p>{{ apiPricing.millionTokenNote }} Cached input, cache writes, batch, and long-context rates are in the next table. A cheaper million-token list price does not mean a cheaper job if the tokenizer or the output length differs.</p>
+<div class="table-scroll">
+  <table class="release-table">
+    <caption>Standard short-context list price for 1 million input tokens plus 1 million output tokens, checked {{ apiPricing.checkedLabel }}.</caption>
+    <thead>
+      <tr>
+        <th scope="col">Model</th>
+        <th scope="col">Input / 1M</th>
+        <th scope="col">Output / 1M</th>
+        <th scope="col">1M in + 1M out</th>
+        <th scope="col">Source</th>
+      </tr>
+    </thead>
+    <tbody>
+      {% for model in apiPricing.models %}
+      <tr>
+        <th scope="row">{{ model.name }}</th>
+        <td>${{ model.input }}</td>
+        <td>${{ model.output }}</td>
+        <td>${{ model.input + model.output }}</td>
+        <td><a href="{{ model.source.url }}" rel="noopener noreferrer">{{ model.source.title }}</a> · checked <time datetime="{{ apiPricing.checked }}">{{ apiPricing.checkedLabel }}</time></td>
+      </tr>
+      {% endfor %}
+    </tbody>
+  </table>
+</div>
+
+<h2>Rates, cache, and batch</h2>
+<p>Each row is the standard short-context rate unless a note says otherwise. OpenAI cache-write prices replace the ordinary input price for those tokens; they are not an extra fee on top of input. Anthropic cache writes work the same way, at 1.25× input for a 5-minute write and 2× input for a 1-hour write. Gemini 4 cache reads are the published cached-input rate. Storage hours apply only where the pricing page lists a storage price.</p>
+<div class="table-scroll">
+  <table class="release-table">
+    <caption>Official cache and batch figures checked {{ apiPricing.checkedLabel }}. A blank write price means the provider did not list a separate cache-write charge on that date.</caption>
+    <thead>
+      <tr>
+        <th scope="col">Model</th>
+        <th scope="col">Cached input / 1M</th>
+        <th scope="col">Short write / 1M</th>
+        <th scope="col">Long write / 1M</th>
+        <th scope="col">Storage / 1M / hour</th>
+        <th scope="col">Batch</th>
+      </tr>
+    </thead>
+    <tbody>
+      {% for model in apiPricing.models %}
+      <tr>
+        <th scope="row">{{ model.name }}
+          <span class="cell-note"><a href="{{ model.source.url }}" rel="noopener noreferrer">{{ model.source.publisher }} pricing</a> · <time datetime="{{ apiPricing.checked }}">{{ apiPricing.checkedLabel }}</time></span>
+        </th>
+        <td>{% if model.cacheRead != null %}${{ model.cacheRead }}{% else %}Not listed{% endif %}</td>
+        <td>{% if model.cacheWriteShort != null %}${{ model.cacheWriteShort }}{% else %}No separate write charge{% endif %}</td>
+        <td>{% if model.cacheWriteLong != null %}${{ model.cacheWriteLong }}{% else %}No separate write charge{% endif %}</td>
+        <td>{% if model.cacheStoragePerMillionHour %}${{ model.cacheStoragePerMillionHour }}{% else %}None listed{% endif %}</td>
+        <td>50% of standard token rates</td>
+      </tr>
+      {% endfor %}
+    </tbody>
+  </table>
+</div>
+
+<h2>LLM batch pricing and thresholds</h2>
+<p>{{ apiPricing.batchNotes.openai }} Source: <a href="{{ apiPricing.sources.openaiBatch.url }}" rel="noopener noreferrer">{{ apiPricing.sources.openaiBatch.title }}</a>, checked {{ apiPricing.checkedLabel }}.</p>
+<p>{{ apiPricing.batchNotes.anthropic }} Source: <a href="{{ apiPricing.sources.anthropicBatch.url }}" rel="noopener noreferrer">{{ apiPricing.sources.anthropicBatch.title }}</a>, checked {{ apiPricing.checkedLabel }}.</p>
+<p>{{ apiPricing.batchNotes.google }} Source: <a href="{{ apiPricing.sources.geminiBatch.url }}" rel="noopener noreferrer">{{ apiPricing.sources.geminiBatch.title }}</a>, checked {{ apiPricing.checkedLabel }}.</p>
+<p>The calculator applies the 50% token discount when the batch box is ticked. It does not refuse a workload that exceeds a provider’s batch size limit. Split the job if the request count or file size is over the published cap.</p>
+
+<h2>What the totals leave out</h2>
+<p>Thinking tokens are billed as output on the Gemini pages used here, and OpenAI counts reasoning tokens as output. If a model thinks for a long time, raise the output field. Image, audio, video, grounding, web search, file search, and container charges are separate meters. Fast mode, Ultrafast, regional processing, FedRAMP, and US-only inference add premiums that this page does not apply. Gemini 3.8 Flash is on a dated promotional rate through 31 December 2026; the row note records the 1 January 2027 prices Google has already published.</p>
+<p>Maintained by AI Headline Hub. General information, not purchasing, security, or legal advice. See the <a href="/disclaimer/">disclaimer</a>.</p>
+<script type="application/json" id="api-pricing-data">{{ apiPricing | dump | safe }}</script>
