@@ -3,7 +3,7 @@ const topicHubs = [
     slug: "openai",
     title: "OpenAI reporting",
     description:
-      "AI Headline Hub’s reporting on OpenAI: training limits, hosting rules, APIs, safety notes, and workplace rollouts. Each story links its primary source.",
+      "AI Headline Hub’s reporting on OpenAI: training limits, hosting rules, APIs, safety notes, and workplace rollouts. Each story links its named sources.",
     matchTags: ["openai"],
     extraSlugs: [],
     explainers: ["what-is-a-large-language-model", "what-is-an-ai-agent", "what-agi-means"],
@@ -93,7 +93,7 @@ The newest file is [a Google DeepMind essay on how and when AI changes the econo
     slug: "ai-infrastructure",
     title: "AI infrastructure",
     description:
-      "AI Headline Hub’s reporting on AI infrastructure, including chips, training computers, data centers, and agent runtimes. Each story links its primary source.",
+      "AI Headline Hub’s reporting on AI infrastructure, including chips, training computers, data centers, and agent runtimes. Each story links its named sources.",
     matchTags: ["infrastructure", "chips", "data-centers", "training"],
     extraSlugs: ["google-suncatcher-tpu-orbit"],
     explainers: ["what-is-an-ai-agent"],

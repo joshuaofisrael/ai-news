@@ -39,10 +39,17 @@ layout: layouts/base.njk
   </div>
   {% if sources and sources.length %}
     <section class="sources" aria-labelledby="sources-heading">
-      <h2 id="sources-heading">Primary sources</h2>
+      <h2 id="sources-heading">Sources</h2>
       <ol>
         {% for source in sources %}
           <li>
+            {% if source.kind == "primary" %}
+              <span class="source-kind">Primary</span>
+            {% elif source.kind == "secondary" %}
+              <span class="source-kind">Secondary</span>
+            {% elif source.kind %}
+              <span class="source-kind">{{ source.kind }}</span>
+            {% endif %}
             <a href="{{ source.url }}">{{ source.title }}</a>
             {% if source.publisher %}<span class="source-pub">{{ source.publisher }}</span>{% endif %}
           </li>

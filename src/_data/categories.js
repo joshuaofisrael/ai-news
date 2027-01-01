@@ -3,7 +3,7 @@ const categories = [
     slug: "models-research",
     title: "Models & Research",
     description:
-      "Model releases, benchmarks, research papers, and evaluations that change what AI systems can do. Each story links the primary source the desk used here.",
+      "Model releases, benchmarks, research papers, and evaluations that change what AI systems can do. Each story links the named sources the desk used here.",
   },
   {
     slug: "industry-business",

@@ -20,7 +20,7 @@ Language: English
 Last story: ${latest ? readableDate(latest.date) : "none yet"}
 
 /* THANKS */
-Readers who follow a citation back to the primary source.
+Readers who follow a citation back to the named source.
 
 /* ASSETS */
 Icons, the favicon, and the social card are original artwork drawn for this site.
