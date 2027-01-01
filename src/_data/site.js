@@ -17,7 +17,7 @@ const site = {
   shortName: "Headline Hub",
   tagline: "Clear reporting on artificial intelligence.",
   description:
-    "AI Headline Hub covers AI models, products, business, policy, and funding, with links to primary sources.",
+    "AI Headline Hub covers AI models, products, business, policy, and funding, with named sources linked on each story.",
   legalName: "Joshua Israel Ventures LLC",
   url,
   lang: "en",

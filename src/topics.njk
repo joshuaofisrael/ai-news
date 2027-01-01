@@ -14,7 +14,7 @@ breadcrumbs:
   - name: Topics
     url: /topics/
 ---
-<p>These pages group stories that share a company or a theme. They are indexes. The reporting, and the primary source for each claim, lives on the story.</p>
+<p>These pages group stories that share a company or a theme. They are indexes. The reporting, and the named sources for each claim, live on the story.</p>
 <ul class="story-list">
   {% for hub in topicHubs %}
     {% set stories = collections.posts | byAnyTag(hub.matchTags, hub.extraSlugs) %}

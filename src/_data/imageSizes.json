@@ -1084,5 +1084,11 @@
     "height": 720,
     "srcsetWebp": "/images/stories/what-is-a-world-model-640.webp 640w, /images/stories/what-is-a-world-model.webp 1280w",
     "srcsetAvif": "/images/stories/what-is-a-world-model-640.avif 640w, /images/stories/what-is-a-world-model.avif 1280w"
+  },
+  "/images/stories/uk-fca-warns-consumers-not-share-bank-logins-ai-agents-hsbc.webp": {
+    "width": 1280,
+    "height": 720,
+    "srcsetWebp": "/images/stories/uk-fca-warns-consumers-not-share-bank-logins-ai-agents-hsbc-640.webp 640w, /images/stories/uk-fca-warns-consumers-not-share-bank-logins-ai-agents-hsbc.webp 1280w",
+    "srcsetAvif": "/images/stories/uk-fca-warns-consumers-not-share-bank-logins-ai-agents-hsbc-640.avif 640w, /images/stories/uk-fca-warns-consumers-not-share-bank-logins-ai-agents-hsbc.avif 1280w"
   }
 }
